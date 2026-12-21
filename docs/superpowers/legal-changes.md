@@ -36,13 +36,15 @@ Checked on 21 December 2026. **EU** items were checked against the Official Jour
 
 - "Unsure" gives "May apply" and names the question to settle.
 - Transparency duties show alongside high-risk ones.
-- Duties shown follow your role.
+- Duties shown follow your role: model-provider duties are not shown to deployers, and each transparency duty only to the role that holds it.
+- Real-time biometric identification counts as banned when you use it and high-risk when you provide it.
 - Annex I answers no longer also show "minimal risk".
+- Reworded to follow the Act: exploiting vulnerabilities (needs significant harm), biometric categorisation, criminal-risk prediction, the model and open-source questions; and the UK online service question.
 - Added questions: real-time biometric identification (was missing), intimate material, child abuse material, publishing deepfakes, emotion recognition exposure.
 - The product question is split into Section A and Section B.
 
 ## Not verified
 
 - **Labelled "Unverified" on the site:** AI guidance descriptions for FCA, CMA, Ofcom, MHRA, HSE, CQC, CAA and EHRC.
-- **Not re-checked and not labelled:** the wording of the five principles' questions, "existing law" and "government guidance" notes; comparison rows on the UK side; the author's divergence ratings and synthesis.
+- **Also labelled "Unverified":** the five principles' questions, "existing law" and "government guidance" notes; the UK side of the comparison, the divergence ratings and the synthesis.
 - **Links:** none returned "not found". EUR-Lex, ICO, Ofcom, EHRC, LinkedIn, Parliament and two Commission pages block or rate-limit automated checks, so open a few yourself.

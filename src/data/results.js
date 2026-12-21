@@ -89,7 +89,7 @@ export const RESULT_CARDS = {
   gpai: {
     title: 'General-purpose AI model obligations', tone: 'warn', dateKey: 'gpai',
     body: 'Technical documentation, information for downstream providers, a copyright policy and a public summary of training content (Art. 53(1)).',
-    openBody: 'As a free and open-source model you are exempt from the technical documentation and downstream information duties. The copyright policy and training content summary still apply (Art. 53(2)).',
+    openBody: 'As a free and open-source model you are exempt from the technical documentation and downstream information duties. The copyright policy and training content summary still apply (Art. 53(2)). There is no exemption if the model presents systemic risk.',
     penalty: 'Up to €15M or 3% of worldwide annual turnover (Art. 101)',
     links: [
       { label: 'GPAI guidelines (PDF)', url: LINKS.guideGPAI },
@@ -134,7 +134,7 @@ export const RESULT_CARDS = {
   },
   uk_platform: {
     title: 'Online platform: Online Safety Act 2023', tone: 'info',
-    body: 'Platforms using AI to recommend, moderate or generate content have Online Safety Act duties enforced by Ofcom, covering illegal content and the protection of children.',
+    body: 'User-to-user and search services using AI to recommend, moderate or generate content have Online Safety Act duties enforced by Ofcom, covering illegal content and the protection of children.',
     penalty: 'Fines of up to £18M or 10% of worldwide revenue',
     links: [
       { label: 'Ofcom online safety', url: 'https://www.ofcom.org.uk/online-safety' },

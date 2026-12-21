@@ -73,7 +73,7 @@ export const QUESTIONS = [
   },
   {
     id: 'q_prohibited_2', section: 'Prohibited practices', type: 'yesno',
-    text: 'Does your AI system exploit vulnerabilities of specific groups — such as age, disability, or socioeconomic circumstances — to distort their behaviour?',
+    text: 'Does your AI system exploit vulnerabilities due to age, disability or social or economic situation to distort behaviour, causing or likely to cause significant harm?',
     definition: 'Targeting people whose circumstances make them unable to make fully informed decisions (e.g. children, people with cognitive disabilities, those in financial distress) in a way that causes harm is prohibited.',
     defLink: LINKS.art5, defLinkLabel: 'Art. 5 — Prohibited practices',
     depends: { id: 'q_is_ai', values: ['yes', 'unsure'] },
@@ -89,16 +89,16 @@ export const QUESTIONS = [
   },
   {
     id: 'q_prohibited_4', section: 'Prohibited practices', type: 'yesno',
-    text: 'Does your AI system infer sensitive attributes (race, political views, religion, sexual orientation, trade union membership) from biometric data?',
-    definition: 'Biometric categorisation systems that infer protected characteristics from physical features, voice, gait, or other biometric data are prohibited. This does not cover lawful biometric verification (confirming an identity).',
+    text: 'Does your AI system categorise people from biometric data to infer race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation?',
+    definition: 'Prohibited under Art. 5(1)(g). The ban does not cover labelling or filtering lawfully acquired biometric datasets, or biometric categorisation in law enforcement.',
     defLink: LINKS.art5, defLinkLabel: 'Art. 5 — Prohibited practices',
     depends: { id: 'q_is_ai', values: ['yes', 'unsure'] },
     risk: 'unacceptable'
   },
   {
     id: 'q_prohibited_5', section: 'Prohibited practices', type: 'yesno',
-    text: 'Does your AI system perform predictive policing based solely on profiling or personality traits, without objective evidence of criminal activity?',
-    definition: 'AI that assesses individuals as likely to commit crimes based purely on their profile, characteristics, or past behaviour — without concrete evidence of actual activity — is prohibited.',
+    text: 'Does your AI system assess or predict the risk that a person will commit a criminal offence, based solely on profiling them or on their personality traits?',
+    definition: 'Prohibited for any operator, not only police (Art. 5(1)(d)). It does not cover systems supporting a human assessment already based on objective, verifiable facts directly linked to a criminal activity.',
     defLink: LINKS.guideProhibitedEC, defLinkLabel: 'EC guidelines on prohibited practices',
     depends: { id: 'q_is_ai', values: ['yes', 'unsure'] },
     risk: 'unacceptable'
@@ -252,8 +252,8 @@ export const QUESTIONS = [
   },
   {
     id: 'q_uk_platform', section: 'UK-specific risks', type: 'yesno',
-    text: 'Do you operate an online platform that uses AI to recommend, moderate, or generate content accessible to UK users?',
-    definition: 'The Online Safety Act 2023, enforced by Ofcom, covers illegal content and child safety on services in scope, including content that AI generates, moderates or recommends.',
+    text: 'Do you run a service open to UK users, where people share content with each other or search the web, that uses AI to recommend, moderate or generate content?',
+    definition: 'The Online Safety Act 2023, enforced by Ofcom, covers user-to-user services and search services (and some pornography services), not every website that uses AI.',
     defLink: 'https://www.ofcom.org.uk/online-safety', defLinkLabel: 'Ofcom — Online Safety Act guidance',
     depends: { id: 'q_jurisdiction', values: ['uk', 'both_j'] },
     risk: 'uk_platform'
@@ -261,8 +261,8 @@ export const QUESTIONS = [
   // Section 7 — GPAI
   {
     id: 'q_gpai_1', section: 'General-purpose AI model', type: 'yesno',
-    text: 'Is your system a general-purpose AI model — trained on broad data, capable of a wide range of tasks, and usable across multiple contexts?',
-    definition: 'GPAI models are trained using large amounts of data and capable of general competence across diverse tasks — typical examples are large language models (LLMs) and multimodal foundation models. Models trained for a single specific task only (e.g. a spam classifier) are NOT GPAI models.',
+    text: 'Do you develop, or place on the market, a general-purpose AI model — capable of a wide range of tasks and usable across many contexts?',
+    definition: 'GPAI models are trained using large amounts of data and capable of general competence across diverse tasks — typical examples are large language models (LLMs) and multimodal foundation models. Models trained for a single specific task only (e.g. a spam classifier) are NOT GPAI models. Using someone else’s model does not make you its provider.',
     defLink: LINKS.guideGPAI, defLinkLabel: 'Official GPAI Guidelines (PDF)',
     depends: null,
     risk: 'gpai'
@@ -278,7 +278,7 @@ export const QUESTIONS = [
   {
     id: 'q_gpai_open', section: 'General-purpose AI model', type: 'yesno',
     text: 'Is your GPAI model released under a free and open-source licence, with its weights, architecture and usage information publicly available?',
-    definition: 'Open-weight (open-source) GPAI models benefit from a partial exemption: they only need to comply with copyright policy and the training data summary requirement — unless they also present systemic risk. Fine-tuning or modifying an open-weight model may reinstate full obligations.',
+    definition: 'The licence must allow access, use, modification and distribution, and weights, architecture and usage information must be public (Art. 53(2)). Published weights alone are not enough. There is no exemption for models with systemic risk.',
     defLink: LINKS.guideGPAI, defLinkLabel: 'Official GPAI Guidelines (PDF)',
     depends: { id: 'q_gpai_1', values: ['yes', 'unsure'] },
     risk: 'gpai_open'

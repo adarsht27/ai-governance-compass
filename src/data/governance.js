@@ -273,7 +273,7 @@ export const EU_ROLES = [
 export const UK_PRINCIPLES = [
   {
     id: "safety",
-    source: WHITE_PAPER, lastChecked: CHECKED,
+    source: WHITE_PAPER, lastChecked: CHECKED, verified: false,
     label: "Safety, security & robustness",
     icon: "🛡",
     color: "#1a5276",
@@ -290,7 +290,7 @@ export const UK_PRINCIPLES = [
   },
   {
     id: "transparency",
-    source: WHITE_PAPER, lastChecked: CHECKED,
+    source: WHITE_PAPER, lastChecked: CHECKED, verified: false,
     label: "Transparency & explainability",
     icon: "🔍",
     color: "#1a3a6e",
@@ -307,7 +307,7 @@ export const UK_PRINCIPLES = [
   },
   {
     id: "fairness",
-    source: WHITE_PAPER, lastChecked: CHECKED,
+    source: WHITE_PAPER, lastChecked: CHECKED, verified: false,
     label: "Fairness",
     icon: "⚖",
     color: "#1e6b45",
@@ -324,7 +324,7 @@ export const UK_PRINCIPLES = [
   },
   {
     id: "accountability",
-    source: WHITE_PAPER, lastChecked: CHECKED,
+    source: WHITE_PAPER, lastChecked: CHECKED, verified: false,
     label: "Accountability & governance",
     icon: "📋",
     color: "#7d3c98",
@@ -341,7 +341,7 @@ export const UK_PRINCIPLES = [
   },
   {
     id: "contestability",
-    source: WHITE_PAPER, lastChecked: CHECKED,
+    source: WHITE_PAPER, lastChecked: CHECKED, verified: false,
     label: "Contestability & redress",
     icon: "🔄",
     color: "#b7770d",
@@ -403,7 +403,7 @@ export const UK_KEY_LAWS = [
       "Ofcom can require accredited technology against terrorism and child sexual abuse content",
       "A December 2026 consultation proposes extending illegal content duties to some AI chatbots"
     ],
-    relevantTo: "Online platforms, search services and services that use AI to recommend or moderate content",
+    relevantTo: "User-to-user and search services, including those using AI to recommend or moderate content",
     source: OSA, lastChecked: CHECKED
   },
   {
@@ -450,7 +450,7 @@ export const UK_COMPLIANCE_STEPS = [
   { step: 8, label: "Handle data protection complaints", detail: "Have a process for complaints from data subjects, required since 19 June 2026." },
   { step: 9, label: "Check the Online Safety Act if you run an online service", detail: "Ofcom’s codes apply to services in scope that use AI to recommend, moderate or generate content." },
   { step: 10, label: "Check whether the EU AI Act also applies", detail: "It can reach organisations outside the EU. Meeting it helps, but does not replace UK obligations." }
-].map(s => ({ ...s, source: WHITE_PAPER, lastChecked: CHECKED }))
+].map(s => ({ ...s, source: { 6: DUAA, 8: 'https://www.legislation.gov.uk/uksi/2026/82/contents', 9: OSA }[s.step] ?? WHITE_PAPER, lastChecked: CHECKED }))
 
 export const UK_NOTES = [
   {
@@ -463,21 +463,21 @@ export const UK_NOTES = [
 // ─── COMPARISON DATA ─────────────────────────────────────────────────────────
 
 export const COMPARISON = [
-  { dimension: "Legal instrument", eu: "Binding Regulation — directly applicable law in all EU member states", uk: "Non-statutory principles; regulators apply existing law and their own guidance", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Scope", eu: "Providers and deployers in the EU, and those outside it whose system output is used in the EU", uk: "Applies within UK-regulated sectors; no single overarching AI statute", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Risk classification", eu: "Mandatory four-tier system (unacceptable / high / limited / minimal)", uk: "No mandated classification; each regulator determines risk proportionality", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Conformity assessment", eu: "Mandatory pre-market conformity assessment for high-risk AI; CE marking required", uk: "No equivalent; sector regulators may require product approval processes", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Enforcement body", eu: "EU AI Office (general-purpose models and some systems built on them) and national market surveillance authorities", uk: "Existing sectoral regulators (FCA, Information Commission, CQC, etc.) — no single AI regulator", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Penalties", eu: "Up to €35M or 7% global turnover (prohibited); €15M or 3% (most other breaches)", uk: "Existing regulator powers (e.g. up to £17.5M or 4% turnover under UK GDPR)", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "GPAI / Foundation models", eu: "Dedicated Chapter V: transparency, copyright, systemic risk obligations", uk: "No equivalent legislation; voluntary work with the AI Security Institute", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Transparency obligations", eu: "Specific transparency requirements for chatbots, deepfakes, AI-generated content", uk: "Principle-based; sector regulators issue specific guidance", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Human oversight", eu: "Mandatory design requirement for high-risk AI systems", uk: "Expected under accountability and safety principles; no mandated design standard", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "SME provisions", eu: "Simplified documentation and quality management, priority sandbox access and lower fine caps for SMEs and small mid-caps", uk: "Proportionality expected but no formal SME carve-outs", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Data governance", eu: "Mandatory data quality and governance for high-risk AI training data", uk: "UK GDPR applies; no AI-specific data governance mandate beyond that", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Regulatory sandboxes", eu: "Each Member State must run at least one AI regulatory sandbox by 2 August 2027", uk: "Regulator sandboxes such as the FCA’s; not mandated", divergence: "low", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Post-market monitoring", eu: "Mandatory for high-risk providers: systematic data collection, incident reporting", uk: "Expected as good practice; existing sector obligations apply (e.g. FCA)", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "AI literacy", eu: "Providers and deployers must take measures to support staff AI literacy (Art. 4)", uk: "Encouraged but not mandated at national level; some regulators include in guidance", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
-  { dimension: "Isomorphism mechanism", eu: "Primarily coercive (legal mandate, penalties)", uk: "Primarily mimetic + normative (peer pressure, voluntary codes, regulator guidance)", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Legal instrument", eu: "Binding Regulation — directly applicable law in all EU member states", uk: "Non-statutory principles; regulators apply existing law and their own guidance", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Scope", eu: "Providers and deployers in the EU, and those outside it whose system output is used in the EU", uk: "Applies within UK-regulated sectors; no single overarching AI statute", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Risk classification", eu: "Mandatory four-tier system (unacceptable / high / limited / minimal)", uk: "No mandated classification; each regulator determines risk proportionality", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Conformity assessment", eu: "Mandatory pre-market conformity assessment for high-risk AI; CE marking required", uk: "No equivalent; sector regulators may require product approval processes", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Enforcement body", eu: "EU AI Office (general-purpose models and some systems built on them) and national market surveillance authorities", uk: "Existing sectoral regulators (FCA, Information Commission, CQC, etc.) — no single AI regulator", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Penalties", eu: "Up to €35M or 7% global turnover (prohibited); €15M or 3% (most other breaches)", uk: "Existing regulator powers (e.g. up to £17.5M or 4% turnover under UK GDPR)", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "GPAI / Foundation models", eu: "Dedicated Chapter V: transparency, copyright, systemic risk obligations", uk: "No equivalent legislation; voluntary work with the AI Security Institute", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Transparency obligations", eu: "Specific transparency requirements for chatbots, deepfakes, AI-generated content", uk: "Principle-based; sector regulators issue specific guidance", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Human oversight", eu: "Mandatory design requirement for high-risk AI systems", uk: "Expected under accountability and safety principles; no mandated design standard", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "SME provisions", eu: "Simplified documentation and quality management, priority sandbox access and lower fine caps for SMEs and small mid-caps", uk: "Proportionality expected but no formal SME carve-outs", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Data governance", eu: "Mandatory data quality and governance for high-risk AI training data", uk: "UK GDPR applies; no AI-specific data governance mandate beyond that", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Regulatory sandboxes", eu: "Each Member State must run at least one AI regulatory sandbox by 2 August 2027", uk: "Regulator sandboxes such as the FCA’s; not mandated", divergence: "low", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Post-market monitoring", eu: "Mandatory for high-risk providers: systematic data collection, incident reporting", uk: "Expected as good practice; existing sector obligations apply (e.g. FCA)", divergence: "medium", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "AI literacy", eu: "Providers and deployers must take measures to support staff AI literacy (Art. 4)", uk: "Encouraged but not mandated at national level; some regulators include in guidance", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
+  { dimension: "Isomorphism mechanism", eu: "Primarily coercive (legal mandate, penalties)", uk: "Primarily mimetic + normative (peer pressure, voluntary codes, regulator guidance)", divergence: "high", source: AI_ACT, lastChecked: CHECKED, ukSource: WHITE_PAPER, verified: false },
 ]
 
 export const COMPARISON_NOTES = [
@@ -485,4 +485,4 @@ export const COMPARISON_NOTES = [
   { id: "dual", title: "Practical dual-compliance implication", text: "Organisations in both markets can generally use the stricter EU standard as their baseline and treat the UK principles as supplementary. UK data protection and equality law still apply in their own right." },
   { id: "structure", title: "Structural differences", text: "The EU creates new legal roles (provider, deployer, importer), new mandatory processes (conformity assessment, CE marking, an EU database) and a new enforcement body (the AI Office). The UK adds no AI-wide legal roles and no AI regulator, relying on the existing ones." },
   { id: "convergence", title: "Convergence pressures", text: "UK businesses selling into the EU must meet the AI Act, which creates upward harmonisation (the “Brussels effect”). The UK has also signed the Council of Europe AI Convention." }
-].map(n => ({ ...n, source: AI_ACT, lastChecked: CHECKED }))
+].map(n => ({ ...n, source: AI_ACT, lastChecked: CHECKED, verified: false }))

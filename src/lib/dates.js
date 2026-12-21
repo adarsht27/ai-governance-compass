@@ -16,4 +16,4 @@ export function withStatus(milestones, today) {
   return sorted.map(m => ({ ...m, status: m.date <= today ? 'done' : m.date === next ? 'next' : 'future' }))
 }
 
-export const latestChecked = entries => entries.map(e => e.lastChecked).sort().at(-1)
+export const latestChecked = entries => entries.filter(e => e.verified !== false).map(e => e.lastChecked).sort().at(-1)

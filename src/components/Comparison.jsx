@@ -1,7 +1,5 @@
 import { useState } from 'react'
 import { COMPARISON, COMPARISON_NOTES } from '../data/governance.js'
-import Checked from './Checked.jsx'
-import { COMPARISON_FACTS } from '../data/all.js'
 import styles from './Comparison.module.css'
 
 export default function Comparison() {
@@ -17,7 +15,6 @@ export default function Comparison() {
           Fifteen governance dimensions compared. The EU takes a rules-based, coercive approach
           while the UK relies on principles-based, mimetic and normative isomorphism pressures.
         </p>
-        <Checked entries={COMPARISON_FACTS} />
       </div>
 
       <div className={styles.legend}>
@@ -63,6 +60,8 @@ export default function Comparison() {
           </tbody>
         </table>
       </div>
+
+      <p className="checked-line">Unverified: the UK column, divergence ratings and synthesis are the author’s analysis and have not been re-checked.</p>
 
       <div className={styles.synthBox}>
         <h3 className={styles.synthTitle}>Analytical synthesis</h3>

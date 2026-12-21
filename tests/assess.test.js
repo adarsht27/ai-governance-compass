@@ -26,8 +26,21 @@ test('an unsure parent caps the finding', () => {
   assert.deepEqual(got({ q_gpai_1: 'unsure', q_gpai_2: 'yes' }), ['gpai:maybe', 'gpai_systemic:maybe'])
 })
 test('new bans are prohibited', () => assert.deepEqual(got({ q_prohibited_8: 'yes' }), ['prohibited:applies']))
-test('real-time remote biometric identification is prohibited', () =>
-  assert.deepEqual(got({ q_prohibited_10: 'yes' }), ['prohibited:applies']))
+test('real-time biometric identification: banned to use, high-risk to provide', () => {
+  assert.deepEqual(got({ q_prohibited_10: 'yes' }), ['high_annex3:applies'])
+  assert.deepEqual(got({ q_role: 'deployer', q_prohibited_10: 'yes' }), ['prohibited:applies'])
+  assert.deepEqual(got({ q_role: 'both', q_prohibited_10: 'yes' }), ['prohibited:applies', 'high_annex3:applies'])
+})
+test('model duties fall on providers, not deployers', () => {
+  assert.deepEqual(got({ q_role: 'deployer', q_gpai_1: 'yes', q_gpai_2: 'yes' }), [])
+  assert.deepEqual(got({ q_role: 'both', q_gpai_1: 'yes' }), ['gpai:applies'])
+})
+test('transparency only counts duties the role holds', () => {
+  assert.deepEqual(got({ q_role: 'deployer', q_limited_1: 'yes' }), [])
+  assert.deepEqual(got({ q_role: 'provider', q_limited_3: 'yes' }), [])
+  const mixed = assess({ ...base, q_role: 'deployer', q_limited_1: 'yes', q_limited_3: 'yes' }).findings[0]
+  assert.deepEqual(mixed.questions, ['q_limited_3'])
+})
 test('EU results need the EU', () => assert.deepEqual(got({ q_jurisdiction: ['uk'], q_prohibited_1: 'yes' }), []))
 test('role picks the duties', () => {
   assert.deepEqual(assess({ ...base, q_role: 'deployer' }).duties, { provider: false, deployer: true })
@@ -37,3 +50,17 @@ test('all clear is minimal; nothing answered is not', () => {
   assert.equal(assess(base).minimal, true)
   assert.equal(assess({}).minimal, false)
 })
+
+import { QUESTIONS } from '../src/data/questions.js'
+import { RESULT_CARDS } from '../src/data/results.js'
+test('question wording follows the Article', () => {
+  const text = id => QUESTIONS.find(q => q.id === id).text
+  assert.match(text('q_prohibited_2'), /significant harm/)
+  assert.doesNotMatch(text('q_prohibited_5'), /policing/)
+  assert.match(text('q_prohibited_4'), /philosophical.*sex life/)
+  assert.match(text('q_gpai_1'), /develop/)
+  assert.match(text('q_uk_platform'), /search/)
+  assert.doesNotMatch(QUESTIONS.find(q => q.id === 'q_gpai_open').definition, /Open-weight \(open-source\)/)
+})
+test('the open-source exemption names its systemic-risk limit', () =>
+  assert.match(RESULT_CARDS.gpai.openBody, /systemic risk/))

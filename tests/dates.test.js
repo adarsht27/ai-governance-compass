@@ -13,3 +13,5 @@ test('a deadline dated today is in force', () => {
 test('newest check date', () => assert.equal(latestChecked([{ lastChecked: '2026-12-21' }, { lastChecked: '2027-01-04' }]), '2027-01-04'))
 test('formats a date', () => assert.equal(formatDate('2027-12-02'), '2 Dec 2027'))
 test('uses the local calendar day', () => assert.equal(todayISO(new Date(2027, 0, 1, 0, 30)), '2027-01-01'))
+test('unverified entries do not count as checked', () =>
+  assert.equal(latestChecked([{ lastChecked: '2026-12-21' }, { lastChecked: '2027-01-04', verified: false }]), '2026-12-21'))

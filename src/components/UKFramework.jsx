@@ -77,6 +77,7 @@ export default function UKFramework() {
                 <p className={styles.existingLaw}>{principle.existingLaw}</p>
                 <p className="section-label" style={{ marginTop: '1rem' }}>Government guidance</p>
                 <p className={styles.dsitGuidance}>{principle.dsitGuidance}</p>
+                {principle.verified === false && <p className="checked-line">Unverified: the questions, law and guidance notes above have not been re-checked</p>}
               </div>
             </div>
           </div>

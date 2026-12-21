@@ -43,3 +43,9 @@ test('no component has hand-typed dates or the wrong DUAA link', () => {
     if (f !== 'About.jsx') assert.doesNotMatch(text, /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* 20\d\d\b/, f)
   }
 })
+
+test('entries not re-checked are marked', () => {
+  for (const n of ['UK_PRINCIPLES', 'COMPARISON', 'COMPARISON_NOTES']) assert.ok(g[n].every(e => e.verified === false), n)
+})
+test('a compliance step cites the law it states', () =>
+  assert.match(g.UK_COMPLIANCE_STEPS.find(s => s.step === 8).source, /uksi\/2026\/82/))
