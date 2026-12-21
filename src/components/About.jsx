@@ -43,7 +43,7 @@ export default function About({ onNavigate }) {
         />
         <div className={styles.developerInfo}>
           <p className="section-label">About the developer</p>
-          <h2 className={styles.name}>Adarsh Tripathi</h2>
+          <h1 className={styles.name}>Adarsh Tripathi</h1>
           <p className={styles.title}>
             Public Policy &amp; Data Science Candidate ·{' '}
             <a href="https://www.hertie-school.org/en/" target="_blank" rel="noopener">Hertie School</a>

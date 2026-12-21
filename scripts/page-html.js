@@ -12,6 +12,11 @@ export function pageHtml(template, page, body, site) {
     meta('property', 'og:url', url),
     meta('property', 'og:image', `${site.url}og.png`),
     meta('name', 'twitter:card', 'summary_large_image'),
+    // "<" is escaped so no value can close the script element.
+    !page.slug && `<script type="application/ld+json">${JSON.stringify({
+      '@context': 'https://schema.org', '@type': 'WebApplication', name: site.name, url: site.url, description: page.description,
+      applicationCategory: 'ReferenceApplication', operatingSystem: 'Any', isAccessibleForFree: true,
+    }).replace(/</g, '\\u003c')}</script>`,
     site.goatcounter && `<script data-goatcounter="https://${site.goatcounter}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`,
   ].filter(Boolean).join('\n    ')
   // Replacement functions keep "$" in page text from being read as a pattern.

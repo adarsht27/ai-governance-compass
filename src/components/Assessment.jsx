@@ -166,7 +166,7 @@ export default function Assessment() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
         <p className="section-label">Interactive tool</p>
-        <h2 className={styles.heading}>Self-Assessment Questionnaire</h2>
+        <h1 className={styles.heading}>EU AI Act compliance checker</h1>
         <p className={styles.subhead}>
           Answer these questions about your AI system to generate a tailored compliance checklist.
           Questions greyed out depend on earlier answers — complete those first.

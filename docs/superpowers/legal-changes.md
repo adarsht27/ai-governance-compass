@@ -43,6 +43,10 @@ Checked on 21 December 2026. **EU** items were checked against the Official Jour
 - Added questions: real-time biometric identification (was missing), intimate material, child abuse material, publishing deepfakes, emotion recognition exposure.
 - The product question is split into Section A and Section B.
 
+## New text to approve: home page questions
+
+Seven questions with answers now sit on the home page. They are in `src/data/faq.js` and repeat facts from the tables above: who is high-risk, when the rules apply, the risk categories, the fines, whether UK companies are covered, whether there is a UK AI Act, and what model providers must do.
+
 ## Not verified
 
 - **Labelled "Unverified" on the site:** AI guidance descriptions for FCA, CMA, Ofcom, MHRA, HSE, CQC, CAA and EHRC.

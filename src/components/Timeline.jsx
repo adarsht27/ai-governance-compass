@@ -16,7 +16,7 @@ export default function Timeline() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
         <p className="section-label">EU AI Act Implementation</p>
-        <h2 className={styles.heading}>Enforcement Timeline</h2>
+        <h1 className={styles.heading}>EU AI Act timeline and deadlines</h1>
         <p className={styles.subhead}>
           The Act uses a phased rollout — different obligations apply at different dates.
         </p>

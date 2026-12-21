@@ -13,7 +13,7 @@ export default function EURiskExplorer() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
           <p className="section-label">Regulation (EU) 2024/1689</p>
-          <h2 className={styles.heading}>EU AI Act</h2>
+          <h1 className={styles.heading}>EU AI Act risk categories</h1>
           <p className={styles.subheadSub}>Risk Classification System</p>
           <p className={styles.subhead}>
           The EU AI Act classifies all AI systems into four tiers. Your tier determines your obligations.

@@ -13,7 +13,7 @@ export default function UKFramework() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
         <p className="section-label">UK AI principles framework</p>
-        <h2 className={styles.heading}>UK AI Regulatory Framework</h2>
+        <h1 className={styles.heading}>UK AI regulation</h1>
         <p className={styles.subhead}>
           A principles-based, non-statutory approach. Existing sectoral regulators apply five cross-sector
           principles to AI within their domains. No single UK AI Act exists.

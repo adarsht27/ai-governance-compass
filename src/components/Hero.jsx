@@ -1,4 +1,5 @@
 import { ALL_FACTS } from '../data/all.js'
+import { FAQ } from '../data/faq.js'
 import { formatDate, latestChecked } from '../lib/dates.js'
 import { linkProps } from '../lib/link.js'
 import styles from './Hero.module.css'
@@ -14,6 +15,8 @@ const CARDS = [
   { id: 'about', icon: '◉', color: 'about', label: 'About', desc: 'The research and researcher behind this tool' },
 ]
 
+const PAGE_NAMES = { assess: 'the compliance checker', timeline: 'the timeline', eu_risk: 'risk categories', compare: 'EU vs UK', uk: 'UK AI regulation', gpai: 'GPAI obligations' }
+
 export default function Hero({ onNavigate }) {
   return (
     <div className={`${styles.hero} fade-in`}>
@@ -24,8 +27,8 @@ export default function Hero({ onNavigate }) {
       </div>
 
       <h1 className={styles.heading}>
-        Navigate AI governance<br />
-        <em>across the EU and UK</em>
+        Navigate the EU AI Act<br />
+        <em>and UK AI regulation</em>
       </h1>
 
       <p className={styles.lead}>
@@ -47,6 +50,16 @@ export default function Hero({ onNavigate }) {
           </a>
         ))}
       </div>
+
+      <section className={styles.faq}>
+        <h2 className={styles.faqHeading}>Common questions</h2>
+        {FAQ.map(f => (
+          <div key={f.q} className={styles.faqItem}>
+            <h3>{f.q}</h3>
+            <p>{f.a} <a {...linkProps(f.page, onNavigate)}>Read more on {PAGE_NAMES[f.page]}</a></p>
+          </div>
+        ))}
+      </section>
     </div>
   )
 }

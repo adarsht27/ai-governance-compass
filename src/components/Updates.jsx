@@ -14,7 +14,7 @@ export default function Updates() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
         <p className="section-label">News & updates</p>
-        <h2 className={styles.heading}>What changed</h2>
+        <h1 className={styles.heading}>What changed</h1>
         <p className={styles.subhead}>Changes to the legal content of this site, newest first.</p>
       </div>
 

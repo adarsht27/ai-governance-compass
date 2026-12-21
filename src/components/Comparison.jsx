@@ -10,7 +10,7 @@ export default function Comparison() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
         <p className="section-label">Comparative Analysis</p>
-        <h2 className={styles.heading}>EU AI Act vs UK Framework</h2>
+        <h1 className={styles.heading}>EU AI Act vs UK AI regulation</h1>
         <p className={styles.subhead}>
           Fifteen governance dimensions compared. The EU takes a rules-based, coercive approach
           while the UK relies on principles-based, mimetic and normative isomorphism pressures.

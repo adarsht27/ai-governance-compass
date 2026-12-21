@@ -83,3 +83,10 @@
   line-height: 1.6;
 }
 .disclaimer a { color: var(--eu-blue); }
+
+.faq { margin-bottom: 2.5rem; max-width: 680px; }
+.faqHeading { font-size: 1.5rem; margin-bottom: 1rem; }
+.faqItem { padding: 1rem 0; border-top: 1px solid var(--border); }
+.faqItem h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.faqItem p { font-size: 14px; color: var(--ink2); line-height: 1.7; }
+.faqItem a { text-decoration: underline; text-underline-offset: 2px; }

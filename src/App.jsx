@@ -24,11 +24,11 @@ export default function App({ initialTab }) {
     setTab(id)
     document.title = PAGES.find(p => p.id === id).title
     window.scrollTo(0, 0)
+    window.goatcounter?.count?.({ path: window.location.pathname })
   }
   const navigate = id => {
     window.history.pushState(null, '', pathFor(id, BASE))
     show(id)
-    window.goatcounter?.count?.({ path: window.location.pathname })
   }
 
   useEffect(() => {

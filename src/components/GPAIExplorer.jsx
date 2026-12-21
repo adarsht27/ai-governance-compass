@@ -12,7 +12,7 @@ export default function GPAIExplorer() {
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
         <p className="section-label">EU AI Act — Chapter V</p>
-        <h2 className={styles.heading}>General-Purpose AI (GPAI) Models</h2>
+        <h1 className={styles.heading}>General-purpose AI (GPAI) obligations</h1>
         <p className={styles.subhead}>
           GPAI models sit outside the four-tier risk system and have their own dedicated obligations.
           Rules apply since {formatDate(DATES.gpai)}.
