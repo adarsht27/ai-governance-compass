@@ -33,7 +33,13 @@
   --shadow: 0 3px 18px rgba(26,24,20,0.09);
   --shadow-lg: 0 8px 40px rgba(26,24,20,0.13);
   --transition: 0.18s ease;
+  --header-h: 68px; /* sticky header height, for bars that sit under it */
 }
+@media (max-width: 1080px) { :root { --header-h: 65px; } }
+@media (max-width: 420px) { :root { --header-h: 46px; } }
+
+[hidden] { display: none !important; }
+h1[tabindex="-1"]:focus { outline: none; }
 
 html { font-size: 16px; scroll-behavior: smooth; }
 

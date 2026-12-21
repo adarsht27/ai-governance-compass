@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react'
 import { EU_MILESTONES, UK_MILESTONES } from '../data/timeline.js'
 import { formatDate, todayISO, withStatus } from '../lib/dates.js'
 import Checked from './Checked.jsx'
@@ -8,7 +9,9 @@ const STATUS_COLORS = { done: 'var(--green)', next: 'var(--amber)', future: 'var
 const STATUS_LABELS = { done: 'In force', next: 'Next deadline', future: 'Future' }
 
 export default function Timeline() {
-  const today = todayISO()
+  // Pages are built ahead of time: start from the build date, then use the visitor's.
+  const [today, setToday] = useState(__BUILD_DATE__)
+  useEffect(() => setToday(todayISO()), [])
   const eu = withStatus(EU_MILESTONES, today)
   const uk = withStatus(UK_MILESTONES, today)
 
@@ -60,7 +63,7 @@ export default function Timeline() {
       </div>
 
       <div className={styles.ukTimeline}>
-        <h3 className={styles.sectionHeading}>UK — Key milestones</h3>
+        <h2 className={styles.sectionHeading}>UK — Key milestones</h2>
         <div className={styles.ukGrid}>
           {uk.map(item => (
             <div key={item.label} className={`card ${styles.ukItem}`}>

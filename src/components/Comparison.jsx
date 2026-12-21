@@ -64,7 +64,7 @@ export default function Comparison() {
       <p className="checked-line">Unverified: the UK column, divergence ratings and synthesis are the author’s analysis and have not been re-checked.</p>
 
       <div className={styles.synthBox}>
-        <h3 className={styles.synthTitle}>Analytical synthesis</h3>
+        <h2 className={styles.synthTitle}>Analytical synthesis</h2>
         <div className={styles.synthGrid}>
           {COMPARISON_NOTES.map(n => (
             <div key={n.id}>

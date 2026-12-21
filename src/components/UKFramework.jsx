@@ -7,7 +7,6 @@ import styles from './UKFramework.module.css'
 export default function UKFramework() {
   const [activeP, setActiveP] = useState('safety')
   const [activeView, setActiveView] = useState('principles')
-  const principle = UK_PRINCIPLES.find(p => p.id === activeP)
 
   return (
     <div className={`${styles.wrap} fade-in`}>
@@ -31,7 +30,7 @@ export default function UKFramework() {
         ))}
       </div>
 
-      {activeView === 'principles' && (
+      <div hidden={activeView !== 'principles'}>
         <div>
           <div className={styles.principleNav}>
             {UK_PRINCIPLES.map(p => (
@@ -45,11 +44,12 @@ export default function UKFramework() {
             ))}
           </div>
 
-          <div className={styles.principleDetail} style={{ borderColor: principle.color+'44' }}>
+          {UK_PRINCIPLES.map(principle => (
+          <div key={principle.id} hidden={principle.id !== activeP} className={styles.principleDetail} style={{ borderColor: principle.color+'44' }}>
             <div className={styles.pdHeader}>
               <span className={styles.pdIcon}>{principle.icon}</span>
               <div>
-                <h3 className={styles.pdTitle} style={{ color: principle.color }}>{principle.label}</h3>
+                <h2 className={styles.pdTitle} style={{ color: principle.color }}>{principle.label}</h2>
                 <p className={styles.pdDesc}>{principle.description}</p>
               </div>
             </div>
@@ -81,10 +81,11 @@ export default function UKFramework() {
               </div>
             </div>
           </div>
+          ))}
         </div>
-      )}
+      </div>
 
-      {activeView === 'steps' && (
+      <div hidden={activeView !== 'steps'}>
         <div className={styles.stepsWrap}>
           <p className={styles.stepsIntro}>
             Unlike the EU AI Act, there is no single compliance checklist. Compliance is achieved through
@@ -100,9 +101,9 @@ export default function UKFramework() {
             ))}
           </div>
         </div>
-      )}
+      </div>
 
-      {activeView === 'regulators' && (
+      <div hidden={activeView !== 'regulators'}>
         <div className={styles.regsWrap}>
           <p className={styles.stepsIntro}>
             These are the primary sector regulators responsible for AI governance in their domains.
@@ -123,8 +124,8 @@ export default function UKFramework() {
             ))}
           </div>
         </div>
-      )}
-      {activeView === 'laws' && (
+      </div>
+      <div hidden={activeView !== 'laws'}>
         <div className={styles.lawsWrap}>
           <p className={styles.stepsIntro}>
             The UK has no single AI Act. Instead, a patchwork of existing and new laws applies to AI systems
@@ -151,7 +152,7 @@ export default function UKFramework() {
             ))}
           </div>
         </div>
-      )}
+      </div>
 
     </div>
   )

@@ -9,10 +9,10 @@ const e = (q, a, page, source) => ({ q, a, page, source, lastChecked: '2026-12-2
 
 export const FAQ = [
   e('Is my AI system high-risk under the EU AI Act?',
-    'It can be high-risk if it is intended for one of the Annex III areas, such as employment, credit, education or law enforcement, or if it is a product, or a safety component of a product, under Annex I legislation that needs third-party conformity assessment. Some Annex III systems that pose no significant risk are exempt, but never ones that profile people.',
+    'It can be high-risk if it is intended for one of the Annex III areas, such as employment, credit, education or law enforcement, or if it is a product, or a safety component of a product, under Annex I legislation that needs third-party conformity assessment. Some Annex III systems that pose no significant risk are exempt, but never ones that profile people; a provider relying on that must document why and register the system.',
     'assess', AI_ACT),
   e('When do the EU AI Act high-risk rules apply?',
-    `From ${formatDate(DATES.annexIII)} for Annex III systems and ${formatDate(DATES.annexI)} for AI in regulated products, after the Digital Omnibus postponed them. Prohibitions have applied since ${formatDate(DATES.prohibitions)}, general-purpose model duties since ${formatDate(DATES.gpai)} and transparency duties since ${formatDate(DATES.transparency)}.`,
+    `From ${formatDate(DATES.annexIII)} for Annex III systems and ${formatDate(DATES.annexI)} for AI in regulated products, after the Digital Omnibus postponed them. Most prohibitions have applied since ${formatDate(DATES.prohibitions)} and the two newest since ${formatDate(DATES.newBans)}, general-purpose model duties since ${formatDate(DATES.gpai)} and transparency duties since ${formatDate(DATES.transparency)}.`,
     'timeline', OMNIBUS),
   e('What are the EU AI Act risk categories?',
     'Prohibited practices, high-risk systems, systems with transparency obligations (often called limited risk) and minimal-risk systems. General-purpose AI models have their own rules on top.',

@@ -80,7 +80,7 @@ export default function About({ onNavigate }) {
       {/* Thesis connection */}
       <div className={styles.section}>
         <p className="section-label">The research behind this tool</p>
-        <h3 className={styles.sectionHeading}>From thesis to tool</h3>
+        <h2 className={styles.sectionHeading}>From thesis to tool</h2>
         <p className={styles.sectionText}>
           This tool grew directly out of my master's thesis, submitted in April 2026 under the
           supervision of{' '}
@@ -138,7 +138,7 @@ export default function About({ onNavigate }) {
       {/* How it works */}
       <div className={styles.section}>
         <p className="section-label">Technical</p>
-        <h3 className={styles.sectionHeading}>How this tool works</h3>
+        <h2 className={styles.sectionHeading}>How this tool works</h2>
         <p className={styles.sectionText}>
           A deliberately simple stack — the goal was a tool that is easy to maintain, free to host,
           and fast to load. No backend, no database, no subscriptions.
@@ -165,7 +165,7 @@ export default function About({ onNavigate }) {
       {/* Scope and limits */}
       <div className={styles.section}>
         <p className="section-label">Scope &amp; limitations</p>
-        <h3 className={styles.sectionHeading}>What this tool is and is not</h3>
+        <h2 className={styles.sectionHeading}>What this tool is and is not</h2>
         <div className={styles.scopeGrid}>
           <div className={styles.scopeCard}>
             <div className={styles.scopeTitle} style={{ color: 'var(--green)' }}>✓ What it is</div>

@@ -7,7 +7,6 @@ import styles from './EURiskExplorer.module.css'
 export default function EURiskExplorer() {
   const [activeTier, setActiveTier] = useState('high')
   const [view, setView] = useState('overview') // overview | provider | deployer | annex
-  const tier = EU_RISK_TIERS.find(t => t.id === activeTier)
 
   return (
     <div className={`${styles.wrap} fade-in`}>
@@ -38,8 +37,9 @@ export default function EURiskExplorer() {
         ))}
       </div>
 
-      {/* Tier detail */}
-      <div className={styles.detail} style={{ borderColor: tier.border, background: tier.bg }}>
+      {/* Tier detail. All tiers are rendered so search engines can read them; inactive ones are hidden. */}
+      {EU_RISK_TIERS.map(tier => (
+      <div key={tier.id} hidden={tier.id !== activeTier} className={styles.detail} style={{ borderColor: tier.border, background: tier.bg }}>
         <div className={styles.detailHeader}>
           <div>
             <div className={styles.detailTitle} style={{ color: tier.color }}>
@@ -64,8 +64,7 @@ export default function EURiskExplorer() {
         )}
 
         {/* Content */}
-        {(tier.id !== 'high' || view === 'overview') && (
-          <div>
+        <div hidden={tier.id === 'high' && view !== 'overview'}>
             <p className="section-label" style={{ marginTop: '1.25rem' }}>
               {tier.id === 'unacceptable' ? 'Prohibited practices' : 'Examples'}
             </p>
@@ -106,11 +105,10 @@ export default function EURiskExplorer() {
                 </ul>
               </>
             )}
-          </div>
-        )}
+        </div>
 
-        {tier.id === 'high' && view === 'annex' && (
-          <div className={styles.annexGrid}>
+        {tier.id === 'high' && (
+          <div hidden={view !== 'annex'} className={styles.annexGrid}>
             {tier.annexIII.map((sec, i) => (
               <div key={i} className={styles.annexCard}>
                 <div className={styles.annexSector}>{sec.sector}</div>
@@ -122,8 +120,8 @@ export default function EURiskExplorer() {
           </div>
         )}
 
-        {tier.id === 'high' && view === 'annexI' && (
-          <div>
+        {tier.id === 'high' && (
+          <div hidden={view !== 'annexI'}>
             <p className={styles.note}>{tier.annexIIntro}</p>
             {Object.entries(tier.annexISections).map(([section, note]) => (
               <div key={section}>
@@ -145,8 +143,8 @@ export default function EURiskExplorer() {
           </div>
         )}
 
-        {tier.id === 'high' && view === 'provider' && (
-          <div>
+        {tier.id === 'high' && (
+          <div hidden={view !== 'provider'}>
             <p style={{ fontSize: '13px', color: 'var(--ink3)', marginBottom: '1rem', marginTop: '0.5rem' }}>
               All must be completed before placing a high-risk AI system on the EU market or putting it into service.
             </p>
@@ -164,8 +162,8 @@ export default function EURiskExplorer() {
           </div>
         )}
 
-        {tier.id === 'high' && view === 'deployer' && (
-          <div>
+        {tier.id === 'high' && (
+          <div hidden={view !== 'deployer'}>
             <p style={{ fontSize: '13px', color: 'var(--ink3)', marginBottom: '1rem', marginTop: '0.5rem' }}>
               Obligations for organisations <em>using</em> a high-risk AI system — not the developer.
             </p>
@@ -180,10 +178,11 @@ export default function EURiskExplorer() {
           </div>
         )}
       </div>
+      ))}
 
       {/* Roles section */}
       <div className={styles.rolesSection}>
-        <h3 className={styles.sectionHeading}>Who does the AI Act apply to?</h3>
+        <h2 className={styles.sectionHeading}>Who does the AI Act apply to?</h2>
         <div className={styles.rolesGrid}>
           {EU_ROLES.map(role => (
             <div key={role.role} className={`card ${styles.roleCard}`}>

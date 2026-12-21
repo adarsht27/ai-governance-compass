@@ -88,7 +88,7 @@ function Results({ answers, onReset }) {
   return (
     <div className={`${styles.results} fade-in`}>
       <div className={styles.resultsHeader}>
-        <h3 className={styles.resultsTitle}>Your compliance profile</h3>
+        <h1 className={styles.resultsTitle}>Your compliance profile</h1>
         <div className={`${styles.resultActions} no-print`}>
           <button type="button" className={styles.resetBtn} onClick={() => window.print()}>Save as PDF</button>
           <button type="button" className={styles.resetBtn} onClick={onReset}>← Start over</button>

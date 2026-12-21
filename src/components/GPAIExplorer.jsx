@@ -59,7 +59,7 @@ export default function GPAIExplorer() {
       </div>
 
       <div className={styles.valueChain}>
-        <h3 className={styles.sectionHeading}>GPAI in the AI value chain</h3>
+        <h2 className={styles.sectionHeading}>GPAI in the AI value chain</h2>
         <div className={styles.chainGrid}>
           {VALUE_CHAIN.map((item, i) => (
             <div key={i} className={`card ${styles.chainCard}`}>
