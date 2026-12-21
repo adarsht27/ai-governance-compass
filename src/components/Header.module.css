@@ -17,10 +17,11 @@
 }
 
 .brand {
-  display: flex; align-items: center; gap: 0.75rem;
   padding: 0.85rem 0;
   flex-shrink: 0;
 }
+.brand:hover { text-decoration: none; }
+.menuBtn { display: none; }
 
 
 
@@ -57,6 +58,7 @@
   white-space: nowrap;
 }
 .tab:hover {
+  text-decoration: none;
   background: var(--paper2);
   color: var(--ink);
 }
@@ -66,9 +68,21 @@
   font-weight: 500;
 }
 
-@media (max-width: 768px) {
-  .inner { gap: 0.5rem; }
-  .nav { gap: 2px; }
-  .tab { padding: 5px 9px; font-size: 12px; }
+/* Below this width the nine tabs no longer fit, so they fold into a menu. */
+@media (max-width: 1080px) {
+  .inner { flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; padding: 0 1rem; overflow: visible; }
   .title { font-size: 15px; }
+  .menuBtn {
+    display: inline-flex; align-items: center; gap: 6px;
+    min-height: 40px; padding: 8px 12px;
+    font-size: 13px; font-weight: 500; color: var(--ink);
+    border: 1px solid var(--border-strong); border-radius: var(--radius); background: #fff;
+  }
+  .nav { display: none; }
+  .navOpen {
+    display: flex; flex-direction: column; flex-basis: 100%;
+    max-height: calc(100vh - 80px); overflow-y: auto; padding-bottom: 0.75rem;
+  }
+  .tab { padding: 11px 12px; font-size: 15px; }
 }
+@media (max-width: 420px) { .subtitle { display: none; } }

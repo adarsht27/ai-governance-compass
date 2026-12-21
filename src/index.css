@@ -16,7 +16,7 @@
   --uk-teal: #1a5276;
   --uk-teal-light: #eaf4fb;
   --uk-teal-mid: #aed6f1;
-  --amber: #b7770d;
+  --amber: #8f5c0a;
   --amber-light: #fef9ee;
   --amber-mid: #f9e4b0;
   --green: #1e6b45;
@@ -105,3 +105,9 @@ button { font-family: var(--font-body); cursor: pointer; border: none; backgroun
 .about .cardLabel { color: var(--ink); }
 
 .checked-line { font-size: 11px; font-family: var(--font-mono); color: var(--ink3); margin-top: 0.5rem; }
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; }
+  .fade-in { animation: none; }
+}

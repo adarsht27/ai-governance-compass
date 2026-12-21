@@ -43,7 +43,7 @@ export const EU_RISK_TIERS = [
     id: "high",
     label: "High risk",
     shortLabel: "High risk",
-    color: "#b7770d",
+    color: "#8f5c0a",
     bg: "#fef9ee",
     border: "#f9e4b0",
     icon: "▲",
@@ -344,7 +344,7 @@ export const UK_PRINCIPLES = [
     source: WHITE_PAPER, lastChecked: CHECKED, verified: false,
     label: "Contestability & redress",
     icon: "🔄",
-    color: "#b7770d",
+    color: "#8f5c0a",
     description: "People should have meaningful ability to challenge AI decisions and seek redress for harms.",
     keyQuestions: [
       "Can affected individuals find out how an AI decision was made?",
@@ -427,7 +427,7 @@ export const UK_KEY_LAWS = [
     label: "AI-specific legislation",
     shortLabel: "AI Bill",
     status: "No government AI Bill before Parliament",
-    color: "#b7770d",
+    color: "#8f5c0a",
     description: "The UK still has no AI Act.",
     keyProvisions: [
       "The Private Member’s Artificial Intelligence (Regulation) Bill lapsed with the 2024–26 session",

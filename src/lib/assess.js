@@ -32,6 +32,19 @@ const FINDINGS = [
   { id: 'uk_platform', area: 'uk', questions: ['q_uk_platform'] },
 ]
 
+// Counts every question until an answer rules it out, so the total only ever shrinks.
+export function progress(answers) {
+  const live = liveAnswers(answers)
+  const ruledOut = new Set()
+  for (const q of QUESTIONS) {
+    const parent = q.depends?.id
+    if (parent && (ruledOut.has(parent) || (live[parent]?.length && isDisabled(q, live)))) ruledOut.add(q.id)
+  }
+  const open = QUESTIONS.filter(q => !ruledOut.has(q.id))
+  const answered = open.filter(q => q.type === 'multi' ? live[q.id]?.length : live[q.id] !== undefined)
+  return { answered: answered.length, total: open.length }
+}
+
 export function assess(answers) {
   const live = liveAnswers(answers)
   const where = live.q_jurisdiction ?? []

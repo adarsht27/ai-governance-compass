@@ -1,5 +1,6 @@
 import { ALL_FACTS } from '../data/all.js'
 import { formatDate, latestChecked } from '../lib/dates.js'
+import { linkProps } from '../lib/link.js'
 import styles from './Hero.module.css'
 
 const CARDS = [
@@ -35,15 +36,15 @@ export default function Hero({ onNavigate }) {
 
       <div className={styles.grid}>
         {CARDS.map(card => (
-          <button
+          <a
             key={card.id}
             className={`${styles.card} ${styles[card.color]}`}
-            onClick={() => onNavigate(card.id)}
+            {...linkProps(card.id, onNavigate)}
           >
             <span className={styles.cardIcon}>{card.icon}</span>
             <div className={styles.cardLabel}>{card.label}</div>
             <div className={styles.cardDesc}>{card.desc}</div>
-          </button>
+          </a>
         ))}
       </div>
     </div>

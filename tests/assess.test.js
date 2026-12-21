@@ -64,3 +64,14 @@ test('question wording follows the Article', () => {
 })
 test('the open-source exemption names its systemic-risk limit', () =>
   assert.match(RESULT_CARDS.gpai.openBody, /systemic risk/))
+
+import { progress } from '../src/lib/assess.js'
+test('progress never moves its target further away', () => {
+  const steps = [{}, { q_role: 'provider' }, { q_role: 'provider', q_jurisdiction: ['eu'] }, { q_role: 'provider', q_jurisdiction: ['eu'], q_is_ai: 'no' }]
+  const totals = steps.map(a => progress(a).total)
+  assert.equal(totals[0], QUESTIONS.length)
+  totals.slice(1).forEach((total, i) => assert.ok(total <= totals[i], totals.join()))
+  assert.ok(totals[3] < totals[2])
+  assert.equal(progress(steps[3]).answered, 3)
+  assert.equal(progress({ q_jurisdiction: [] }).total, QUESTIONS.length)
+})

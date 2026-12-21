@@ -4,7 +4,7 @@
 .subhead { font-size: 15px; color: var(--ink2); max-width: 620px; margin-bottom: 0.75rem; }
 .keyFact { background: var(--uk-teal-light); border: 1px solid var(--uk-teal-mid); border-radius: var(--radius); padding: 12px 14px; font-size: 13px; color: var(--ink2); line-height: 1.6; }
 
-.viewSwitcher { display: flex; gap: 6px; margin-bottom: 1.5rem; }
+.viewSwitcher { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1.5rem; }
 .switchBtn { font-size: 13px; padding: 7px 16px; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; color: var(--ink3); transition: all var(--transition); }
 .switchBtn:hover { background: var(--paper2); color: var(--ink); }
 .switchActive { background: var(--uk-teal); color: #fff; border-color: var(--uk-teal); }

@@ -1,8 +1,8 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { QUESTIONS, LINKS } from '../data/questions.js'
 import { RESULT_CARDS, UK_STEPS_SHORT, RESOURCES } from '../data/results.js'
 import { DATES } from '../data/dates.js'
-import { assess, isDisabled } from '../lib/assess.js'
+import { assess, isDisabled, progress } from '../lib/assess.js'
 import { formatDate, todayISO } from '../lib/dates.js'
 import Checked from './Checked.jsx'
 import { RESULT_FACTS } from '../data/all.js'
@@ -83,11 +83,16 @@ function Results({ answers, onReset }) {
   const uk = result.findings.filter(f => f.id.startsWith('uk_'))
   const card = f => <Card key={f.id} id={f.id} finding={f} duties={result.duties} answers={answers} />
 
+  useEffect(() => window.scrollTo(0, 0), [])
+
   return (
     <div className={`${styles.results} fade-in`}>
       <div className={styles.resultsHeader}>
         <h3 className={styles.resultsTitle}>Your compliance profile</h3>
-        <button className={styles.resetBtn} onClick={onReset}>← Start over</button>
+        <div className={`${styles.resultActions} no-print`}>
+          <button type="button" className={styles.resetBtn} onClick={() => window.print()}>Save as PDF</button>
+          <button type="button" className={styles.resetBtn} onClick={onReset}>← Start over</button>
+        </div>
       </div>
 
       <div className={styles.jurisdictions}>
@@ -117,7 +122,7 @@ function Results({ answers, onReset }) {
         </div>
       )}
 
-      <div className={styles.resourcesBox}>
+      <div className={`${styles.resourcesBox} no-print`}>
         <p className="section-label">Official support resources</p>
         <div className={styles.resourcesGrid}>
           {RESOURCES.map(r => (
@@ -152,11 +157,8 @@ export default function Assessment() {
 
   const sections = [...new Set(QUESTIONS.map(q => q.section))]
 
-  const allAnswered = QUESTIONS.every(q => {
-    if (isDisabled(q, answers)) return true
-    if (q.type === 'multi') return (answers[q.id] || []).length > 0
-    return answers[q.id] !== undefined
-  })
+  const { answered, total } = progress(answers)
+  const allAnswered = answered === total
 
   if (submitted) return <Results answers={answers} onReset={() => { setAnswers({}); setSubmitted(false) }} />
 
@@ -171,6 +173,11 @@ export default function Assessment() {
           Each question includes a <strong>?</strong> button with an official definition and source link.
         </p>
         <Checked entries={RESULT_FACTS} />
+      </div>
+
+      <div className={styles.progress}>
+        <progress value={answered} max={total} aria-label="Questions answered" />
+        <span>{answered} of {total} answered</span>
       </div>
 
       <form onSubmit={e => { e.preventDefault(); setSubmitted(true) }} noValidate>
@@ -189,7 +196,7 @@ export default function Assessment() {
                         <InfoTip text={q.definition} link={q.defLink} linkLabel={q.defLinkLabel} />
                       )}
                     </div>
-                    {disabled && <p className={styles.disabledNote}>Answer the previous question to unlock this one</p>}
+                    {disabled && <p className={styles.disabledNote}>{answers[q.depends.id]?.length ? 'Not needed, based on your answers' : 'Answer the earlier question to unlock this one'}</p>}
 
                     {!disabled && q.type === 'single' && (
                       <div className={styles.optionList}>

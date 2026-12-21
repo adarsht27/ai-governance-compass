@@ -25,7 +25,7 @@ export default function Timeline() {
 
       <div className={styles.timeline}>
         {eu.map((item, i) => (
-          <div key={item.label} className={`${styles.item} ${styles[item.status] ?? ''}`}>
+          <div key={item.label} className={styles.item}>
             <div className={styles.connector}>
               <div className={styles.dot} style={{ background: STATUS_COLORS[item.status] }} />
               {i < eu.length - 1 && <div className={styles.line} />}

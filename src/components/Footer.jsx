@@ -1,5 +1,6 @@
 import { ALL_FACTS } from '../data/all.js'
 import { formatDate, latestChecked } from '../lib/dates.js'
+import { SITE } from '../data/pages.js'
 import styles from './Footer.module.css'
 
 export default function Footer() {
@@ -30,6 +31,7 @@ export default function Footer() {
       <div className={styles.disclaimer}>
         For educational and research purposes only. This tool synthesises publicly available regulatory guidance and does not constitute legal advice.
         Always consult the source regulation and qualified legal counsel for compliance decisions. Latest fact check {formatDate(latestChecked(ALL_FACTS))}.
+        {SITE.goatcounter && ' Visits are counted without cookies, using GoatCounter.'}
       </div>
     </footer>
   )

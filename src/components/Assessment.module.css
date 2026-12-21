@@ -94,7 +94,7 @@
 
 /* Disabled questions */
 .questionDisabled {
-  opacity: 0.45;
+  color: var(--ink3);
   pointer-events: none;
   background: var(--paper2);
   border-radius: var(--radius);
@@ -160,3 +160,9 @@
 .dutyBlock ul { padding-left: 1.2rem; }
 .oblDetail p { margin-top: 6px; }
 .checked { font-size: 11px; font-family: var(--font-mono); color: var(--ink3); margin-top: 8px; }
+
+.progress { position: sticky; top: 72px; z-index: 20; display: flex; align-items: center; gap: 10px; padding: 8px 0; margin-bottom: 1rem; background: var(--paper); font-size: 13px; color: var(--ink2); }
+.progress progress { flex: 1; height: 8px; accent-color: var(--eu-blue); }
+.resultActions { display: flex; gap: 8px; flex-wrap: wrap; }
+@media print { .oblCard, .ukStep { break-inside: avoid; } }
+.questionDisabled .qText { color: var(--ink3); }

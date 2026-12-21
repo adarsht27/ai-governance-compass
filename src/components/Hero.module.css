@@ -29,7 +29,9 @@
 }
 
 .card {
+  display: block;
   text-align: left;
+  color: inherit;
   padding: 1.25rem;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
@@ -39,6 +41,7 @@
   box-shadow: var(--shadow-sm);
 }
 .card:hover {
+  text-decoration: none;
   transform: translateY(-2px);
   box-shadow: var(--shadow);
   border-color: var(--border-strong);

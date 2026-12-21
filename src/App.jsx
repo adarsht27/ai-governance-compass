@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
-import { tabFromHash } from './lib/route.js'
+import { PAGES } from './data/pages.js'
+import { tabFromPath, pathFor } from './lib/route.js'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import EURiskExplorer from './components/EURiskExplorer.jsx'
@@ -13,32 +14,31 @@ import Updates from './components/Updates.jsx'
 import Footer from './components/Footer.jsx'
 import styles from './App.module.css'
 
-const TABS = [
-  { id: 'home', label: 'Overview' },
-  { id: 'eu_risk', label: 'EU Risk Tiers' },
-  { id: 'gpai', label: 'GPAI Models' },
-  { id: 'uk', label: 'UK Framework' },
-  { id: 'compare', label: 'EU vs UK' },
-  { id: 'timeline', label: 'Timeline' },
-  { id: 'assess', label: '⚡ Self-Assessment' },
-  { id: 'updates', label: '📡 Updates' },
-  { id: 'about', label: 'About' },
-]
+const BASE = import.meta.env.BASE_URL
 
-export default function App() {
-  const currentTab = () => tabFromHash(window.location.hash, TABS.map(t => t.id))
-  const [activeTab, setTab] = useState(currentTab)
-  const setActiveTab = id => { window.location.hash = `/${id}` }
+// initialTab is set when pages are prerendered, where there is no address bar.
+export default function App({ initialTab }) {
+  const [activeTab, setTab] = useState(() => initialTab ?? tabFromPath(window.location.pathname, BASE))
+
+  const show = id => {
+    setTab(id)
+    document.title = PAGES.find(p => p.id === id).title
+    window.scrollTo(0, 0)
+  }
+  const navigate = id => {
+    window.history.pushState(null, '', pathFor(id, BASE))
+    show(id)
+    window.goatcounter?.count?.({ path: window.location.pathname })
+  }
 
   useEffect(() => {
-    const onHashChange = () => { setTab(currentTab()); window.scrollTo(0, 0) }
-    window.addEventListener('hashchange', onHashChange)
-    return () => window.removeEventListener('hashchange', onHashChange)
+    const onPopState = () => show(tabFromPath(window.location.pathname, BASE))
+    window.addEventListener('popstate', onPopState)
+    return () => window.removeEventListener('popstate', onPopState)
   }, [])
 
   const renderContent = () => {
     switch (activeTab) {
-      case 'home': return <Hero onNavigate={setActiveTab} />
       case 'eu_risk': return <EURiskExplorer />
       case 'gpai': return <GPAIExplorer />
       case 'uk': return <UKFramework />
@@ -46,14 +46,14 @@ export default function App() {
       case 'timeline': return <Timeline />
       case 'assess': return <Assessment />
       case 'updates': return <Updates />
-      case 'about': return <About onNavigate={setActiveTab} />
-      default: return <Hero onNavigate={setActiveTab} />
+      case 'about': return <About onNavigate={navigate} />
+      default: return <Hero onNavigate={navigate} />
     }
   }
 
   return (
     <div className={styles.app}>
-      <Header activeTab={activeTab} onTabChange={setActiveTab} tabs={TABS} />
+      <Header activeTab={activeTab} onNavigate={navigate} />
       <main className={styles.main}>
         {renderContent()}
       </main>
