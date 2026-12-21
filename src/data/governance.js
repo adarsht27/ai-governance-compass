@@ -1,5 +1,9 @@
 // ─── EU AI ACT DATA ──────────────────────────────────────────────────────────
-// Source: Regulation (EU) 2024/1689, artificialintelligenceact.eu
+// Source: Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744
+const AI_ACT = 'https://eur-lex.europa.eu/eli/reg/2024/1689/oj'
+const OMNIBUS = 'https://eur-lex.europa.eu/eli/reg/2026/1744/oj'
+const GPAI_GUIDANCE = 'https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers'
+const CHECKED = '2026-12-21'
 
 export const EU_TIMELINE = [
   { date: "1 Aug 2024", label: "Act enters into force", status: "done", detail: "Regulation (EU) 2024/1689 officially entered into force." },
@@ -22,19 +26,20 @@ export const EU_RISK_TIERS = [
     border: "#f5c6c2",
     icon: "⊗",
     article: "Article 5",
-    status: "Banned outright — Feb 2025",
+    source: OMNIBUS, lastChecked: CHECKED,
+    status: "Banned since 2 Feb 2025; two bans added from 2 Dec 2026",
     description: "AI practices incompatible with EU fundamental rights. Banned from the EU market.",
     examples: [
       "Subliminal or deceptive manipulation causing significant harm",
       "Exploiting vulnerabilities of age, disability, or socioeconomic status",
-      "Biometric categorisation inferring race, politics, religion, sexual orientation",
-      "Social scoring by public authorities causing detrimental treatment",
+      "Biometric categorisation inferring race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation",
+      "Social scoring, by anyone, leading to unjustified or out-of-context detrimental treatment",
       "Predictive policing based solely on profiling / personality traits",
       "Compiling facial recognition databases via untargeted scraping",
       "Emotion recognition in workplaces or educational institutions (except medical/safety)",
       "Real-time remote biometric ID in public spaces for law enforcement (narrow exceptions only)",
-      "AI generating non-consensual intimate images (nudifier apps) — banned from 2 Dec 2026",
-      "AI generating child sexual abuse material (CSAM) — banned from 2 Dec 2026"
+      "AI generating non-consensual intimate material (\"nudifier\" apps), from 2 Dec 2026",
+      "AI generating child sexual abuse material, from 2 Dec 2026"
     ],
     obligations: [],
     penalties: "€35M or 7% of global annual turnover (whichever is higher)",
@@ -49,74 +54,105 @@ export const EU_RISK_TIERS = [
     bg: "#fef9ee",
     border: "#f9e4b0",
     icon: "▲",
-    article: "Articles 6–17, Annex III",
-    status: "Annex III: 2 Dec 2027 | Annex I: 2 Aug 2028 (Digital Omnibus)",
+    article: "Art. 6, Annex I and III",
+    source: OMNIBUS, lastChecked: CHECKED,
+    status: "Annex III: 2 Dec 2027 | Annex I: 2 Aug 2028",
     description: "AI systems that significantly impact health, safety, or fundamental rights. Subject to strict pre-market conformity assessment and ongoing obligations.",
     annexIII: [
       { sector: "Biometrics", uses: ["Remote biometric ID systems", "Biometric categorisation inferring sensitive attributes", "Emotion recognition systems"] },
-      { sector: "Critical infrastructure", uses: ["Safety components in energy, water, transport, digital infrastructure management"] },
+      { sector: "Critical infrastructure", uses: ["Safety components in managing critical digital infrastructure, road traffic, or the supply of water, gas, heating or electricity"] },
       { sector: "Education & training", uses: ["Access/admission/assignment to educational institutions", "Evaluating learning outcomes", "Assessing appropriate education level", "Monitoring prohibited behaviour during tests"] },
-      { sector: "Employment", uses: ["Targeted job advertising", "CV screening and filtering", "Evaluating candidates in interviews", "Promotion, termination, task allocation", "Performance monitoring and evaluation"] },
-      { sector: "Essential services", uses: ["Benefits eligibility and allocation by public authorities", "Creditworthiness evaluation (except fraud detection)", "Emergency call prioritisation (police, fire, medical)", "Health/life insurance risk assessment and pricing"] },
+      { sector: "Employment and access to self-employment", uses: ["Targeted job advertising", "CV screening and filtering", "Evaluating candidates in interviews", "Promotion, termination, task allocation", "Performance monitoring and evaluation"] },
+      { sector: "Essential services", uses: ["Benefits eligibility and allocation by public authorities", "Creditworthiness evaluation (except fraud detection)", "Emergency call prioritisation (police, fire, medical)", "Life and health insurance risk assessment and pricing"] },
       { sector: "Law enforcement", uses: ["Individual risk assessment for victimhood", "Polygraphs", "Evidence reliability evaluation", "Offending/re-offending risk assessment", "Profiling during criminal investigations"] },
       { sector: "Migration & asylum", uses: ["Polygraphs in migration contexts", "Irregular migration / health risk assessments", "Asylum/visa/residence permit examination", "Individual detection and recognition at borders"] },
-      { sector: "Justice & democracy", uses: ["AI in legal research / applying law to facts", "Alternative dispute resolution AI", "Influencing election/referendum outcomes or voting behaviour"] }
+      { sector: "Justice & democracy", uses: ["AI assisting judicial authorities to research and apply the law", "Alternative dispute resolution AI", "Influencing election/referendum outcomes or voting behaviour"] }
     ],
-    examples: [],
+    examples: [
+      "Employment: CV screening, interview evaluation, promotion and termination decisions",
+      "Education: access to institutions, learning outcome assessment, exam monitoring",
+      "Credit scoring, life and health insurance pricing, essential public benefit allocation",
+      "Safety components in critical digital infrastructure, road traffic and utilities",
+      "Law enforcement: victim and offender risk assessment, evidence evaluation, profiling",
+      "Migration, asylum and border management",
+      "Administration of justice and AI influencing elections or voting behaviour",
+      "Remote biometric identification, biometric categorisation and emotion recognition"
+    ],
+    annexIIntro: "AI that is a product, or a safety component of a product, covered by EU product legislation is high-risk if that product needs third-party conformity assessment (Art. 6(1)). Obligations apply from 2 August 2028. Which section of Annex I the legislation is in decides how much of the AI Act applies.",
+    annexISections: {
+      A: "Section A: the AI Act’s high-risk requirements apply, checked within the product’s own conformity assessment.",
+      B: "Section B: only Art. 6(1), 60a and 102–112 of the AI Act apply directly; requirements arrive through the sector legislation (Art. 2(2))."
+    },
+    annexIFootnote: "Not every use of AI in these products is a safety function: systems used only for user assistance, performance optimisation, convenience or quality control are not safety components unless their failure would endanger health or safety (Art. 6(1a)–(1b)).",
+    annexI: [
+      { section: "A", sector: "Medical devices and diagnostics", law: "Regulations (EU) 2017/745 and 2017/746", examples: ["Software that is a medical device", "AI safety functions in diagnostic equipment"] },
+      { section: "A", sector: "Toys", law: "Directive 2009/48/EC", examples: ["AI safety functions in connected toys"] },
+      { section: "A", sector: "Lifts and cableways", law: "Directive 2014/33/EU, Regulation (EU) 2016/424", examples: ["AI that controls safety functions"] },
+      { section: "A", sector: "Pressure, gas and explosive-atmosphere equipment", law: "Directives 2014/68/EU and 2014/34/EU, Regulation (EU) 2016/426", examples: ["AI shut-off or protective functions"] },
+      { section: "A", sector: "Radio and personal protective equipment", law: "Directive 2014/53/EU, Regulation (EU) 2016/425", examples: ["AI safety functions in wearables"] },
+      { section: "A", sector: "Recreational craft", law: "Directive 2013/53/EU", examples: ["AI safety functions on leisure boats"] },
+      { section: "B", sector: "Machinery", law: "Regulation (EU) 2023/1230", examples: ["AI safety functions in industrial robots"] },
+      { section: "B", sector: "Motor vehicles", law: "Regulations (EU) 2018/858 and 2019/2144", examples: ["Driver assistance and automated driving"] },
+      { section: "B", sector: "Agricultural and two or three-wheel vehicles", law: "Regulations (EU) 167/2013 and 168/2013", examples: ["Automated safety functions"] },
+      { section: "B", sector: "Rail", law: "Directive (EU) 2016/797", examples: ["Signalling and train control"] },
+      { section: "B", sector: "Marine equipment", law: "Directive 2014/90/EU", examples: ["Navigation safety equipment"] },
+      { section: "B", sector: "Civil aviation", law: "Regulations (EC) 300/2008 and (EU) 2018/1139", examples: ["Unmanned aircraft systems", "Aviation security equipment"] }
+    ],
     providerObligations: [
       { id: "rms", label: "Risk management system", detail: "Documented, iterative process throughout the entire lifecycle. Must identify, analyse, evaluate and mitigate risks." },
-      { id: "data", label: "Data governance", detail: "Training, validation and testing data must be relevant, representative, free of errors and complete for the intended purpose. Data governance practices required." },
+      { id: "data", label: "Data governance", detail: "Training, validation and testing data must be relevant, sufficiently representative and, to the best extent possible, free of errors and complete for the intended purpose." },
       { id: "docs", label: "Technical documentation", detail: "Before market placement: detailed technical documentation demonstrating compliance, available to national authorities on request." },
       { id: "logs", label: "Automatic record-keeping", detail: "System must automatically log events relevant to identifying risks and substantial modifications throughout its lifecycle." },
       { id: "transparency", label: "Instructions for use", detail: "Clear, understandable instructions for downstream deployers, including system capabilities, limitations, and human oversight measures." },
       { id: "oversight", label: "Human oversight design", detail: "Design must allow deployers to implement effective human oversight — including ability to understand, monitor, intervene, override, and stop the system." },
       { id: "accuracy", label: "Accuracy, robustness & cybersecurity", detail: "Appropriate and declared accuracy metrics. Resilience to errors, faults, inconsistencies. Protection against adversarial manipulation." },
       { id: "qms", label: "Quality management system", detail: "Documented QMS covering strategy, design, development, testing, deployment, monitoring, corrective actions, and supplier management." },
-      { id: "conformity", label: "Conformity assessment", detail: "Pre-market conformity assessment — either internal (Annex VI) or third-party via Notified Body (Annex VII for certain biometric and critical infrastructure systems)." },
+      { id: "conformity", label: "Conformity assessment", detail: "Before market placement. Most Annex III systems use internal control (Annex VI); biometric systems may need a notified body (Annex VII), for example where no harmonised standard is applied (Art. 43)." },
       { id: "declaration", label: "EU declaration of conformity", detail: "Written declaration that the system meets all applicable requirements. Must be kept for 10 years." },
       { id: "ce", label: "CE marking", detail: "Affix CE marking before placing the system on the EU market." },
-      { id: "register", label: "EU database registration", detail: "Register high-risk AI system in the EU AI Act public database before deployment." },
+      { id: "register", label: "EU database registration", detail: "Register Annex III systems in the EU database before placing them on the market or putting them into service (Art. 49)." },
       { id: "post_market", label: "Post-market monitoring", detail: "Systematic collection and review of performance data throughout the lifecycle. Report serious incidents to national authorities without undue delay." },
-      { id: "literacy", label: "AI literacy (from Feb 2025)", detail: "Ensure sufficient AI literacy for all staff and persons handling the AI system on the provider's behalf." }
+      { id: "literacy", label: "AI literacy", detail: "Take measures to support the AI literacy of staff and others operating AI systems on your behalf (Art. 4)." }
     ],
     deployerObligations: [
       "Assign human oversight to competent, trained individuals",
       "Use the system only for its intended purpose as per instructions",
       "Monitor system operation and suspend if risks detected",
       "Inform provider if serious incidents occur",
-      "Keep logs generated by the system (where technically feasible) for at least 6 months",
-      "For public authorities: conduct a fundamental rights impact assessment before deployment",
-      "Inform individuals that they are subject to high-risk AI decision-making"
+      "Keep logs under your control for at least 6 months",
+      "Inform workers and their representatives before using a high-risk system at work",
+      "Fundamental rights impact assessment: public-law bodies, private providers of public services, and credit or life/health insurance uses (not critical infrastructure)",
+      "Inform individuals that a high-risk system is used in decisions about them"
     ],
     penalties: "€15M or 3% of global annual turnover"
   },
   {
     id: "limited",
-    label: "Limited risk",
+    label: "Transparency (limited) risk",
     shortLabel: "Limited risk",
     color: "#1a3a6e",
     bg: "#eef3fa",
     border: "#b8cce4",
     icon: "◎",
     article: "Article 50",
-    status: "Obligations apply — Aug 2026",
-    description: "Transparency obligations only. Users must know they are interacting with AI or consuming AI-generated content.",
+    source: AI_ACT, lastChecked: CHECKED,
+    status: "Applies since 2 Aug 2026",
+    description: "Transparency obligations. They apply on top of high-risk obligations where both fit.",
     examples: [
-      "Chatbots and conversational AI systems",
-      "AI-generated text, images, audio or video (deepfakes)",
-      "Emotion recognition systems (if not Annex III)",
-      "AI systems generating synthetic media for public information"
+      "Chatbots and other AI that interacts with people",
+      "Generators of synthetic audio, images, video or text",
+      "Deepfakes and AI-written text informing the public",
+      "Emotion recognition and biometric categorisation (which can also be high-risk or prohibited)"
     ],
     providerObligations: [
-      { id: "disclose_ai", label: "Disclose AI nature", detail: "Chatbots must clearly inform users they are interacting with an AI system, unless obvious from context." },
-      { id: "label_synthetic", label: "Label synthetic media", detail: "Deepfakes and AI-generated images/video/audio must be clearly labelled as artificially generated or manipulated." },
-      { id: "label_public", label: "Label AI-generated public content", detail: "AI-generated text published with the purpose of informing the public on matters of public interest must be clearly labelled." }
+      { id: "disclose_ai", label: "Disclose AI interaction", detail: "Design systems so people know they are interacting with AI, unless that is obvious (Art. 50(1))." },
+      { id: "mark_synthetic", label: "Mark synthetic output", detail: "Mark generated audio, images, video and text in a machine-readable, detectable way (Art. 50(2)). Systems on the market before 2 Aug 2026 had until 2 Dec 2026." }
     ],
     deployerObligations: [
-      "Ensure transparency disclosures are implemented as required",
-      "Do not deploy in ways that override provider-level transparency"
+      "Inform people exposed to emotion recognition or biometric categorisation (Art. 50(3))",
+      "Disclose deepfakes, and AI-generated text published to inform the public (Art. 50(4))"
     ],
-    penalties: "€15M or 3% of global annual turnover for non-compliance with transparency rules"
+    penalties: "€15M or 3% of global annual turnover"
   },
   {
     id: "minimal",
@@ -126,8 +162,9 @@ export const EU_RISK_TIERS = [
     bg: "#edf7f1",
     border: "#a9dfc4",
     icon: "○",
-    article: "Recital 47",
-    status: "Unregulated — voluntary codes encouraged",
+    article: "Art. 95",
+    source: AI_ACT, lastChecked: CHECKED,
+    status: "No tier-specific obligations; voluntary codes encouraged",
     description: "The vast majority of AI systems. No specific AI Act obligations apply, but general product safety law and other sector rules still govern.",
     examples: [
       "AI-enabled video games",
@@ -142,7 +179,8 @@ export const EU_RISK_TIERS = [
     ],
     deployerObligations: [
       "General product safety and consumer protection law still applies",
-      "UK GDPR / EU GDPR applies where personal data is processed",
+      "GDPR applies where personal data is processed",
+      "AI literacy measures still apply (Art. 4)",
       "Sector-specific regulations remain in force"
     ],
     penalties: "No AI Act-specific penalties, but other applicable law enforced"
@@ -153,53 +191,83 @@ export const GPAI_TIERS = [
   {
     id: "all_gpai",
     label: "All GPAI model providers",
-    threshold: "Any model trained on >10²³ FLOPs capable of general tasks",
+    threshold: "Models with significant generality; the Commission uses training compute above 10²³ FLOPs as an indicator",
     obligations: [
       "Technical documentation (training process, evaluation results)",
       "Information for downstream providers (capabilities, limitations)",
-      "Copyright Directive compliance policy",
-      "Publish training data summary (using AI Office template)"
+      "Policy to comply with EU copyright law",
+      "Public summary of training content (AI Office template)"
     ],
-    openSource: "Open-weight GPAI models only need copyright compliance + training data summary (unless systemic risk)"
+    openSource: "Models released under a free and open-source licence with public parameters are exempt from the documentation and downstream-information duties (unless they present systemic risk). Copyright policy and training summary still apply.",
+    source: AI_ACT, lastChecked: CHECKED,
   },
   {
     id: "systemic",
     label: "Systemic risk GPAI providers",
-    threshold: "Training compute ≥10²⁵ FLOPs, or designated by AI Office",
+    threshold: "Training compute above 10²⁵ FLOPs (presumption), or designated by the Commission",
     obligations: [
       "All standard GPAI obligations above, PLUS:",
       "Model evaluations including adversarial testing",
       "Systemic risk assessment and mitigation",
-      "Track, document and report serious incidents to AI Office within 2 weeks",
+      "Report serious incidents to the AI Office without undue delay",
       "Adequate cybersecurity protection",
-      "Notify Commission within 2 weeks if compute threshold is met"
+      "Notify the Commission within 2 weeks of meeting the threshold"
     ],
-    codeOfPractice: "GPAI Code of Practice (July 2025): voluntary adherence creates a presumption of conformity. Covers transparency, copyright, and safety/security.",
-    penalty: "€15M or 3% of global annual turnover"
+    codeOfPractice: "Published July 2025. Providers may rely on it to demonstrate compliance until harmonised standards exist (Art. 53(4), 55(2)).",
+    penalty: "€15M or 3% of global annual turnover (Art. 101)",
+    source: AI_ACT, lastChecked: CHECKED,
   }
+]
+
+export const GPAI_NOTES = [
+  {
+    id: "definition",
+    text: "A general-purpose AI model displays significant generality, can competently perform a wide range of distinct tasks, and can be integrated into a variety of downstream systems. Models used only for research, development or prototyping before market release are excluded.",
+    source: AI_ACT, lastChecked: CHECKED
+  },
+  {
+    id: "openSource",
+    text: "Models released under a free and open-source licence, with weights, architecture and usage information public, only need the copyright policy and training content summary, unless they present systemic risk (Art. 53(2)).",
+    source: AI_ACT, lastChecked: CHECKED
+  },
+  {
+    id: "notification",
+    text: "A provider whose model meets the systemic-risk threshold must notify the Commission without delay and within two weeks (Art. 52(1)). It may argue that the model nevertheless presents no systemic risk. The Commission can also designate models, including after an alert from the scientific panel.",
+    source: AI_ACT, lastChecked: CHECKED
+  }
+]
+
+export const VALUE_CHAIN = [
+  { role: "GPAI model provider", eg: "Developers of foundation models", duty: "Technical documentation, information for downstream providers, copyright policy, training summary. With systemic risk: adversarial testing, incident reporting, cybersecurity.", source: AI_ACT, lastChecked: CHECKED, },
+  { role: "Downstream provider", eg: "A company building a product on a foundation model", duty: "Receives documentation from the model provider. Building a high-risk system brings high-risk provider obligations.", source: AI_ACT, lastChecked: CHECKED, },
+  { role: "Deployer", eg: "An organisation using that product professionally", duty: "Uses the system as instructed. If the system is high-risk, deployer obligations apply, including human oversight.", source: AI_ACT, lastChecked: CHECKED, }
 ]
 
 export const EU_ROLES = [
   {
     role: "Provider",
+    source: AI_ACT, lastChecked: CHECKED,
     description: "Develops the AI system and places it on the EU market or puts it into service. Heaviest obligations.",
     whoQualifies: "Software companies, AI startups, in-house teams building AI for others, fine-tuners who substantially modify a base model",
     keyDuties: ["Technical documentation", "Conformity assessment", "CE marking", "Database registration", "Post-market monitoring", "QMS"]
   },
   {
     role: "Deployer",
+    source: OMNIBUS, lastChecked: CHECKED,
     description: "Uses an AI system in a professional context. Must comply even if they did not build the system.",
     whoQualifies: "HR departments using AI screening tools, banks using AI credit scoring, hospitals using AI diagnostics",
-    keyDuties: ["Assign human oversight", "Monitor system operation", "Report incidents to provider", "Fundamental rights impact assessment (public authorities)", "Maintain logs 6 months"]
+    keyDuties: ["Assign human oversight", "Monitor system operation", "Report incidents to provider", "Fundamental rights impact assessment (public services, credit, insurance)", "Keep logs 6 months"]
   },
   {
     role: "Importer",
+    source: AI_ACT, lastChecked: CHECKED,
     description: "Places a third-country provider's AI system on the EU market.",
     whoQualifies: "EU-based distributors, resellers of non-EU AI products",
-    keyDuties: ["Verify conformity assessment was done", "Verify CE marking", "Ensure provider has technical documentation", "10-year record-keeping"]
+    keyDuties: ["Verify conformity assessment was done", "Verify CE marking and declaration", "Check technical documentation and authorised representative", "10-year record-keeping"]
   },
   {
     role: "Distributor",
+    source: AI_ACT, lastChecked: CHECKED,
     description: "Makes an AI system available on the EU market without modifying it.",
     whoQualifies: "App stores, marketplaces distributing AI products",
     keyDuties: ["Verify CE marking and labelling", "Verify provider documentation in place", "Report non-compliant systems to market surveillance authorities"]

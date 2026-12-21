@@ -1,5 +1,9 @@
-import { GPAI_TIERS } from '../data/governance.js'
+import { GPAI_TIERS, GPAI_NOTES, VALUE_CHAIN } from '../data/governance.js'
+import { DATES } from '../data/dates.js'
+import { formatDate } from '../lib/dates.js'
 import styles from './GPAIExplorer.module.css'
+
+const note = id => GPAI_NOTES.find(n => n.id === id).text
 
 export default function GPAIExplorer() {
   return (
@@ -9,21 +13,15 @@ export default function GPAIExplorer() {
         <h2 className={styles.heading}>General-Purpose AI (GPAI) Models</h2>
         <p className={styles.subhead}>
           GPAI models sit outside the four-tier risk system and have their own dedicated obligations.
-          Rules applied from 2 August 2025.
+          Rules apply since {formatDate(DATES.gpai)}.
         </p>
       </div>
 
       <div className={styles.definition}>
         <p className="section-label">Definition</p>
-        <p className={styles.defText}>
-          A GPAI model is any AI model trained using <strong>more than 10²³ FLOPs</strong> (floating point operations)
-          that displays significant generality and is capable of competently performing a wide range of
-          distinct tasks, and can be integrated into a variety of downstream systems. This does not cover
-          models used only for research, development, and prototyping before market release.
-        </p>
+        <p className={styles.defText}>{note('definition')}</p>
         <div className={styles.openSourceNote}>
-          <strong>Open-weight / open-source exception:</strong> GPAI models whose parameters (weights, architecture, usage) are publicly available
-          only need to comply with <em>copyright policy</em> and <em>training data summary</em> — unless they also present systemic risk.
+          <strong>Open-source exception:</strong> {note('openSource')}
         </div>
       </div>
 
@@ -44,7 +42,7 @@ export default function GPAIExplorer() {
             </ul>
             {tier.codeOfPractice && (
               <div className={styles.codePractice}>
-                <strong>GPAI Code of Practice (July 2025):</strong> {tier.codeOfPractice}
+                <strong>GPAI Code of Practice:</strong> {tier.codeOfPractice}
               </div>
             )}
             {tier.openSource && (
@@ -60,11 +58,7 @@ export default function GPAIExplorer() {
       <div className={styles.valueChain}>
         <h3 className={styles.sectionHeading}>GPAI in the AI value chain</h3>
         <div className={styles.chainGrid}>
-          {[
-            { role: 'GPAI model provider', eg: 'OpenAI, Anthropic, Mistral, Google DeepMind', duty: 'Technical documentation, instructions for downstream providers, copyright compliance, training data summary. Systemic risk: adversarial testing, incident reporting, cybersecurity.' },
-            { role: 'Downstream provider', eg: 'Company building a product on top of a foundation model', duty: 'Receives documentation from GPAI provider. If integrating into high-risk AI: must meet high-risk obligations. If substantially modifying: may become a provider.' },
-            { role: 'Deployer', eg: 'Organisation using a downstream product in a professional context', duty: 'Uses system per provider instructions. High-risk deployer obligations apply if the final system is high-risk. Must ensure human oversight.' },
-          ].map((item, i) => (
+          {VALUE_CHAIN.map((item, i) => (
             <div key={i} className={`card ${styles.chainCard}`}>
               <div className={styles.chainRole}>{item.role}</div>
               <div className={styles.chainEg}>{item.eg}</div>
@@ -77,7 +71,7 @@ export default function GPAIExplorer() {
 
       <div className={styles.notificationBox}>
         <div className={styles.notifTitle}>Notification obligation</div>
-        <p>Providers whose GPAI model meets the systemic risk threshold (≥10²⁵ FLOPs) must notify the European Commission <strong>within 2 weeks</strong> of the model meeting this criterion. Providers may argue that despite meeting the threshold, their model does not present systemic risks. The Commission may independently classify a model as systemic following a qualified alert from the scientific panel of independent experts.</p>
+        <p>{note('notification')}</p>
       </div>
     </div>
   )

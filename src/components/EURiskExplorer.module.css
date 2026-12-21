@@ -75,3 +75,6 @@
 .roleDuties li:last-child { border-bottom: none; }
 
 
+
+.note { font-size: 13px; color: var(--ink2); margin: 0.75rem 0; }
+.law { font-size: 10px; font-family: var(--font-mono); color: var(--ink3); margin-bottom: 6px; }
