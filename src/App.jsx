@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { tabFromHash } from './lib/route.js'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import EURiskExplorer from './components/EURiskExplorer.jsx'
@@ -25,7 +26,15 @@ const TABS = [
 ]
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('home')
+  const currentTab = () => tabFromHash(window.location.hash, TABS.map(t => t.id))
+  const [activeTab, setTab] = useState(currentTab)
+  const setActiveTab = id => { window.location.hash = `/${id}` }
+
+  useEffect(() => {
+    const onHashChange = () => { setTab(currentTab()); window.scrollTo(0, 0) }
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
 
   const renderContent = () => {
     switch (activeTab) {
