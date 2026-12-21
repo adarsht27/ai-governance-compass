@@ -105,17 +105,13 @@ Before submitting a pull request:
 - Open an issue describing the change and why it’s needed (screenshots or references appreciated).
 - For regulatory/content changes, include a source link and the “as of” date for the claim.
 
-By contributing, you agree that your contributions may be redistributed under the project’s license(s).
+Contributions are accepted only after agreeing the terms in an issue.
 
 ---
 
 ## License
 
-Code in this repository is licensed under the MIT License.
-
-Non-code content (e.g., regulatory summaries, explanatory text, the self-assessment questions, and other written material) is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
-
-Third-party materials, if any, remain under their respective licenses. If you believe any content is incorrectly attributed or should be removed, please open an issue.
+See [LICENSE](LICENSE). New versions are not open source: code is all rights reserved and written content is CC BY-NC 4.0. Earlier versions remain MIT and CC BY 4.0.
 
 ---
 
