@@ -1,6 +1,8 @@
 import { GPAI_TIERS, GPAI_NOTES, VALUE_CHAIN } from '../data/governance.js'
 import { DATES } from '../data/dates.js'
 import { formatDate } from '../lib/dates.js'
+import Checked from './Checked.jsx'
+import { GPAI_FACTS } from '../data/all.js'
 import styles from './GPAIExplorer.module.css'
 
 const note = id => GPAI_NOTES.find(n => n.id === id).text
@@ -15,6 +17,7 @@ export default function GPAIExplorer() {
           GPAI models sit outside the four-tier risk system and have their own dedicated obligations.
           Rules apply since {formatDate(DATES.gpai)}.
         </p>
+        <Checked entries={GPAI_FACTS} />
       </div>
 
       <div className={styles.definition}>

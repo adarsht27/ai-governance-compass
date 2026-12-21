@@ -1,5 +1,7 @@
 import { useState } from 'react'
-import { COMPARISON } from '../data/governance.js'
+import { COMPARISON, COMPARISON_NOTES } from '../data/governance.js'
+import Checked from './Checked.jsx'
+import { COMPARISON_FACTS } from '../data/all.js'
 import styles from './Comparison.module.css'
 
 export default function Comparison() {
@@ -15,6 +17,7 @@ export default function Comparison() {
           Fifteen governance dimensions compared. The EU takes a rules-based, coercive approach
           while the UK relies on principles-based, mimetic and normative isomorphism pressures.
         </p>
+        <Checked entries={COMPARISON_FACTS} />
       </div>
 
       <div className={styles.legend}>
@@ -64,39 +67,12 @@ export default function Comparison() {
       <div className={styles.synthBox}>
         <h3 className={styles.synthTitle}>Analytical synthesis</h3>
         <div className={styles.synthGrid}>
-          <div>
-            <p className="section-label">Regulatory theory lens</p>
-            <p className={styles.synthText}>
-              The EU AI Act operates primarily through <strong>coercive isomorphism</strong> — legally binding obligations,
-              penalties, and mandatory conformity assessments that force organisations to adopt specific governance structures.
-              The UK framework works through <strong>mimetic and normative isomorphism</strong>: organisations look to peers and
-              professional norms, guided by sector regulators whose authority derives from existing law rather than AI-specific mandates.
-            </p>
-          </div>
-          <div>
-            <p className="section-label">Practical dual-compliance implication</p>
-            <p className={styles.synthText}>
-              Organisations operating in both markets face a "regulatory arbitrage" decision. Since EU obligations are stricter,
-              building to the EU standard generally satisfies UK expectations too — but not vice versa. Enterprises with significant
-              EU exposure are advised to use the EU AI Act as the compliance baseline and treat UK principles as supplementary.
-            </p>
-          </div>
-          <div>
-            <p className="section-label">Structural differences</p>
-            <p className={styles.synthText}>
-              The EU creates new legal categories (provider, deployer, importer), new mandatory processes (conformity assessment,
-              CE marking, EU database), and a new enforcement body (AI Office). The UK adds no new legal categories, no mandatory
-              processes specific to AI, and no new AI regulator — relying instead on the existing regulatory ecosystem.
-            </p>
-          </div>
-          <div>
-            <p className="section-label">Convergence pressures</p>
-            <p className={styles.synthText}>
-              The "Brussels Effect" means UK-based businesses selling into the EU must comply with the EU AI Act regardless.
-              This creates de facto upward harmonisation. The UK signed the Council of Europe AI Convention (Sep 2024),
-              aligning with high-level safety commitments internationally, and may legislate more prescriptively in future.
-            </p>
-          </div>
+          {COMPARISON_NOTES.map(n => (
+            <div key={n.id}>
+              <p className="section-label">{n.title}</p>
+              <p className={styles.synthText}>{n.text}</p>
+            </div>
+          ))}
         </div>
       </div>
     </div>

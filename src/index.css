@@ -103,3 +103,5 @@ button { font-family: var(--font-body); cursor: pointer; border: none; backgroun
   border-color: var(--ink) !important;
 }
 .about .cardLabel { color: var(--ink); }
+
+.checked-line { font-size: 11px; font-family: var(--font-mono); color: var(--ink3); margin-top: 0.5rem; }

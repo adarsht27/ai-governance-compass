@@ -20,10 +20,11 @@ The analytical framing — particularly the EU vs UK comparison structured aroun
 |---|---|
 | **EU Risk Tiers** | All four risk tiers with Annex III sector uses, provider & deployer obligations, penalties, and role definitions (provider / deployer / importer / distributor) |
 | **GPAI Models** | Chapter V obligations, systemic risk threshold (10²⁵ FLOPs), GPAI Code of Practice, and value chain breakdown |
-| **UK Framework** | Five DSIT cross-sectoral principles, nine key sector regulators, and an eight-step compliance pathway |
+| **UK Framework** | Five cross-sectoral principles, key regulators, key legislation and a ten-step compliance pathway |
 | **EU vs UK Comparison** | Fifteen governance dimensions compared with divergence tagging and institutional isomorphism analysis |
-| **Timeline** | Enforcement dates from February 2025 through December 2030, including Digital Omnibus trilogue updates |
-| **Self-Assessment** | Guided questionnaire (18 questions) generating a personalised EU and UK compliance checklist |
+| **Timeline** | Enforcement dates from February 2025 through December 2030, including the Digital Omnibus amendments |
+| **Self-Assessment** | Guided questionnaire (30 questions) generating a personalised EU and UK compliance checklist |
+| **Updates** | What changed in the site’s legal content, and official sources |
 | **About** | Research background, thesis connection, and how the tool is built |
 
 ---
@@ -48,7 +49,7 @@ CSS Modules       — scoped, conflict-free styling
 gh-pages          — GitHub Pages deployment
 ```
 
-All regulatory content lives in `src/data/governance.js` — a single structured data file that powers every module. The entire tool runs statically in the browser.
+All regulatory content lives in `src/data/`, each entry with its source and the date it was last checked. Rules live in `src/lib/` and are tested with `npm test`. The tool runs statically in the browser.
 
 ---
 
@@ -63,9 +64,10 @@ ai-governance-tool/
 │   ├── main.jsx
 │   ├── App.jsx
 │   ├── index.css              # global design tokens
-│   ├── data/
-│   │   └── governance.js      # all regulatory content
+│   ├── data/                  # all regulatory content
+│   ├── lib/                   # dates and assessment rules
 │   └── components/
+└── tests/                     # node:test
 
 ```
 
@@ -73,13 +75,14 @@ ai-governance-tool/
 
 ## Sources
 
-- [EU AI Act — Official text (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) — Regulation (EU) 2024/1689
+- [EU AI Act — Official text (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Regulation (EU) 2024/1689
+- [Digital Omnibus on AI](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — Regulation (EU) 2026/1744
 - [European Commission — AI policy](https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence)
 - [European Commission — Regulatory framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 - [UK DSIT AI White Paper response](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach) — February 2024
 - [Implementing UK AI Regulatory Principles](https://assets.publishing.service.gov.uk/media/65c0b6bd63a23d0013c821a0/implementing_the_uk_ai_regulatory_principles_guidance_for_regulators.pdf)
 
-Content reflects the regulatory landscape as of **May 2026**.
+Each entry in the site shows when it was last checked.
 
 ---
 

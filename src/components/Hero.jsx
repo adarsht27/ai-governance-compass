@@ -1,3 +1,5 @@
+import { ALL_FACTS } from '../data/all.js'
+import { formatDate, latestChecked } from '../lib/dates.js'
 import styles from './Hero.module.css'
 
 const CARDS = [
@@ -5,9 +7,9 @@ const CARDS = [
   { id: 'gpai', icon: '◈', color: 'eu', label: 'GPAI Models', desc: 'General-purpose AI obligations, systemic risk thresholds, and the Code of Practice' },
   { id: 'uk', icon: '⚖', color: 'uk', label: 'UK Framework', desc: 'Five cross-sectoral principles, sector regulators, and compliance steps' },
   { id: 'compare', icon: '⟷', color: 'both', label: 'EU vs UK', desc: 'Side-by-side comparison of 15 governance dimensions with divergence analysis' },
-  { id: 'timeline', icon: '◷', color: 'eu', label: 'Timeline', desc: 'Key enforcement dates from Feb 2025 through to Dec 2030' },
+  { id: 'timeline', icon: '◷', color: 'eu', label: 'Timeline', desc: 'Key dates in the phased rollout, with what applies today' },
   { id: 'assess', icon: '⚡', color: 'assess', label: 'Self-Assessment', desc: 'Answer questions about your AI system to get a tailored compliance checklist' },
-  { id: 'updates', icon: '📡', color: 'about', label: 'Updates', desc: 'Curated recent developments and live feeds from EU and UK regulatory sources' },
+  { id: 'updates', icon: '📡', color: 'about', label: 'Updates', desc: 'What has changed on this site, and official sources to follow' },
   { id: 'about', icon: '◉', color: 'about', label: 'About', desc: 'The research and researcher behind this tool' },
 ]
 
@@ -16,8 +18,8 @@ export default function Hero({ onNavigate }) {
     <div className={`${styles.hero} fade-in`}>
       <div className={styles.eyebrow}>
         <span className="badge badge-eu">Regulation (EU) 2024/1689</span>
-        <span className="badge badge-uk">UK DSIT Framework 2024</span>
-        <span className="badge badge-warn">Updated June 2026</span>
+        <span className="badge badge-uk">UK AI principles</span>
+        <span className="badge badge-warn">Latest fact check {formatDate(latestChecked(ALL_FACTS))}</span>
       </div>
 
       <h1 className={styles.heading}>

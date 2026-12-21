@@ -4,6 +4,10 @@ const AI_ACT = 'https://eur-lex.europa.eu/eli/reg/2024/1689/oj'
 const OMNIBUS = 'https://eur-lex.europa.eu/eli/reg/2026/1744/oj'
 const GPAI_GUIDANCE = 'https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers'
 const CHECKED = '2026-12-21'
+const WHITE_PAPER = 'https://www.gov.uk/government/consultations/ai-regulation-a-pro-innovation-approach-policy-proposals'
+const DUAA = 'https://www.legislation.gov.uk/ukpga/2025/18/contents'
+const OSA = 'https://www.legislation.gov.uk/ukpga/2023/50/contents'
+const EQUALITY = 'https://www.legislation.gov.uk/ukpga/2010/15/contents'
 
 export const EU_RISK_TIERS = [
   {
@@ -264,11 +268,12 @@ export const EU_ROLES = [
 ]
 
 // ─── UK FRAMEWORK DATA ───────────────────────────────────────────────────────
-// Source: DSIT White Paper Response (Feb 2024), Implementing UK AI Regulatory Principles guidance
+// Source: AI regulation White Paper and government response; legislation.gov.uk
 
 export const UK_PRINCIPLES = [
   {
     id: "safety",
+    source: WHITE_PAPER, lastChecked: CHECKED,
     label: "Safety, security & robustness",
     icon: "🛡",
     color: "#1a5276",
@@ -279,12 +284,13 @@ export const UK_PRINCIPLES = [
       "Have you tested for failure modes and edge cases?",
       "Do you have incident detection and response processes?"
     ],
-    regulators: ["HSE (workplace/industrial AI)", "MHRA (medical devices)", "CAA (aviation)", "DESNZ (energy)"],
+    regulators: ["HSE (workplace/industrial AI)", "MHRA (medical devices)", "CAA (aviation)", "Ofgem (energy)"],
     existingLaw: "Health & Safety at Work Act 1974, Product Safety Regulations, sector-specific safety legislation",
     dsitGuidance: "Regulators should publish sector-specific guidance on AI safety risks. Risk-proportionate approach: higher stakes = stricter expectations."
   },
   {
     id: "transparency",
+    source: WHITE_PAPER, lastChecked: CHECKED,
     label: "Transparency & explainability",
     icon: "🔍",
     color: "#1a3a6e",
@@ -295,12 +301,13 @@ export const UK_PRINCIPLES = [
       "Is information about your AI system publicly available?",
       "Do affected individuals receive meaningful information about automated decisions?"
     ],
-    regulators: ["ICO (data protection)", "FCA (financial services)", "CQC (health/social care)"],
-    existingLaw: "UK GDPR Article 22 (automated decision-making), DPA 2018, FCA Consumer Duty",
-    dsitGuidance: "Explainability requirement scales with impact. High-stakes decisions require greater transparency. ICO has published AI and data protection guidance."
+    regulators: ["Information Commission (data protection)", "FCA (financial services)", "CQC (health/social care)"],
+    existingLaw: "UK GDPR Articles 22A–22D (automated decision-making), Data Protection Act 2018, FCA Consumer Duty",
+    dsitGuidance: "Explainability requirement scales with impact. High-stakes decisions require greater transparency. The data protection regulator has published guidance on AI and data protection."
   },
   {
     id: "fairness",
+    source: WHITE_PAPER, lastChecked: CHECKED,
     label: "Fairness",
     icon: "⚖",
     color: "#1e6b45",
@@ -311,12 +318,13 @@ export const UK_PRINCIPLES = [
       "Do outcomes differ inequitably across demographic groups?",
       "Do you have processes to monitor and correct discrimination post-deployment?"
     ],
-    regulators: ["EHRC (equality)", "ICO (data/algorithmic fairness)", "FCA (consumer duty, fair outcomes)"],
+    regulators: ["EHRC (equality)", "Information Commission (data and algorithmic fairness)", "FCA (consumer duty, fair outcomes)"],
     existingLaw: "Equality Act 2010, UK GDPR, FCA Consumer Duty, Public Sector Equality Duty",
     dsitGuidance: "Existing equality law applies to AI decisions. Fairness testing and bias auditing are expected good practice, especially in high-stakes contexts."
   },
   {
     id: "accountability",
+    source: WHITE_PAPER, lastChecked: CHECKED,
     label: "Accountability & governance",
     icon: "📋",
     color: "#7d3c98",
@@ -327,12 +335,13 @@ export const UK_PRINCIPLES = [
       "Are there clear policies covering AI procurement, development, and deployment?",
       "Are staff trained in AI governance and responsible use?"
     ],
-    regulators: ["FCA/PRA (Senior Managers Regime)", "ICO (DPO obligations)", "CQC", "Ofcom"],
+    regulators: ["FCA/PRA (Senior Managers Regime)", "Information Commission (data protection officer duties)", "CQC", "Ofcom"],
     existingLaw: "Companies Act 2006, Senior Managers & Certification Regime (SMCR), UK Corporate Governance Code",
-    dsitGuidance: "Senior management ownership of AI risk is expected. Boards should understand and engage with AI-related risks. Moore Barlow (Sep 2025): AI risk register and audit trails recommended as baseline."
+    dsitGuidance: "Senior management ownership of AI risk is expected. Boards should understand and engage with AI-related risks. An AI risk register and audit trails are a sensible baseline."
   },
   {
     id: "contestability",
+    source: WHITE_PAPER, lastChecked: CHECKED,
     label: "Contestability & redress",
     icon: "🔄",
     color: "#b7770d",
@@ -343,24 +352,23 @@ export const UK_PRINCIPLES = [
       "Have you mapped applicable rights (subject access, human review)?",
       "Can your system pause automated decisions pending human review?"
     ],
-    regulators: ["ICO (subject access rights)", "Financial Ombudsman", "Parliamentary Ombudsman", "Sector ombudsmen"],
-    existingLaw: "UK GDPR Article 22 (right to human review of automated decisions), Consumer Rights Act 2015, Human Rights Act 1998",
+    regulators: ["Information Commission (subject access rights)", "Financial Ombudsman", "Parliamentary Ombudsman", "Sector ombudsmen"],
+    existingLaw: "UK GDPR Articles 22A–22D (safeguards for automated decisions, including human intervention and contesting them), Consumer Rights Act 2015, Human Rights Act 1998",
     dsitGuidance: "Organisations should map existing redress mechanisms and ensure they are effective for AI-impacted decisions. New AI-specific rights may follow future legislation."
   }
 ]
 
 export const UK_REGULATORS = [
-  { name: "ICO", full: "Information Commissioner's Office", focus: "Data protection, algorithmic fairness, automated decision-making", ai_guidance: "Guidance on AI and data protection (2023), Explaining AI decisions" },
-  { name: "FCA", full: "Financial Conduct Authority", focus: "Financial services AI: lending, trading, insurance, robo-advice", ai_guidance: "AI discussion paper (2022), Consumer Duty (2023)" },
-  { name: "CMA", full: "Competition & Markets Authority", focus: "Competition impacts of AI, AI foundation models market study", ai_guidance: "Foundation Models review (2023–24)" },
-  { name: "Ofcom", full: "Office of Communications", focus: "AI in media, broadcast, telecoms; Online Safety Act", ai_guidance: "AI in media guidance, Online Safety Act AI provisions" },
-  { name: "MHRA", full: "Medicines & Healthcare products Regulatory Agency", focus: "AI medical devices, Software as a Medical Device (SaMD)", ai_guidance: "Software and AI as a Medical Device guidance" },
-  { name: "HSE", full: "Health & Safety Executive", focus: "AI in industrial settings, workplace safety", ai_guidance: "Research on AI safety risks in workplaces" },
-  { name: "CQC", full: "Care Quality Commission", focus: "AI in health and social care settings", ai_guidance: "AI in health and social care regulatory approach" },
-  { name: "CAA", full: "Civil Aviation Authority", focus: "AI in aviation, autonomous systems", ai_guidance: "CAP 2262: Regulation of AI in aviation" },
-  { name: "DSIT", full: "Dept for Science, Innovation & Technology", focus: "Central coordination, principles framework, AISI", ai_guidance: "White Paper response (Feb 2024), DSIT Implementing Principles Guidance" },
-  { name: "EHRC", full: "Equality and Human Rights Commission", focus: "AI discrimination, algorithmic bias in employment and services", ai_guidance: "Guidance on AI and the Equality Act 2010; algorithmic decision-making and protected characteristics" },
-  { name: "Ofcom", full: "Office of Communications", focus: "Online Safety Act 2023: AI-generated content, deepfakes, algorithmic recommendations, platform duties", ai_guidance: "Online Safety Act codes of practice; AI-generated illegal content guidance" }
+  { name: "Information Commission", full: "Replaced the Information Commissioner’s Office on 30 September 2026", focus: "Data protection, algorithmic fairness, automated decision-making", ai_guidance: "Guidance on AI and data protection; Explaining decisions made with AI", source: "https://www.legislation.gov.uk/uksi/2026/1015/contents", lastChecked: CHECKED },
+  { name: "FCA", full: "Financial Conduct Authority", focus: "Financial services AI: lending, trading, insurance, advice", ai_guidance: "AI discussion paper (2022); Consumer Duty", source: "https://www.fca.org.uk/", lastChecked: CHECKED, verified: false },
+  { name: "CMA", full: "Competition and Markets Authority", focus: "Competition effects of AI and foundation models", ai_guidance: "Foundation models review", source: "https://www.gov.uk/government/organisations/competition-and-markets-authority", lastChecked: CHECKED, verified: false },
+  { name: "Ofcom", full: "Office of Communications", focus: "Broadcast, telecoms and online safety, including AI-generated content and recommender systems", ai_guidance: "Online Safety Act codes of practice", source: "https://www.ofcom.org.uk/", lastChecked: CHECKED, verified: false },
+  { name: "MHRA", full: "Medicines and Healthcare products Regulatory Agency", focus: "AI as a medical device", ai_guidance: "Software and AI as a Medical Device guidance", source: "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency", lastChecked: CHECKED, verified: false },
+  { name: "HSE", full: "Health and Safety Executive", focus: "AI in industrial settings and workplace safety", ai_guidance: "Research on AI risks at work", source: "https://www.hse.gov.uk/", lastChecked: CHECKED, verified: false },
+  { name: "CQC", full: "Care Quality Commission", focus: "AI in health and social care", ai_guidance: "Approach to AI in health and social care", source: "https://www.cqc.org.uk/", lastChecked: CHECKED, verified: false },
+  { name: "CAA", full: "Civil Aviation Authority", focus: "AI in aviation and autonomous systems", ai_guidance: "Strategy and publications on AI in aviation", source: "https://www.caa.co.uk/", lastChecked: CHECKED, verified: false },
+  { name: "Cabinet Office", full: "Holds AI strategy and the AI Security Institute since July 2026", focus: "Central coordination of AI policy", ai_guidance: "White Paper response (2024), issued by the former DSIT", source: "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet", lastChecked: CHECKED },
+  { name: "EHRC", full: "Equality and Human Rights Commission", focus: "AI discrimination in employment and services", ai_guidance: "Guidance on AI and the Equality Act 2010", source: "https://www.equalityhumanrights.com/", lastChecked: CHECKED, verified: false },
 ]
 
 export const UK_KEY_LAWS = [
@@ -368,95 +376,113 @@ export const UK_KEY_LAWS = [
     id: "duaa",
     label: "Data (Use and Access) Act 2025",
     shortLabel: "DUAA 2025",
-    status: "In force (phased Jun 2025 – Jun 2026)",
+    status: "In force in stages; main data protection changes on 5 Feb 2026",
     color: "#1a5276",
-    description: "Significantly updates UK data governance with direct implications for AI systems.",
+    description: "Amends UK data protection law, with direct effects on AI systems.",
     keyProvisions: [
-      "Relaxes UK GDPR Article 22 restrictions on automated decision-making — more flexibility but fairness safeguards remain",
-      "Revised Data Subject Access Requests (DSARs) — new timelines and exemptions affecting AI transparency",
-      "Stricter duties for children's data processing — AI systems interacting with children face tighter rules",
-      "New complaints procedure for individuals affected by automated decisions",
-      "Provisions affecting AI training datasets and copyright for AI-generated outputs"
+      "UK GDPR Articles 22A–22D replace Article 22: automated decisions are more widely permitted, subject to safeguards",
+      "Controllers must have a process for data protection complaints (since 19 June 2026)",
+      "Higher protection for children must be considered in online services they are likely to use",
+      "Government must report on copyright works and AI systems",
+      "Creating or requesting a non-consensual intimate deepfake of an adult is an offence (since 6 Feb 2026)"
     ],
-    relevantTo: "Any organisation using AI to process personal data, make automated decisions, or operating services used by children"
+    relevantTo: "Any organisation using AI with personal data or for automated decisions",
+    source: DUAA, lastChecked: CHECKED
   },
   {
     id: "osa",
     label: "Online Safety Act 2023",
     shortLabel: "OSA 2023",
-    status: "In force — Ofcom codes of practice being issued 2024–2026",
+    status: "In force; Ofcom codes of practice applying in phases",
     color: "#7d3c98",
-    description: "Imposes duties on platforms to tackle illegal and harmful content including AI-generated deepfakes and harmful algorithmic recommendations.",
+    description: "Puts duties on online services to tackle illegal content and protect children, including content made or ranked by AI.",
     keyProvisions: [
-      "Platforms must proactively tackle AI-generated illegal content (CSAM, terrorism, fraud)",
-      "Non-consensual AI-generated intimate images (deepfakes) — criminal offences added Feb 2026",
-      "Algorithmic curation and recommendation systems must be risk-assessed",
-      "Children's safety duties apply to AI-powered recommendation algorithms",
-      "Ofcom can require platforms to use accredited technology to identify and remove illegal content"
+      "Services must assess and reduce the risk of illegal content, including AI-generated content",
+      "Children’s safety duties cover recommendation algorithms",
+      "Sharing intimate images, including deepfakes, without consent is an offence",
+      "Ofcom can require accredited technology against terrorism and child sexual abuse content",
+      "A December 2026 consultation proposes extending illegal content duties to some AI chatbots"
     ],
-    relevantTo: "Online platforms, social media, search engines, and services deploying AI for content recommendation or moderation"
+    relevantTo: "Online platforms, search services and services that use AI to recommend or moderate content",
+    source: OSA, lastChecked: CHECKED
   },
   {
     id: "equality",
     label: "Equality Act 2010",
     shortLabel: "Equality Act",
-    status: "In force — applied to AI by EHRC guidance",
+    status: "In force; applies to decisions made with AI",
     color: "#1e6b45",
-    description: "Applies directly to AI decisions affecting individuals with protected characteristics.",
+    description: "Applies to AI decisions affecting people with protected characteristics.",
     keyProvisions: [
-      "Direct and indirect discrimination by AI systems is unlawful across 9 protected characteristics",
-      "Public Sector Equality Duty requires public bodies to consider equality impacts of AI deployment",
-      "Employers using AI in recruitment, performance, or termination must ensure no discriminatory outcomes",
-      "AI producing disproportionately adverse outcomes for protected groups may constitute indirect discrimination even without intent"
+      "Direct and indirect discrimination are unlawful across nine protected characteristics",
+      "The Public Sector Equality Duty applies to public bodies deploying AI",
+      "Employers using AI in recruitment, performance or dismissal remain responsible for the outcome",
+      "A neutral rule that disadvantages a protected group can be indirect discrimination without intent, unless justified"
     ],
-    relevantTo: "All organisations using AI in employment, service provision, housing, or education"
+    relevantTo: "Organisations using AI in employment, services, housing or education",
+    source: EQUALITY, lastChecked: CHECKED
   },
   {
     id: "ai_bill",
-    label: "Artificial Intelligence (Regulation) Bill",
-    shortLabel: "AI Regulation Bill",
-    status: "Private Member's Bill — not yet law. Government AI Bill expected 2026",
+    label: "AI-specific legislation",
+    shortLabel: "AI Bill",
+    status: "No government AI Bill before Parliament",
     color: "#b7770d",
-    description: "Proposed legislation to establish an AI Authority with cross-sectoral coordination powers and binding codes of practice.",
+    description: "The UK still has no AI Act.",
     keyProvisions: [
-      "Would establish a statutory AI Authority with binding code-of-practice powers",
-      "Mandatory registration of high-risk AI systems",
-      "Government has signalled a more comprehensive official AI Bill is planned for 2026",
-      "No government backing yet — watch this space for direction of travel"
+      "The Private Member’s Artificial Intelligence (Regulation) Bill lapsed with the 2024–26 session",
+      "Private Members’ Bills can still be introduced, for example the Artificial Intelligence (Consent and Misuse) Bill",
+      "Private Members’ Bills rarely become law without government support"
     ],
-    relevantTo: "Future-watch — signals direction of UK AI legislation"
+    relevantTo: "Watching the direction of UK AI law",
+    source: "https://bills.parliament.uk/bills/4310", lastChecked: CHECKED
   }
 ]
 
 export const UK_COMPLIANCE_STEPS = [
-  { step: 1, label: "Map your AI systems", detail: "Identify every AI system in use or development. Document its purpose, data inputs, outputs, and who is affected." },
-  { step: 2, label: "Identify your regulators", detail: "Determine which sectoral regulators apply. Financial services → FCA. Health → MHRA/CQC. Employment → EHRC/ICO. Multiple regulators may apply simultaneously." },
-  { step: 3, label: "Read sector-specific AI guidance", detail: "Each regulator has published or is publishing sector-specific AI guidance. These are your primary compliance targets, not a single UK AI Act." },
-  { step: 4, label: "Apply the five principles", detail: "For each AI system, assess compliance with safety, transparency, fairness, accountability, and contestability. Document your assessment." },
-  { step: 5, label: "Establish AI governance", detail: "Create an AI risk register. Assign board-level accountability. Develop an AI policy covering procurement, development, and deployment decisions." },
-  { step: 6, label: "Ensure data protection compliance", detail: "UK GDPR applies whenever personal data is processed. Conduct DPIAs for high-risk AI. Review automated decision-making controls (Article 22)." },
-  { step: 7, label: "Build audit trails", detail: "Document how AI systems function, how they were trained, what testing occurred, what monitoring is in place. These records are essential for regulator review." },
-  { step: 8, label: "Check Data (Use and Access) Act 2025 obligations", detail: "If your AI system processes personal data or makes automated decisions, review DUAA 2025. The Act relaxes some Article 22 restrictions but adds new requirements for children's data and automated decision complaints procedures." },
-  { step: 9, label: "Check Online Safety Act 2023 if you run a platform", detail: "If you operate an online platform deploying AI for content recommendation, moderation, or generation, Ofcom's OSA codes of practice apply. Deepfake creation without consent is now a criminal offence (Feb 2026)." },
-  { step: 10, label: "Consider EU AI Act dual compliance", detail: "If you operate in or affect the EU market, EU AI Act obligations apply regardless of where you are based. Building to EU standards satisfies UK principles too." }
+  { step: 1, label: "Map your AI systems", detail: "Identify every AI system in use or development. Record its purpose, data inputs, outputs and who is affected." },
+  { step: 2, label: "Identify your regulators", detail: "Financial services: FCA. Health: MHRA and CQC. Employment and data: EHRC and the Information Commission. Several may apply at once." },
+  { step: 3, label: "Read sector AI guidance", detail: "Your regulator’s guidance is the main reference. There is no single UK AI Act." },
+  { step: 4, label: "Apply the five principles", detail: "Assess each system for safety, transparency, fairness, accountability and contestability, and record the assessment." },
+  { step: 5, label: "Set up AI governance", detail: "Keep an AI risk register, assign board-level accountability and adopt a policy on procurement, development and deployment." },
+  { step: 6, label: "Meet data protection law", detail: "The UK GDPR applies to personal data. Carry out impact assessments for high-risk processing and apply the automated decision-making safeguards (Articles 22A–22D)." },
+  { step: 7, label: "Build audit trails", detail: "Document how systems work, how they were trained and tested, and how they are monitored." },
+  { step: 8, label: "Handle data protection complaints", detail: "Have a process for complaints from data subjects, required since 19 June 2026." },
+  { step: 9, label: "Check the Online Safety Act if you run an online service", detail: "Ofcom’s codes apply to services in scope that use AI to recommend, moderate or generate content." },
+  { step: 10, label: "Check whether the EU AI Act also applies", detail: "It can reach organisations outside the EU. Meeting it helps, but does not replace UK obligations." }
+].map(s => ({ ...s, source: WHITE_PAPER, lastChecked: CHECKED }))
+
+export const UK_NOTES = [
+  {
+    id: "distinction",
+    text: "The UK has no AI-wide statute. In the 2024 framework the government set five principles that existing regulators apply through existing law. It considered, but did not introduce, a statutory duty on regulators to have regard to them.",
+    source: WHITE_PAPER, lastChecked: CHECKED
+  }
 ]
 
 // ─── COMPARISON DATA ─────────────────────────────────────────────────────────
 
 export const COMPARISON = [
-  { dimension: "Legal instrument", eu: "Binding Regulation — directly applicable law in all EU member states", uk: "Principles framework — non-statutory; regulators apply voluntary guidance", divergence: "high" },
-  { dimension: "Scope", eu: "Applies to any provider or deployer whose system affects EU residents (extraterritorial)", uk: "Applies within UK-regulated sectors; no single overarching AI statute", divergence: "high" },
-  { dimension: "Risk classification", eu: "Mandatory four-tier system (unacceptable / high / limited / minimal)", uk: "No mandated classification; each regulator determines risk proportionality", divergence: "high" },
-  { dimension: "Conformity assessment", eu: "Mandatory pre-market conformity assessment for high-risk AI; CE marking required", uk: "No equivalent; sector regulators may require product approval processes", divergence: "high" },
-  { dimension: "Enforcement body", eu: "EU AI Office (GPAI) + national market surveillance authorities (high-risk)", uk: "Existing sectoral regulators (FCA, ICO, CQC, etc.) — no single AI regulator", divergence: "medium" },
-  { dimension: "Penalties", eu: "Up to €35M or 7% global turnover (prohibited); €15M or 3% (high-risk)", uk: "Existing regulator powers (e.g. ICO: up to £17.5M or 4% turnover under UK GDPR)", divergence: "medium" },
-  { dimension: "GPAI / Foundation models", eu: "Dedicated Chapter V: transparency, copyright, systemic risk obligations", uk: "No equivalent legislation; voluntary agreements via AI Safety Institute", divergence: "high" },
-  { dimension: "Transparency obligations", eu: "Specific transparency requirements for chatbots, deepfakes, AI-generated content", uk: "Principle-based; sector regulators (e.g. ICO) issue specific guidance", divergence: "medium" },
-  { dimension: "Human oversight", eu: "Mandatory design requirement for high-risk AI systems", uk: "Expected under accountability and safety principles; no mandated design standard", divergence: "medium" },
-  { dimension: "SME provisions", eu: "Reduced fees, simplified conformity, priority access to regulatory sandboxes", uk: "Proportionality expected but no formal SME carve-outs", divergence: "medium" },
-  { dimension: "Data governance", eu: "Mandatory data quality and governance for high-risk AI training data", uk: "UK GDPR applies; no AI-specific data governance mandate beyond that", divergence: "medium" },
-  { dimension: "Regulatory sandboxes", eu: "National authorities must offer AI regulatory sandboxes", uk: "DRCF AI & Digital Hub, FCA innovation sandbox; ad hoc rather than mandated", divergence: "low" },
-  { dimension: "Post-market monitoring", eu: "Mandatory for high-risk providers: systematic data collection, incident reporting", uk: "Expected as good practice; existing sector obligations apply (e.g. FCA)", divergence: "medium" },
-  { dimension: "AI literacy", eu: "Mandatory from Feb 2025: providers and deployers must ensure staff AI literacy", uk: "Encouraged but not mandated at national level; some regulators include in guidance", divergence: "high" },
-  { dimension: "Isomorphism mechanism", eu: "Primarily coercive (legal mandate, penalties)", uk: "Primarily mimetic + normative (peer pressure, voluntary codes, regulator guidance)", divergence: "high" },
+  { dimension: "Legal instrument", eu: "Binding Regulation — directly applicable law in all EU member states", uk: "Non-statutory principles; regulators apply existing law and their own guidance", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Scope", eu: "Providers and deployers in the EU, and those outside it whose system output is used in the EU", uk: "Applies within UK-regulated sectors; no single overarching AI statute", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Risk classification", eu: "Mandatory four-tier system (unacceptable / high / limited / minimal)", uk: "No mandated classification; each regulator determines risk proportionality", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Conformity assessment", eu: "Mandatory pre-market conformity assessment for high-risk AI; CE marking required", uk: "No equivalent; sector regulators may require product approval processes", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Enforcement body", eu: "EU AI Office (general-purpose models and some systems built on them) and national market surveillance authorities", uk: "Existing sectoral regulators (FCA, Information Commission, CQC, etc.) — no single AI regulator", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Penalties", eu: "Up to €35M or 7% global turnover (prohibited); €15M or 3% (most other breaches)", uk: "Existing regulator powers (e.g. up to £17.5M or 4% turnover under UK GDPR)", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "GPAI / Foundation models", eu: "Dedicated Chapter V: transparency, copyright, systemic risk obligations", uk: "No equivalent legislation; voluntary work with the AI Security Institute", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Transparency obligations", eu: "Specific transparency requirements for chatbots, deepfakes, AI-generated content", uk: "Principle-based; sector regulators issue specific guidance", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Human oversight", eu: "Mandatory design requirement for high-risk AI systems", uk: "Expected under accountability and safety principles; no mandated design standard", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "SME provisions", eu: "Simplified documentation and quality management, priority sandbox access and lower fine caps for SMEs and small mid-caps", uk: "Proportionality expected but no formal SME carve-outs", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Data governance", eu: "Mandatory data quality and governance for high-risk AI training data", uk: "UK GDPR applies; no AI-specific data governance mandate beyond that", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Regulatory sandboxes", eu: "Each Member State must run at least one AI regulatory sandbox by 2 August 2027", uk: "Regulator sandboxes such as the FCA’s; not mandated", divergence: "low", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Post-market monitoring", eu: "Mandatory for high-risk providers: systematic data collection, incident reporting", uk: "Expected as good practice; existing sector obligations apply (e.g. FCA)", divergence: "medium", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "AI literacy", eu: "Providers and deployers must take measures to support staff AI literacy (Art. 4)", uk: "Encouraged but not mandated at national level; some regulators include in guidance", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
+  { dimension: "Isomorphism mechanism", eu: "Primarily coercive (legal mandate, penalties)", uk: "Primarily mimetic + normative (peer pressure, voluntary codes, regulator guidance)", divergence: "high", source: AI_ACT, lastChecked: CHECKED },
 ]
+
+export const COMPARISON_NOTES = [
+  { id: "theory", title: "Regulatory theory lens", text: "The EU AI Act works mainly through coercive isomorphism: binding obligations, penalties and conformity assessment that push organisations to adopt specific governance structures. The UK framework works through mimetic and normative isomorphism: organisations look to peers and professional norms, guided by sector regulators whose authority comes from existing law rather than an AI mandate." },
+  { id: "dual", title: "Practical dual-compliance implication", text: "Organisations in both markets can generally use the stricter EU standard as their baseline and treat the UK principles as supplementary. UK data protection and equality law still apply in their own right." },
+  { id: "structure", title: "Structural differences", text: "The EU creates new legal roles (provider, deployer, importer), new mandatory processes (conformity assessment, CE marking, an EU database) and a new enforcement body (the AI Office). The UK adds no AI-wide legal roles and no AI regulator, relying on the existing ones." },
+  { id: "convergence", title: "Convergence pressures", text: "UK businesses selling into the EU must meet the AI Act, which creates upward harmonisation (the “Brussels effect”). The UK has also signed the Council of Europe AI Convention." }
+].map(n => ({ ...n, source: AI_ACT, lastChecked: CHECKED }))

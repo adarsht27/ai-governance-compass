@@ -4,6 +4,8 @@ import { RESULT_CARDS, UK_STEPS_SHORT, RESOURCES } from '../data/results.js'
 import { DATES } from '../data/dates.js'
 import { assess, isDisabled } from '../lib/assess.js'
 import { formatDate, todayISO } from '../lib/dates.js'
+import Checked from './Checked.jsx'
+import { RESULT_FACTS } from '../data/all.js'
 import styles from './Assessment.module.css'
 
 // ─── TOOLTIP ─────────────────────────────────────────────────────────────────
@@ -168,6 +170,7 @@ export default function Assessment() {
           Questions greyed out depend on earlier answers — complete those first.
           Each question includes a <strong>?</strong> button with an official definition and source link.
         </p>
+        <Checked entries={RESULT_FACTS} />
       </div>
 
       <form onSubmit={e => { e.preventDefault(); setSubmitted(true) }} noValidate>

@@ -1,5 +1,7 @@
 import { EU_MILESTONES, UK_MILESTONES } from '../data/timeline.js'
 import { formatDate, todayISO, withStatus } from '../lib/dates.js'
+import Checked from './Checked.jsx'
+import { TIMELINE_FACTS } from '../data/all.js'
 import styles from './Timeline.module.css'
 
 const STATUS_COLORS = { done: 'var(--green)', next: 'var(--amber)', future: 'var(--ink3)' }
@@ -18,6 +20,7 @@ export default function Timeline() {
         <p className={styles.subhead}>
           The Act uses a phased rollout — different obligations apply at different dates.
         </p>
+        <Checked entries={TIMELINE_FACTS} />
       </div>
 
       <div className={styles.timeline}>

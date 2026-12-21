@@ -245,7 +245,7 @@ export const QUESTIONS = [
   {
     id: 'q_uk_workplace', section: 'UK-specific risks', type: 'yesno',
     text: 'Does your AI system make or influence decisions about employees or job applicants — including hiring, performance evaluation, pay, or dismissal?',
-    definition: 'In the UK, workplace AI must comply with the Equality Act 2010 (no discrimination across 9 protected characteristics), Employment Rights Act 1996 (unfair dismissal), and UK GDPR for employee data. The Data (Use and Access) Act 2025 also affects automated employment decisions. EHRC guidance specifically addresses algorithmic decision-making and discrimination.',
+    definition: 'Workplace AI must comply with the Equality Act 2010, unfair dismissal law and the UK GDPR, including the automated decision-making safeguards in Articles 22A–22D.',
     defLink: 'https://www.equalityhumanrights.com/en/advice-and-guidance/artificial-intelligence', defLinkLabel: 'EHRC AI and equality guidance',
     depends: { id: 'q_jurisdiction', values: ['uk', 'both_j'] },
     risk: 'uk_workplace'
@@ -253,7 +253,7 @@ export const QUESTIONS = [
   {
     id: 'q_uk_platform', section: 'UK-specific risks', type: 'yesno',
     text: 'Do you operate an online platform that uses AI to recommend, moderate, or generate content accessible to UK users?',
-    definition: 'The Online Safety Act 2023 (Ofcom) applies to platforms using AI for content recommendation, moderation, or generation. Duties include tackling AI-generated illegal content, protecting children from harmful algorithmic recommendations, and (from Feb 2026) non-consensual deepfakes are criminal. The Data (Use and Access) Act 2025 also affects algorithmic accountability for services processing children\'s data.',
+    definition: 'The Online Safety Act 2023, enforced by Ofcom, covers illegal content and child safety on services in scope, including content that AI generates, moderates or recommends.',
     defLink: 'https://www.ofcom.org.uk/online-safety', defLinkLabel: 'Ofcom — Online Safety Act guidance',
     depends: { id: 'q_jurisdiction', values: ['uk', 'both_j'] },
     risk: 'uk_platform'

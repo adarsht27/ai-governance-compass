@@ -128,9 +128,9 @@ export const RESULT_CARDS = {
     body: 'AI that makes or influences employment decisions must comply with the Equality Act 2010, under which discriminatory outcomes can be unlawful without intent. Unfair dismissal law and the UK GDPR rules on automated decisions also apply.',
     links: [
       { label: 'EHRC guidance', url: 'https://www.equalityhumanrights.com/en/advice-and-guidance/artificial-intelligence' },
-      { label: 'ICO guidance on AI', url: 'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/' },
+      { label: 'Data protection guidance on AI', url: 'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/' },
     ],
-    source: 'https://www.legislation.gov.uk/ukpga/2010/15/contents', lastChecked: CHECKED, verified: false,
+    source: 'https://www.legislation.gov.uk/ukpga/2010/15/contents', lastChecked: CHECKED,
   },
   uk_platform: {
     title: 'Online platform: Online Safety Act 2023', tone: 'info',
@@ -140,12 +140,12 @@ export const RESULT_CARDS = {
       { label: 'Ofcom online safety', url: 'https://www.ofcom.org.uk/online-safety' },
       { label: 'Online Safety Act 2023', url: 'https://www.legislation.gov.uk/ukpga/2023/50/contents' },
     ],
-    source: 'https://www.legislation.gov.uk/ukpga/2023/50/contents', lastChecked: CHECKED, verified: false,
+    source: 'https://www.legislation.gov.uk/ukpga/2023/50/contents', lastChecked: CHECKED,
   },
 }
 
 export const UK_STEPS_SHORT = [
-  'Identify which regulators apply (for example FCA, ICO, CQC, HSE, Ofcom, MHRA, CAA); several may apply at once',
+  'Identify which regulators apply (for example FCA, the Information Commission, CQC, HSE, Ofcom, MHRA, CAA); several may apply at once',
   'Read your regulator’s AI guidance: there is no single UK AI Act',
   'Apply the five principles: safety, transparency, fairness, accountability, contestability',
   'Check the UK GDPR rules on automated decisions if your system makes or shapes decisions about individuals',

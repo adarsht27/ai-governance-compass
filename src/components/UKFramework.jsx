@@ -1,5 +1,7 @@
 import { useState } from 'react'
-import { UK_PRINCIPLES, UK_REGULATORS, UK_COMPLIANCE_STEPS, UK_KEY_LAWS } from '../data/governance.js'
+import { UK_PRINCIPLES, UK_REGULATORS, UK_COMPLIANCE_STEPS, UK_KEY_LAWS, UK_NOTES } from '../data/governance.js'
+import Checked from './Checked.jsx'
+import { UK_FACTS } from '../data/all.js'
 import styles from './UKFramework.module.css'
 
 export default function UKFramework() {
@@ -10,18 +12,16 @@ export default function UKFramework() {
   return (
     <div className={`${styles.wrap} fade-in`}>
       <div className={styles.pageHeader}>
-        <p className="section-label">UK DSIT Framework 2024</p>
+        <p className="section-label">UK AI principles framework</p>
         <h2 className={styles.heading}>UK AI Regulatory Framework</h2>
         <p className={styles.subhead}>
           A principles-based, non-statutory approach. Existing sectoral regulators apply five cross-sector
           principles to AI within their domains. No single UK AI Act exists.
         </p>
         <div className={styles.keyFact}>
-          <strong>Key distinction from EU:</strong> The UK deliberately avoids horizontal AI legislation.
-          Instead, DSIT issued five principles that regulators apply through existing sector rules (Equality Act,
-          UK GDPR, product safety law, etc.). A statutory duty on regulators to "have due regard" to these
-          principles may follow after an initial review period.
+          <strong>Key distinction from EU:</strong> {UK_NOTES[0].text}
         </div>
+        <Checked entries={UK_FACTS} />
       </div>
 
       <div className={styles.viewSwitcher}>
@@ -75,7 +75,7 @@ export default function UKFramework() {
                 </div>
                 <p className="section-label" style={{ marginTop: '1rem' }}>Existing law that applies</p>
                 <p className={styles.existingLaw}>{principle.existingLaw}</p>
-                <p className="section-label" style={{ marginTop: '1rem' }}>DSIT guidance</p>
+                <p className="section-label" style={{ marginTop: '1rem' }}>Government guidance</p>
                 <p className={styles.dsitGuidance}>{principle.dsitGuidance}</p>
               </div>
             </div>
@@ -117,6 +117,7 @@ export default function UKFramework() {
                 <p className={styles.regFocus}>{reg.focus}</p>
                 <p className="section-label" style={{ marginTop: '0.75rem' }}>AI guidance</p>
                 <p className={styles.regGuidance}>{reg.ai_guidance}</p>
+                {reg.verified === false && <p className="checked-line">Unverified</p>}
               </div>
             ))}
           </div>

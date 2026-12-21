@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { EU_RISK_TIERS, EU_ROLES } from '../data/governance.js'
+import Checked from './Checked.jsx'
+import { EU_FACTS } from '../data/all.js'
 import styles from './EURiskExplorer.module.css'
 
 export default function EURiskExplorer() {
@@ -17,6 +19,7 @@ export default function EURiskExplorer() {
           The EU AI Act classifies all AI systems into four tiers. Your tier determines your obligations.
           Select a tier to explore in detail.
           </p>
+        <Checked entries={EU_FACTS} />
       </div>
 
       {/* Tier selector */}

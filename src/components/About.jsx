@@ -4,17 +4,17 @@ const HOW_IT_WORKS = [
   {
     step: '01',
     title: 'Structured regulatory data',
-    desc: 'All content is drawn directly from primary sources — Regulation (EU) 2024/1689 and UK DSIT guidance — and structured into a single data file (governance.js). No external API calls, no dynamic fetching.'
+    desc: 'Legal content is drawn from official sources, such as Regulation (EU) 2024/1689, its amendments and UK legislation, and kept in data files. Each entry carries its source and the date it was last checked; entries not re-checked are marked.'
   },
   {
     step: '02',
     title: 'Component-based architecture',
-    desc: 'Built in React with Vite. Each tab (EU Risk Tiers, GPAI, UK Framework, etc.) is an independent component reading from the shared data file. CSS Modules keep styles scoped and conflict-free.'
+    desc: 'Built in React with Vite. Each tab (EU Risk Tiers, GPAI, UK Framework, etc.) is an independent component reading from shared data files. CSS Modules keep styles scoped and conflict-free.'
   },
   {
     step: '03',
     title: 'Analytical framing from research',
-    desc: 'The EU vs UK comparison is structured around institutional isomorphism theory — the same theoretical anchor used in the underlying thesis research. The divergence labels (coercive, mimetic, normative) reflect that academic framing.'
+    desc: 'The EU vs UK comparison is structured around institutional isomorphism theory — the same theoretical anchor used in the underlying thesis research. It contrasts coercive pressures with mimetic and normative ones.'
   },
   {
     step: '04',
@@ -129,7 +129,7 @@ export default function About({ onNavigate }) {
           The theoretical anchor is DiMaggio and Powell's (1983) institutional isomorphism framework.
           You will find this framing throughout the tool — most explicitly in the{' '}
           <button className={styles.inlineLink} onClick={() => onNavigate('compare')}>EU vs UK comparison tab</button>,
-          where each governance dimension is labelled by the type of isomorphic pressure it reflects.
+          where the two frameworks are contrasted as coercive versus mimetic and normative pressures.
         </p>
       </div>
 
@@ -182,7 +182,7 @@ export default function About({ onNavigate }) {
               <li>Legal advice — always consult qualified legal counsel</li>
               <li>A substitute for reading the primary regulation</li>
               <li>A complete compliance audit — sector-specific rules always apply on top</li>
-              <li>A real-time updated source — content reflects May 2026 guidance</li>
+              <li>A real-time source — each entry shows when it was last checked</li>
             </ul>
           </div>
         </div>

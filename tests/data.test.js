@@ -25,3 +25,21 @@ test('milestones are dated and sourced', () => {
   }
   assert.ok(EU_MILESTONES.some(m => m.date === '2028-08-02'))
 })
+
+import { readFileSync, readdirSync } from 'node:fs'
+import { CHANGELOG } from '../src/data/changelog.js'
+test('UK, comparison and changelog entries are sourced', () => {
+  for (const n of ['UK_PRINCIPLES','UK_REGULATORS','UK_KEY_LAWS','UK_COMPLIANCE_STEPS','UK_NOTES','COMPARISON','COMPARISON_NOTES']) checkSourced(n, g[n])
+  checkSourced('CHANGELOG', CHANGELOG)
+})
+test('regulators are unique', () => {
+  const names = g.UK_REGULATORS.map(r => r.name)
+  assert.equal(new Set(names).size, names.length)
+})
+test('no component has hand-typed dates or the wrong DUAA link', () => {
+  for (const f of readdirSync('src/components').filter(f => f.endsWith('.jsx'))) {
+    const text = readFileSync(`src/components/${f}`, 'utf8')
+    assert.doesNotMatch(text, /ukpga\/2025\/9\//, f)
+    if (f !== 'About.jsx') assert.doesNotMatch(text, /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* 20\d\d\b/, f)
+  }
+})

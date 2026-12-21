@@ -1,3 +1,5 @@
+import { ALL_FACTS } from '../data/all.js'
+import { formatDate, latestChecked } from '../lib/dates.js'
 import styles from './Footer.module.css'
 
 export default function Footer() {
@@ -21,13 +23,13 @@ export default function Footer() {
         </div>
         <div className={styles.links}>
           <a href="https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence" target="_blank" rel="noopener">EU AI policy (European Commission)</a>
-          <a href="https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach" target="_blank" rel="noopener">UK DSIT White Paper</a>
-          <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">EU AI Act (official text)</a>
+          <a href="https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach" target="_blank" rel="noopener">UK AI White Paper</a>
+          <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">EU AI Act (official text)</a>
         </div>
       </div>
       <div className={styles.disclaimer}>
         For educational and research purposes only. This tool synthesises publicly available regulatory guidance and does not constitute legal advice.
-        Always consult the source regulation and qualified legal counsel for compliance decisions. Last updated June 2026.
+        Always consult the source regulation and qualified legal counsel for compliance decisions. Latest fact check {formatDate(latestChecked(ALL_FACTS))}.
       </div>
     </footer>
   )
