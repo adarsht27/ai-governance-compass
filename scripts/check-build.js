@@ -2,7 +2,7 @@
 import { readFileSync, existsSync } from 'node:fs'
 
 const PROMISED = {
-  '': ['Common questions'],
+  '': ['Common questions', 'google-site-verification'],
   'eu-ai-act-risk-tiers': ['Social scoring', '€35M', 'Annex III Uses', 'Creditworthiness evaluation', 'Disclose AI interaction'],
   'uk-ai-regulation': ['Contestability', 'Financial Conduct Authority', 'Data (Use and Access) Act 2025', 'Map your AI systems'],
 }
