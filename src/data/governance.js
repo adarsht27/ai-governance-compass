@@ -5,17 +5,6 @@ const OMNIBUS = 'https://eur-lex.europa.eu/eli/reg/2026/1744/oj'
 const GPAI_GUIDANCE = 'https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers'
 const CHECKED = '2026-12-21'
 
-export const EU_TIMELINE = [
-  { date: "1 Aug 2024", label: "Act enters into force", status: "done", detail: "Regulation (EU) 2024/1689 officially entered into force." },
-  { date: "2 Feb 2025", label: "Prohibited AI & AI literacy", status: "done", detail: "Article 5 prohibitions enforceable. Article 4 AI literacy obligations apply to providers and deployers." },
-  { date: "2 Aug 2025", label: "GPAI model obligations", status: "done", detail: "Chapter V obligations for all general-purpose AI model providers. Governance infrastructure (Notified Bodies, national authorities) must be operational." },
-  { date: "2 Aug 2026", label: "High-risk AI (Annex III)", status: "upcoming", detail: "Full compliance for high-risk systems listed in Annex III (employment, credit, education, law enforcement, etc.). Note: Digital Omnibus proposal in trilogue may delay to Dec 2027." },
-  { date: "2 Aug 2027", label: "High-risk AI (Annex I products)", status: "future", detail: "High-risk AI embedded in regulated products (medical devices, machinery, vehicles) under Annex I. Legacy GPAI also fully covered by this date." },
-  { date: "31 Dec 2030", label: "Large-scale IT systems", status: "future", detail: "AI components in large-scale EU IT systems (Annex X, e.g. Schengen, Eurodac) must comply." },
-  { date: "11 Dec 2027", label: "Cyber Resilience Act applies", status: "future", detail: "Regulation (EU) 2024/2847 (CRA) introduces horizontal cybersecurity requirements for all products with digital elements — including AI products. Overlaps with AI Act for AI-embedded products. Manufacturers of AI systems must comply with both." },
-  { date: "16 Jun 2026", label: "Digital Omnibus amendments", status: "future", detail: "EP approved 423-57 on 16 Jun 2026. Awaiting formal Council adoption (expected Jul 2026). Key changes: Annex III high-risk → 2 Dec 2027; Annex I products → 2 Aug 2028; watermarking → 2 Dec 2026; nudifier apps and CSAM generation banned from 2 Dec 2026 (new Art. 5 prohibitions); AI literacy softened from 'ensure' to 'take measures to support'; safety component definition narrowed." },
-]
-
 export const EU_RISK_TIERS = [
   {
     id: "unacceptable",

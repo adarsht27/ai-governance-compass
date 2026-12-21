@@ -3,7 +3,6 @@
 .heading { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 0.5rem; }
 .subhead { font-size: 15px; color: var(--ink2); max-width: 620px; }
 
-.digitalOmnibus { background: var(--amber-light); border: 1px solid var(--amber-mid); border-radius: var(--radius-lg); padding: 1rem 1.25rem; margin-bottom: 2rem; font-size: 13px; color: var(--ink2); line-height: 1.65; }
 
 .timeline { margin-bottom: 2.5rem; }
 
