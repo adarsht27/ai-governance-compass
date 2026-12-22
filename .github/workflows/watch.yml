@@ -1,0 +1,47 @@
+name: watch-and-deploy
+
+# Every Monday: check the official sources, open issues for changes, then build, test and deploy.
+# Also runs on a push to main (deploy only) and by hand from the Actions tab.
+on:
+  schedule: [{ cron: '17 6 * * 1' }]
+  workflow_dispatch:
+  push: { branches: [main] }
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+  pages: write
+  id-token: write
+
+concurrency: { group: watch-and-deploy, cancel-in-progress: false }
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+
+      - name: Check official sources
+        if: github.event_name != 'push'
+        run: |
+          node scripts/watch/run.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/watch/state.json src/data/news.json src/data/watch-status.json
+          git commit -m "chore: weekly source check"
+          git push
+          # GitHub switches scheduled runs off after 60 days without activity; this keeps them on.
+          gh workflow enable watch.yml
+
+      - run: node --test
+      - run: npm ci && npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -18,8 +18,8 @@ const HOW_IT_WORKS = [
   },
   {
     step: '04',
-    title: 'Static deployment',
-    desc: 'Built to a static dist/ folder and deployed to GitHub Pages via gh-pages. Zero server costs, zero maintenance overhead. The entire tool runs in the browser.'
+    title: 'Static deployment and a weekly check',
+    desc: 'Built to static pages and deployed to GitHub Pages by GitHub Actions, at no cost. Every week a job reads official EU and UK sources and opens an issue when one changes. Nothing on the site changes until the author has checked the source and approved the edit.'
   },
 ]
 
@@ -154,7 +154,7 @@ export default function About({ onNavigate }) {
         </div>
 
         <div className={styles.stackRow}>
-          {['React 18', 'Vite 5', 'CSS Modules', 'GitHub Pages', 'gh-pages'].map(s => (
+          {['React 18', 'Vite 5', 'CSS Modules', 'GitHub Pages', 'GitHub Actions'].map(s => (
             <span key={s} className={styles.stackBadge}>{s}</span>
           ))}
         </div>

@@ -46,7 +46,7 @@ The core finding — that regulatory differences produce distinct *types* of gov
 React 18          — component architecture
 Vite 5            — build tooling and dev server
 CSS Modules       — scoped, conflict-free styling
-gh-pages          — GitHub Pages deployment
+GitHub Actions    — weekly source check, tests, build and deployment to GitHub Pages
 ```
 
 All regulatory content lives in `src/data/`, each entry with its source and the date it was last checked. Rules live in `src/lib/` and are tested with `npm test`. The tool runs statically in the browser.
@@ -70,6 +70,14 @@ ai-governance-tool/
 └── tests/                     # node:test
 
 ```
+
+---
+
+## How it stays current
+
+A GitHub Actions workflow (`.github/workflows/watch.yml`) runs every Monday. It reads the official sources listed in `scripts/watch/sources.js`, opens an issue labelled `update` when one changes, refreshes the news on the Updates page, then tests, builds and deploys. Nothing in the legal content changes without the maintainer checking the source: an issue is a prompt to look, not an edit. Pages the job cannot read (the ICO and Ofcom block scripts) are listed in a quarterly reminder issue.
+
+Scheduled workflows are switched off after 60 days without repository activity. The weekly job commits its results and re-enables itself on every run, so it should not lapse.
 
 ---
 
