@@ -1,0 +1,1407 @@
+{
+  "sources": {
+    "eu-amendments": {
+      "items": [
+        {
+          "id": "32026R1744",
+          "title": "32026R1744 (2026-07-08)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744"
+        },
+        {
+          "id": "32024R1689R(01)",
+          "title": "32024R1689R(01) (2025-10-09)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689R(01)"
+        },
+        {
+          "id": "32024R1689R(02)",
+          "title": "32024R1689R(02) (2025-12-19)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689R(02)"
+        },
+        {
+          "id": "32024R1689R(03)",
+          "title": "32024R1689R(03) (2026-03-27)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689R(03)"
+        },
+        {
+          "id": "32024R1689R(04)",
+          "title": "32024R1689R(04) (2026-05-04)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689R(04)"
+        },
+        {
+          "id": "32026R1744R(01)",
+          "title": "32026R1744R(01) (2026-09-29)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744R(01)"
+        }
+      ],
+      "failures": 0
+    },
+    "ec-ai-act": {
+      "items": [
+        {
+          "id": "The AI Act is the first-ever legal framework on AI, which addresses the risks of AI and positions Europe to play a leading role globally.",
+          "title": "The AI Act is the first-ever legal framework on AI, which addresses the risks of AI and positions Europe to play a leading role globally.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act (Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence) is the first-ever comprehensive legal framework on AI worldwide. The aim of the rules is to foster trustworthy AI in Europe. For any questions on the AI Act , check out the AI Act Single Information platform .",
+          "title": "The AI Act (Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence) is the first-ever comprehensive legal framework on AI worldwide. The aim of the rules is to foster trustworthy AI in Europe. For any questions on the AI Act , check out the AI Act Single Information platform .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act sets out a risk-based rules for AI developers and deployers regarding specific uses of AI. It is part of a wider package of policy measures to support the development of trustworthy AI, which includes the AI Continent Action Plan , the AI Innovation Package and the launch of AI Factories . Together, these measures guarantee safety, fundamental rights and human-centric AI, and strengthen uptake, investment and innovation in AI across the EU.",
+          "title": "The AI Act sets out a risk-based rules for AI developers and deployers regarding specific uses of AI. It is part of a wider package of policy measures to support the development of trustworthy AI, which includes the AI Continent Action Plan , the AI Innovation Package and the launch of AI Factories . Together, these measures guarantee safety, fundamental rights and human-centric AI, and strengthen uptake, investment and innovation in AI across the EU.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "To facilitate the transition to the new regulatory framework, the Commission has launched the AI Pact , a voluntary initiative that seeks to support the future implementation, engage with stakeholders and invite AI providers and deployers from Europe and beyond to comply with the key obligations of the AI Act. In parallel, the AI Act Service Desk is also providing information and support for a smooth and effective implementation of the AI Act across the EU.",
+          "title": "To facilitate the transition to the new regulatory framework, the Commission has launched the AI Pact , a voluntary initiative that seeks to support the future implementation, engage with stakeholders and invite AI providers and deployers from Europe and beyond to comply with the key obligations of the AI Act. In parallel, the AI Act Service Desk is also providing information and support for a smooth and effective implementation of the AI Act across the EU.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Why do we need rules on AI?",
+          "title": "Why do we need rules on AI?",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act ensures that Europeans can trust what AI has to offer. While most AI systems pose limited to no risk and can contribute to solving many societal challenges, certain AI systems create risks that we must address to avoid undesirable outcomes.",
+          "title": "The AI Act ensures that Europeans can trust what AI has to offer. While most AI systems pose limited to no risk and can contribute to solving many societal challenges, certain AI systems create risks that we must address to avoid undesirable outcomes.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "For example, it is often not possible to find out why an AI system has made a decision or prediction and taken a particular action. So, it may become difficult to assess whether someone has been unfairly disadvantaged, such as in a hiring decision or in an application for a public benefit scheme.",
+          "title": "For example, it is often not possible to find out why an AI system has made a decision or prediction and taken a particular action. So, it may become difficult to assess whether someone has been unfairly disadvantaged, such as in a hiring decision or in an application for a public benefit scheme.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Although existing legislation provides some protection, it is insufficient to address the specific challenges AI systems may bring.",
+          "title": "Although existing legislation provides some protection, it is insufficient to address the specific challenges AI systems may bring.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act defines 4 levels of risk for AI systems:",
+          "title": "The AI Act defines 4 levels of risk for AI systems:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "All AI systems considered a clear threat to the safety, livelihoods and rights of people are banned. The AI Act prohibits nine practices , namely:",
+          "title": "All AI systems considered a clear threat to the safety, livelihoods and rights of people are banned. The AI Act prohibits nine practices , namely:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "harmful AI-based manipulation and deception",
+          "title": "harmful AI-based manipulation and deception",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "harmful AI-based exploitation of vulnerabilities",
+          "title": "harmful AI-based exploitation of vulnerabilities",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Individual criminal offence risk assessment or prediction",
+          "title": "Individual criminal offence risk assessment or prediction",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "untargeted scraping of the internet or CCTV material to create or expand facial recognition databases",
+          "title": "untargeted scraping of the internet or CCTV material to create or expand facial recognition databases",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "emotion recognition in workplaces and education institutions",
+          "title": "emotion recognition in workplaces and education institutions",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "biometric categorisation to deduce certain protected characteristics",
+          "title": "biometric categorisation to deduce certain protected characteristics",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "real-time remote biometric identification for law enforcement purposes in publicly accessible spaces",
+          "title": "real-time remote biometric identification for law enforcement purposes in publicly accessible spaces",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse (CSAM) material, such as AI ‘nudification' apps&nbsp;",
+          "title": "AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse (CSAM) material, such as AI ‘nudification' apps&nbsp;",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Prohibitions 1-8 became effective in February 2025. The Commission published 2 key documents to support the practical application of the prohibited practices:",
+          "title": "Prohibitions 1-8 became effective in February 2025. The Commission published 2 key documents to support the practical application of the prohibited practices:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The guidelines on prohibited AI practices under the AI Act , which offer legal explanations and practical examples to help stakeholders understand and comply with the prohibitions.",
+          "title": "The guidelines on prohibited AI practices under the AI Act , which offer legal explanations and practical examples to help stakeholders understand and comply with the prohibitions.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The guidelines on the AI system definition of the AI Act , to assist stakeholders in determining the scope of the AI Act",
+          "title": "The guidelines on the AI system definition of the AI Act , to assist stakeholders in determining the scope of the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Prohibition 9 was introduced as a part of the AI Omnibus and it is applicable from 02 December 2026.",
+          "title": "Prohibition 9 was introduced as a part of the AI Omnibus and it is applicable from 02 December 2026.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI use cases that can pose serious risks to health, safety or fundamental rights are classified as high-risk. These high-risk use-cases include:",
+          "title": "AI use cases that can pose serious risks to health, safety or fundamental rights are classified as high-risk. These high-risk use-cases include:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI safety components in critical infrastructures (e.g. transport), the failure of which could put the life and health of citizens at risk",
+          "title": "AI safety components in critical infrastructures (e.g. transport), the failure of which could put the life and health of citizens at risk",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI solutions used in education institutions, that may determine the access to education and course of someone’s professional life (e.g. scoring of exams)",
+          "title": "AI solutions used in education institutions, that may determine the access to education and course of someone’s professional life (e.g. scoring of exams)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI-based safety components of products (e.g. AI application in robot-assisted surgery)",
+          "title": "AI-based safety components of products (e.g. AI application in robot-assisted surgery)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI tools for employment, management of workers and access to self-employment (e.g. CV-sorting software for recruitment)",
+          "title": "AI tools for employment, management of workers and access to self-employment (e.g. CV-sorting software for recruitment)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Certain AI use-cases utilised to give access to essential private and public services (e.g. credit scoring denying citizens opportunity to obtain a loan)",
+          "title": "Certain AI use-cases utilised to give access to essential private and public services (e.g. credit scoring denying citizens opportunity to obtain a loan)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI systems used for remote biometric identification, emotion recognition and biometric categorisation (e.g. AI system to retroactively identify a shoplifter)",
+          "title": "AI systems used for remote biometric identification, emotion recognition and biometric categorisation (e.g. AI system to retroactively identify a shoplifter)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI use-cases in law enforcement that may interfere with people’s fundamental rights (e.g. evaluation of the reliability of evidence)",
+          "title": "AI use-cases in law enforcement that may interfere with people’s fundamental rights (e.g. evaluation of the reliability of evidence)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI use-cases in migration, asylum and border control management (e.g. automated examination of visa applications)",
+          "title": "AI use-cases in migration, asylum and border control management (e.g. automated examination of visa applications)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI solutions used in the administration of justice and democratic processes (e.g. AI solutions to prepare court rulings)",
+          "title": "AI solutions used in the administration of justice and democratic processes (e.g. AI solutions to prepare court rulings)",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations before they can be put on the market:",
+          "title": "Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations before they can be put on the market:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "adequate risk assessment and mitigation systems",
+          "title": "adequate risk assessment and mitigation systems",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "high-quality of the datasets feeding the system to minimise risks of discriminatory outcomes",
+          "title": "high-quality of the datasets feeding the system to minimise risks of discriminatory outcomes",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "logging of activity to ensure traceability of results",
+          "title": "logging of activity to ensure traceability of results",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "detailed documentation providing all information necessary on the system and its purpose for authorities to assess its compliance",
+          "title": "detailed documentation providing all information necessary on the system and its purpose for authorities to assess its compliance",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "clear and adequate information to the deployer",
+          "title": "clear and adequate information to the deployer",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "appropriate human oversight measures",
+          "title": "appropriate human oversight measures",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "high level of robustness, cybersecurity and accuracy",
+          "title": "high level of robustness, cybersecurity and accuracy",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "This refers to the risks associated with a need for transparency around the use of AI. The AI Act introduces specific disclosure obligations to ensure that humans are informed when necessary to preserve trust. For instance, when using AI systems such as chatbots, humans should be made aware that they are interacting with a machine so they can take an informed decision.",
+          "title": "This refers to the risks associated with a need for transparency around the use of AI. The AI Act introduces specific disclosure obligations to ensure that humans are informed when necessary to preserve trust. For instance, when using AI systems such as chatbots, humans should be made aware that they are interacting with a machine so they can take an informed decision.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Moreover, providers of generative AI have to ensure that AI-generated content is identifiable. On top of that, certain AI-generated content should be clearly and visibly labelled, namely deep fakes and text published with the purpose to inform the public on matters of public interest.",
+          "title": "Moreover, providers of generative AI have to ensure that AI-generated content is identifiable. On top of that, certain AI-generated content should be clearly and visibly labelled, namely deep fakes and text published with the purpose to inform the public on matters of public interest.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The transparency rules of the AI Act will come into effect in August 2026.",
+          "title": "The transparency rules of the AI Act will come into effect in August 2026.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act does not introduce rules for AI that is deemed minimal or no risk. The vast majority of AI systems currently used in the EU fall into this category. This includes applications such as AI-enabled video games or spam filters.",
+          "title": "The AI Act does not introduce rules for AI that is deemed minimal or no risk. The vast majority of AI systems currently used in the EU fall into this category. This includes applications such as AI-enabled video games or spam filters.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "How does it all work in practice for providers of high-risk AI systems?",
+          "title": "How does it all work in practice for providers of high-risk AI systems?",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Once an AI system is on the market, authorities are in charge of market surveillance, deployers ensure human oversight and monitoring, and providers have a post-market monitoring system in place. Providers and deployers will also report serious incidents and malfunctioning.",
+          "title": "Once an AI system is on the market, authorities are in charge of market surveillance, deployers ensure human oversight and monitoring, and providers have a post-market monitoring system in place. Providers and deployers will also report serious incidents and malfunctioning.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "What are the rules for General-Purpose AI models?",
+          "title": "What are the rules for General-Purpose AI models?",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "General-purpose AI (GPAI) models can perform a wide range of tasks and are becoming the basis for many AI systems in the EU. Some of these models could carry systemic risks if they are very capable or widely used. To ensure safe and trustworthy AI, the AI Act puts in place rules – e.g. on transparency and copyright – for providers of GPAI models. For GPAI models that may pose systemic risks, providers should assess and mitigate those risks. The AI Act rules on GPAI became effective in August 2025.",
+          "title": "General-purpose AI (GPAI) models can perform a wide range of tasks and are becoming the basis for many AI systems in the EU. Some of these models could carry systemic risks if they are very capable or widely used. To ensure safe and trustworthy AI, the AI Act puts in place rules – e.g. on transparency and copyright – for providers of GPAI models. For GPAI models that may pose systemic risks, providers should assess and mitigate those risks. The AI Act rules on GPAI became effective in August 2025.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "In July 2025, the Commission published 3 instruments to support the responsible development and deployment of GPAI models:",
+          "title": "In July 2025, the Commission published 3 instruments to support the responsible development and deployment of GPAI models:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Guidelines on the scope of the obligations for providers of GPAI models clarify the scope of the GPAI obligations under the AI Act, helping actors along the AI value chain understand who must comply with these obligations.",
+          "title": "The Guidelines on the scope of the obligations for providers of GPAI models clarify the scope of the GPAI obligations under the AI Act, helping actors along the AI value chain understand who must comply with these obligations.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The GPAI Code of Practice is a voluntary compliance tool submitted to the Commission by independent experts, which offers practical guidance to help providers comply with their obligations under the AI Act related to transparency, copyright, and safety & security.",
+          "title": "The GPAI Code of Practice is a voluntary compliance tool submitted to the Commission by independent experts, which offers practical guidance to help providers comply with their obligations under the AI Act related to transparency, copyright, and safety & security.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Template for the public summary of training content of GPAI models requires providers to give an overview of the data used to train their models. This includes the sources from which the data was obtained (comprising large datasets and top domain names).The template also requests information about data processing aspects to enable parties with legitimate interests to exercise their rights under EU law.",
+          "title": "The Template for the public summary of training content of GPAI models requires providers to give an overview of the data used to train their models. This includes the sources from which the data was obtained (comprising large datasets and top domain names).The template also requests information about data processing aspects to enable parties with legitimate interests to exercise their rights under EU law.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "These tools are designed to work hand-in-hand. Together, they provide a clear and actionable framework for providers of GPAI models to comply with the AI Act, reducing administrative burden, and fostering innovation while safeguarding fundamental rights and public trust.",
+          "title": "These tools are designed to work hand-in-hand. Together, they provide a clear and actionable framework for providers of GPAI models to comply with the AI Act, reducing administrative burden, and fostering innovation while safeguarding fundamental rights and public trust.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Commission has also developed other guidance to support compliance with the AI Act’s transparency rules:",
+          "title": "The Commission has also developed other guidance to support compliance with the AI Act’s transparency rules:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Code of Practice on Marking and Labelling of AI-generated Content is a voluntary tool to guide providers and deployers of generative AI systems to comply with transparency obligations. These include a set of icons that creators, publishers and other deployers of generative AI systems may use to disclose the artificial nature of certain images, audio – including deepfakes – and text.",
+          "title": "The Code of Practice on Marking and Labelling of AI-generated Content is a voluntary tool to guide providers and deployers of generative AI systems to comply with transparency obligations. These include a set of icons that creators, publishers and other deployers of generative AI systems may use to disclose the artificial nature of certain images, audio – including deepfakes – and text.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Guidelines on transparency obligations for providers and deployers of certain AI systems clarify the scope of application, relevant legal definitions, the transparency obligations and the exceptions.",
+          "title": "The Guidelines on transparency obligations for providers and deployers of certain AI systems clarify the scope of application, relevant legal definitions, the transparency obligations and the exceptions.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Find out more about other guidelines supporting the implementation of the AI Act .",
+          "title": "Find out more about other guidelines supporting the implementation of the AI Act .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Governance and enforcement",
+          "title": "Governance and enforcement",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "From 2 August 2026, the AI Office and authorities of the Member States are responsible for implementing, supervising and enforcing the AI Act . The AI Office holds enforcement powers over GPAI models. It can request technical documentation, evaluate models, require corrective measures and issue fines for non-compliance.",
+          "title": "From 2 August 2026, the AI Office and authorities of the Member States are responsible for implementing, supervising and enforcing the AI Act . The AI Office holds enforcement powers over GPAI models. It can request technical documentation, evaluate models, require corrective measures and issue fines for non-compliance.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Supporting enforcement, the AI Board , the Scientific Panel and the Advisory Forum steer and advise the AI Act’s governance .",
+          "title": "Supporting enforcement, the AI Board , the Scientific Panel and the Advisory Forum steer and advise the AI Act’s governance .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The July 2026 action plan on Cybersecurity and AI sets out a coordinated approach to help Member States, businesses and public authorities address cybersecurity and resilience challenges posed by the most advanced AI models. The Commission will launch a call to increase EU evaluation capacity of AI models, before they are placed in the EU market. Expected to be operational by 2027, this will strengthen third-party assessment of AI capabilities and risks and contribute to the regulatory function of the AI Office.",
+          "title": "The July 2026 action plan on Cybersecurity and AI sets out a coordinated approach to help Member States, businesses and public authorities address cybersecurity and resilience challenges posed by the most advanced AI models. The Commission will launch a call to increase EU evaluation capacity of AI models, before they are placed in the EU market. Expected to be operational by 2027, this will strengthen third-party assessment of AI capabilities and risks and contribute to the regulatory function of the AI Office.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Commission and the European Union Agency for Cybersecurity (ENISA) will also create a blueprint to secure access to advanced AI systems for cybersecurity purposes and establish a secure testing platform to help organisations in critical sectors - such as energy, transport, health, finance and public administration - safely test and deploy AI solutions.",
+          "title": "The Commission and the European Union Agency for Cybersecurity (ENISA) will also create a blueprint to secure access to advanced AI systems for cybersecurity purposes and establish a secure testing platform to help organisations in critical sectors - such as energy, transport, health, finance and public administration - safely test and deploy AI solutions.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act entered into force on 1 August 2024 and became applicable on 2 August 2026, with some exceptions:",
+          "title": "The AI Act entered into force on 1 August 2024 and became applicable on 2 August 2026, with some exceptions:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "prohibited AI practices and AI literacy obligations entered into application from 2 February 2025",
+          "title": "prohibited AI practices and AI literacy obligations entered into application from 2 February 2025",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "the governance rules and the obligations for GPAI models became applicable on 2 August 2025",
+          "title": "the governance rules and the obligations for GPAI models became applicable on 2 August 2025",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "the rules for high-risk AI systems embedded into regulated products ( Annex I ) have an extended transition period until 2 August 2028 and the rules for high-risk use cases in certain sensitive areas ( Annex III ) have been extended to 2 December 2027 as a result of the political agreement on the proposal to simplify the AI Act – ' AI Omnibus '",
+          "title": "the rules for high-risk AI systems embedded into regulated products ( Annex I ) have an extended transition period until 2 August 2028 and the rules for high-risk use cases in certain sensitive areas ( Annex III ) have been extended to 2 December 2027 as a result of the political agreement on the proposal to simplify the AI Act – ' AI Omnibus '",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "How has the Commission simplified the implementation of the AI Act?",
+          "title": "How has the Commission simplified the implementation of the AI Act?",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Digital Package on Simplification proposed amendments to simplify the AI Act implementation and ensure the rules remain clear, simple, and innovation-friendly. This legislative proposal (dubbed as the ' AI Omnibus ') was adopted on 19 November 2025, a political agreement was reached on 7 May 2026 and entered into force on 27 July 2026 . Find the final text of the AI Omnibus Regulation .",
+          "title": "The Digital Package on Simplification proposed amendments to simplify the AI Act implementation and ensure the rules remain clear, simple, and innovation-friendly. This legislative proposal (dubbed as the ' AI Omnibus ') was adopted on 19 November 2025, a political agreement was reached on 7 May 2026 and entered into force on 27 July 2026 . Find the final text of the AI Omnibus Regulation .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "As a result, a clear implementation timeline is set for the rules governing high-risk AI systems :",
+          "title": "As a result, a clear implementation timeline is set for the rules governing high-risk AI systems :",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Rules for systems used in certain high-risk areas — including biometrics, critical infrastructure, education, employment, migration, asylum and border control — will apply from 2 December 2027 .",
+          "title": "Rules for systems used in certain high-risk areas — including biometrics, critical infrastructure, education, employment, migration, asylum and border control — will apply from 2 December 2027 .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "For systems integrated into products such as lifts or toys, the rules will apply from 2 August 2028 .",
+          "title": "For systems integrated into products such as lifts or toys, the rules will apply from 2 August 2028 .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "This ensures the rules apply when companies have the right support tools to facilitate implementation, such as standards.",
+          "title": "This ensures the rules apply when companies have the right support tools to facilitate implementation, such as standards.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "These amendments were also added to the AI Act:",
+          "title": "These amendments were also added to the AI Act:",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Prohibition of AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse material, such as AI ‘nudification' apps",
+          "title": "Prohibition of AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse material, such as AI ‘nudification' apps",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Reinforce the AI Office’s powers and centralise oversight of AI systems built on GPAI models, reducing governance fragmentation",
+          "title": "Reinforce the AI Office’s powers and centralise oversight of AI systems built on GPAI models, reducing governance fragmentation",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Certain simplified requirements granted to small and medium-sized enterprises are extended to small mid-cap companies (SMEs and SMCs), including simplified technical documentation requirements",
+          "title": "Certain simplified requirements granted to small and medium-sized enterprises are extended to small mid-cap companies (SMEs and SMCs), including simplified technical documentation requirements",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "More innovators will gain access to regulatory sandboxes , including an EU-level sandbox, to test their AI solutions in real-world conditions",
+          "title": "More innovators will gain access to regulatory sandboxes , including an EU-level sandbox, to test their AI solutions in real-world conditions",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The interplay between the AI Act and EU product safety laws , in particular the Machinery Regulation, is clarified, avoiding duplication between sectoral and AI rules.",
+          "title": "The interplay between the AI Act and EU product safety laws , in particular the Machinery Regulation, is clarified, avoiding duplication between sectoral and AI rules.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "All this complements AI Office's actions already in place to provide clarity for businesses and national authorities. For instance, through guidelines, codes of practice, and the AI Act Service Desk .",
+          "title": "All this complements AI Office's actions already in place to provide clarity for businesses and national authorities. For instance, through guidelines, codes of practice, and the AI Act Service Desk .",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Any question on the AI Act? Visit our Single Information Platform",
+          "title": "Any question on the AI Act? Visit our Single Information Platform",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Text of the AI Act in all EU official languages",
+          "title": "Text of the AI Act in all EU official languages",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Questions & answers on the AI Act",
+          "title": "Questions & answers on the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "General-Purpose AI (GPAI) Code of Practice",
+          "title": "General-Purpose AI (GPAI) Code of Practice",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Code of Practice on Transparency of AI-generated Content",
+          "title": "Code of Practice on Transparency of AI-generated Content",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Enforcement of the AI Act",
+          "title": "Enforcement of the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Impact assessment of the regulation",
+          "title": "Impact assessment of the regulation",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Study supporting the impact assessment",
+          "title": "Study supporting the impact assessment",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Overview of the guidelines on the AI Act",
+          "title": "Overview of the guidelines on the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Standardisation of the AI Act",
+          "title": "Standardisation of the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Quick facts: Transparency rules for AI systems",
+          "title": "Quick facts: Transparency rules for AI systems",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Commission launches challenge on AI-powered cybersecurity",
+          "title": "Commission launches challenge on AI-powered cybersecurity",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+          "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "EU ban on AI ‘nudification&#039; apps starts to apply",
+          "title": "EU ban on AI ‘nudification&#039; apps starts to apply",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Commission welcomes European Citizens&#039; Panel recommendations on Democratic Resilience",
+          "title": "Commission welcomes European Citizens&#039; Panel recommendations on Democratic Resilience",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+          "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
+          "title": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Browse Artificial intelligence",
+          "title": "Browse Artificial intelligence",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+          "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "First harmonised standard supporting the AI Act published in the Official Journal",
+          "title": "First harmonised standard supporting the AI Act published in the Official Journal",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Guidelines on transparency obligations for providers and deployers of AI systems",
+          "title": "Guidelines on transparency obligations for providers and deployers of AI systems",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "A report evaluates manipulation risks by AI models",
+          "title": "A report evaluates manipulation risks by AI models",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "European cities set out ambitions for autonomous mobility under ADACities",
+          "title": "European cities set out ambitions for autonomous mobility under ADACities",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Executive Vice-President Virkkunen updates Council and Parliament on simplification, implementation and enforcement of the digital rulebook",
+          "title": "Executive Vice-President Virkkunen updates Council and Parliament on simplification, implementation and enforcement of the digital rulebook",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Factsheet - Action Plan on Cybersecurity and Artificial Intelligence",
+          "title": "Factsheet - Action Plan on Cybersecurity and Artificial Intelligence",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Commission internal use of Artificial Intelligence",
+          "title": "The Commission internal use of Artificial Intelligence",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Factsheet on the International Digital Strategy for the European Union",
+          "title": "Factsheet on the International Digital Strategy for the European Union",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The rise of the intelligent edge – Insights into MetaOS",
+          "title": "The rise of the intelligent edge – Insights into MetaOS",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Living repository to foster learning and exchange on AI literacy",
+          "title": "Living repository to foster learning and exchange on AI literacy",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Horizon Europe: new projects in AI, Data and Robotics - 2024 Edition",
+          "title": "Horizon Europe: new projects in AI, Data and Robotics - 2024 Edition",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "European approach to artificial intelligence",
+          "title": "European approach to artificial intelligence",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The EU’s approach to artificial intelligence promotes excellence and trust, by boosting research and industrial capacity while ensuring safety and fundamental rights.",
+          "title": "The EU’s approach to artificial intelligence promotes excellence and trust, by boosting research and industrial capacity while ensuring safety and fundamental rights.",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The enforcement framework of the AI Act",
+          "title": "The enforcement framework of the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The enforcement of the AI Act is shared between the AI Office, the European Data Protection...",
+          "title": "The enforcement of the AI Act is shared between the AI Office, the European Data Protection...",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI talent, skills and literacy",
+          "title": "AI talent, skills and literacy",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The Commission aims to increase the number of AI experts by training and attracting more researchers...",
+          "title": "The Commission aims to increase the number of AI experts by training and attracting more researchers...",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "Harmonised standards will offer legal certainty under the AI Act, support innovation, and position...",
+          "title": "Harmonised standards will offer legal certainty under the AI Act, support innovation, and position...",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "AI Act Whistleblower Tool",
+          "title": "AI Act Whistleblower Tool",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report...",
+          "title": "The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report...",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "id": "The AI Act Complaints Tool allows individuals and organisations to submit complaints to the AI...",
+          "title": "The AI Act Complaints Tool allows individuals and organisations to submit complaints to the AI...",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        }
+      ],
+      "failures": 0
+    },
+    "service-desk": {
+      "items": [
+        {
+          "id": "The AI Act, which entered into force on 1 August 2024, creates a single market and harmonised rules for trustworthy AI in the EU. It aims to promote innovation and uptake of AI, while addressing potential risks to people’s health, safety, and fundamental rights and safeguarding democracy and the rule of law. The adoption of the AI Act marks a major milestone for the EU, and ensuring its effective implementation is now a key priority for the Commission.",
+          "title": "The AI Act, which entered into force on 1 August 2024, creates a single market and harmonised rules for trustworthy AI in the EU. It aims to promote innovation and uptake of AI, while addressing potential risks to people’s health, safety, and fundamental rights and safeguarding democracy and the rule of law. The adoption of the AI Act marks a major milestone for the EU, and ensuring its effective implementation is now a key priority for the Commission.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "The Single Information Platform, as foreseen in the AI Act, provides online interactive tools to help stakeholders determine whether they are subject to legal obligations and understand the steps they need to take to comply.",
+          "title": "The Single Information Platform, as foreseen in the AI Act, provides online interactive tools to help stakeholders determine whether they are subject to legal obligations and understand the steps they need to take to comply.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "The Platform is part of the AI Act Service Desk, which has been launched as a central initiative to help stakeholders navigate the AI Act requirements. It serves as an accessible, up-to-date information hub offering clear guidance on the AI Act’s application.",
+          "title": "The Platform is part of the AI Act Service Desk, which has been launched as a central initiative to help stakeholders navigate the AI Act requirements. It serves as an accessible, up-to-date information hub offering clear guidance on the AI Act’s application.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "By supporting AI Act compliance, the AI Act Service Desk helps strengthen the European AI innovation ecosystem , serving the needs of startups and SMEs across the AI value chain.",
+          "title": "By supporting AI Act compliance, the AI Act Service Desk helps strengthen the European AI innovation ecosystem , serving the needs of startups and SMEs across the AI value chain.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "The AI Act Explorer is an online tool designed to help users to browse through different chapters, annexes and recitals of the AI Act in an intuitive way.",
+          "title": "The AI Act Explorer is an online tool designed to help users to browse through different chapters, annexes and recitals of the AI Act in an intuitive way.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "The AI Act compliance checker is a tool that assists in evaluating whether AI systems and general-purpose AI models meet the requirements set by the AI Act.",
+          "title": "The AI Act compliance checker is a tool that assists in evaluating whether AI systems and general-purpose AI models meet the requirements set by the AI Act.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Contact the AI Act Service Desk team whenever you need further assistance — including in your own language. The Service Desk enables stakeholders to submit questions about the AI Act and receive answers from a team of experts working in close cooperation with the EU AI Office.",
+          "title": "Contact the AI Act Service Desk team whenever you need further assistance — including in your own language. The Service Desk enables stakeholders to submit questions about the AI Act and receive answers from a team of experts working in close cooperation with the EU AI Office.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Latest frequently asked questions",
+          "title": "Latest frequently asked questions",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Check out our latest FAQ, based on questions received during the AI Pact webinars and submissions from stakeholders",
+          "title": "Check out our latest FAQ, based on questions received during the AI Pact webinars and submissions from stakeholders",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Stay informed on the latest developments of the EU AI Act on the Digital Strategy website.",
+          "title": "Stay informed on the latest developments of the EU AI Act on the Digital Strategy website.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "This short tutorial walks you through the main features of the Platform, including the AI Act Explorer, the EU AI Act Compliance Checker, and how to contact the AI Act Service Desk for further support.",
+          "title": "This short tutorial walks you through the main features of the Platform, including the AI Act Explorer, the EU AI Act Compliance Checker, and how to contact the AI Act Service Desk for further support.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Get email updates about new content and new functionality on the Single Information Platform.",
+          "title": "Get email updates about new content and new functionality on the Single Information Platform.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Stay informed and shape AI policy for strategic sectors on the Apply AI Alliance",
+          "title": "Stay informed and shape AI policy for strategic sectors on the Apply AI Alliance",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        },
+        {
+          "id": "Access the Apply AI Alliance",
+          "title": "Access the Apply AI Alliance",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en"
+        }
+      ],
+      "failures": 0
+    },
+    "duaa": {
+      "items": [
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2026/386/key-d2f83616b50c5c3230ae01d778e9ebe0/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Consequential Amendments and Transitional Provision) Regulations 2026 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2026/386/key-a280c1f5ed98e4b5ad6cd701c67b73df/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Consequential Amendments and Transitional Provision) Regulations 2026 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-36d7028bfc8e0aee76a1c1c9f42748ed/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-350063a8667012f8b1a321c080057b3b/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-fadb9dded1fd18a8254375b16d865a95/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-3a442dbbfddc723461bab5fe3dd9f940/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-015594f0a81a5209c8305f8ab05a21e4/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-abbefb87495425149e6e0640d7373750/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-a076feb997215ebc83c1d6bcb8271b3a/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-12c1c4af498ef817e44b8e0af62f7e09/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-9effbc5d3f2f06523f398d17e37980e3/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-95bd8242ac06e94577f394970de2f666/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-9c9d5c35b3f4cd9d80044b80e83963d7/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-d048ba5e52485b0d805eccf323ca670d/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-49a5eaca435bbfe059b79b4905862c70/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-a5f36ec61ee6692a3f3dfc0fce17340a/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-25bf1ae21281dbe43a647f5b3c53bdf3/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-5c2cb20121f91bc07db6c072dc770ebf/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-b7de4349e24056c3cad5136733d64f82/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-a6c122a5210cbf54fd4954e66da51e79/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-3c29638c99b7109c735d6b9d75a5ef9c/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-bb55d8f68bb49d0729bb33411576be7d/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-246cda4ec3b44f450865bd89a711d806/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-9fef2c58aee79f39835c0c57a8454fad/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-8bb5a02e9ba0febabcb6cf72fa2aaf5c/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-2a5770a71e2be27932c20c785cf3f79f/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-94eb112788fea8e77c439090267b3ec0/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-62a2c04ff95d9e94c57ce2c45990a56d/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-77bfe746aaf1ced4a7adc3cf598f3b4e/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-b003703ac7eac13299c77ba48ca91678/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-7f1de8625e149b6d5017f0b05131c744/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-5dafe7f6870e1de780eaef8142d3c790/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-acc2a2f077fb5f33653443d2d3e66b46/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-ba2b95a831f8c2d67c6ba1c32df61366/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-59b451ddfff7bb764175c4714f7392ab/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-bcfeadfb5407f9fd0926f754850162c0/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-47b1c00c2bdf6d6c40119fa45b9a22b5/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-fe8ca8aa7bcdb47c92826502852b3c23/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-8fb0415a00bdafc653bf2539ee96813e/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-82049da6e998e9b037cfbffd9811b984/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-52a39f65a485c66ad65bc267a9753564/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-6540ef14f0f9a75603053edcbd8f831f/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-2ca64090340b3f4d4ef52e3f19683f03/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-5fd738ac6198a32094047bf2e8e7b01f/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-c5ee666a4b7cc513dcb904ddc3b6581f/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-b0a23bc35044d8e199cb04392ff4da62/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-22c6c15c72dd8e45ace8b0575ee5316e/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-e3f5766ff1a46cdc1769218a87c7bb16/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/uksi/2025/904/key-890f511a40709e23ba8f71c7c4187654/modified/2026-09-29T17:23:58Z",
+          "title": "The Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2025/18/affecting/ukpga/2025/18/key-358b2c4f98a03818913b8a19ad441bcb/modified/2026-09-29T17:23:58Z",
+          "title": "Data (Use and Access) Act 2025 effect on Data (Use and Access) Act 2025",
+          "url": "",
+          "date": "2026-09-29T17:23:58Z"
+        }
+      ],
+      "failures": 0
+    },
+    "osa": {
+      "items": [
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2024/13/key-5695df41e9fefe9afbba2f9bd217eec6/modified/2026-12-18T14:50:46Z",
+          "title": "Digital Markets, Competition and Consumers Act 2024 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-18T14:50:46Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2024/13/key-59f08c6410a494361e5117512b1e7c27/modified/2026-12-18T14:50:46Z",
+          "title": "Digital Markets, Competition and Consumers Act 2024 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-18T14:50:46Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2024/13/key-d583aeecb1238dbdd6d7061d885c3f6f/modified/2026-12-18T14:50:46Z",
+          "title": "Digital Markets, Competition and Consumers Act 2024 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-18T14:50:46Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2024/13/key-f425620fb12615beb51e6f6c4c3f5713/modified/2026-12-18T14:50:46Z",
+          "title": "Digital Markets, Competition and Consumers Act 2024 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-18T14:50:46Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2024/13/key-2d1456e5e1c56a055aff6c6123151839/modified/2026-12-18T14:50:46Z",
+          "title": "Digital Markets, Competition and Consumers Act 2024 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-18T14:50:46Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-d4cd053795dc38ac3be61974266e74f3/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-e89330560b88f029dac42a1c6a885e6d/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-10ac089c8c481b729c097009b81282dd/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-2334b6d73a07d05447b2142e946457a0/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-ffdfbd8fbab76d0e8d050e5bb6794f18/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-5a32942702834d55945352a9b078aa4a/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-486fcb0649e09d27d01951aa30992b73/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-5581542aaa7b47b52cb24f43838516d3/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-a13862cfc09ae2f71e5a4769846895de/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-3da9aa403921973de4cc15034836bbb1/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-95a7b50b8ce3d854b3b985f62d9c9304/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-4a38385849ce59eade972f1dbe46f43f/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-988b73577753eb77764f2064b84b8a6b/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-fb5aa26d54a2826783a0f351b908d470/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-4b396daf1237d123eda3039af0850b93/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-5afeca7d2758d0b218c1d259e9be2f9d/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-27e19418d0b1938a87c359d8eb888ae8/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-3123d26060c44f24ed06989c80fbf5e8/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-052d08156511c42683822abe9881d49e/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-a12608107633a6704de09fb00a06e3c5/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-22d752cc397bb3c0cc8df6650a424a08/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-15db685f263a13ca7e3e3251207a2c05/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-e5096df9193f5defc26a5b93af41522e/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-03270100fdeefe3223107b92b048ea27/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-c738f88dcf7fa5320b27d0897e92c45f/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-a19a78f32f98eed1b845910dfe4b3fc8/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-3fc00f6f2999e6f7eb8b680e3de94192/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-a6504867516dafc7dd38deb00e7319a3/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-80839da4a36d147ad0f68ad8e827bad2/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-0bee83e1b452e68f9b1fa35f641b8b74/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-538ea69a53245019bad16f3b553e5a6c/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-661ea4da4dfe4343560a6671dc9a8e52/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-4e4f9cd7e3e07036d899f12b321adea9/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-71f79bf03673ec53f2801d6cf8abd8eb/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-7da9baca0a7aa5fae1fa3917ab7d0c31/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-0f1697f30295a059ee202d9b0243e9c4/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-c963ccc7086db4a75489b2e8f9141c29/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-1d6648d12e4453bc986fb67e8bc462d8/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-869090410d1d2994af84e0ece2f993c0/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-9c2bc82a5060f68592067f9ab974413d/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-9e9d530fe4533762f05fcd60f4ce56c3/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-4c2e46fa68acd13d8c17766d4a29949f/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-948c28d958731dee6e9924d079a3ada2/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2026/20/key-f98a5df1a86a0d6f2c43a2e0265d8190/modified/2026-12-16T15:44:41Z",
+          "title": "Crime and Policing Act 2026 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T15:44:41Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/changes/affected/ukpga/2023/50/affecting/ukpga/2024/15/key-2b3ccb991ac9dc7931b5221f180b10d7/modified/2026-12-16T12:29:12Z",
+          "title": "Media Act 2024 effect on Online Safety Act 2023",
+          "url": "",
+          "date": "2026-12-16T12:29:12Z"
+        }
+      ],
+      "failures": 0
+    },
+    "uk-ai-law": {
+      "items": [
+        {
+          "id": "http://www.legislation.gov.uk/id/uksi/2026/425",
+          "title": "The Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026",
+          "url": "http://www.legislation.gov.uk/id/uksi/2026/425",
+          "date": "2026-04-21T16:00:25.151041Z"
+        },
+        {
+          "id": "http://www.legislation.gov.uk/id/eudn/1985/519",
+          "title": "85/519/EEC: Council Decision of 26 November 1985 concerning the conclusion of a Community-COST Concertation Agreement on a concerted-action project in the field of artificial intelligence and pattern recognition (COST project 13)",
+          "url": "http://www.legislation.gov.uk/id/eudn/1985/519",
+          "date": "2018-11-09T19:12:53Z"
+        }
+      ],
+      "failures": 0
+    },
+    "govuk-ai": {
+      "items": [
+        {
+          "id": "/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+          "title": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties",
+          "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+          "date": "2026-12-08T09:30:18Z"
+        },
+        {
+          "id": "/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+          "title": "AI in Mental Health Airlock to support safe innovation",
+          "url": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+          "date": "2026-11-23T16:46:00Z"
+        },
+        {
+          "id": "/government/collections/ai-airlock-a-regulatory-sandbox-for-ai-enabled-medical-devices",
+          "title": "AI Airlock: a regulatory sandbox for AI enabled Medical Devices",
+          "url": "https://www.gov.uk/government/collections/ai-airlock-a-regulatory-sandbox-for-ai-enabled-medical-devices",
+          "date": "2026-11-23T16:39:54Z"
+        },
+        {
+          "id": "/government/publications/artificial-intelligence-sector-study-2025",
+          "title": "Artificial Intelligence sector study 2025",
+          "url": "https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025",
+          "date": "2026-10-29T16:41:56Z"
+        },
+        {
+          "id": "/government/publications/artificial-intelligence-roadmap-for-space",
+          "title": "Artificial Intelligence Roadmap for Space",
+          "url": "https://www.gov.uk/government/publications/artificial-intelligence-roadmap-for-space",
+          "date": "2026-10-27T15:47:00Z"
+        },
+        {
+          "id": "/government/news/uk-regulator-brings-new-ai-and-medtech-agenda-to-advamed",
+          "title": "UK regulator brings new AI and MedTech agenda to AdvaMed",
+          "url": "https://www.gov.uk/government/news/uk-regulator-brings-new-ai-and-medtech-agenda-to-advamed",
+          "date": "2026-10-19T15:06:00Z"
+        },
+        {
+          "id": "/government/news/government-backs-recommendations-of-nhs-doctors-led-ai-commission",
+          "title": "Government backs recommendations of NHS doctors-led AI Commission",
+          "url": "https://www.gov.uk/government/news/government-backs-recommendations-of-nhs-doctors-led-ai-commission",
+          "date": "2026-10-06T10:19:09Z"
+        },
+        {
+          "id": "/government/publications/ai-airlock-phase-3-application",
+          "title": "AI Airlock Phase 3 application",
+          "url": "https://www.gov.uk/government/publications/ai-airlock-phase-3-application",
+          "date": "2026-10-05T23:02:07Z"
+        },
+        {
+          "id": "/government/news/independent-commission-led-by-nhs-doctors-sets-out-blueprint-to-accelerate-safe-ai-adoption-in-healthcare",
+          "title": "Independent Commission led by NHS doctors sets out blueprint to accelerate safe AI adoption in healthcare",
+          "url": "https://www.gov.uk/government/news/independent-commission-led-by-nhs-doctors-sets-out-blueprint-to-accelerate-safe-ai-adoption-in-healthcare",
+          "date": "2026-09-10T06:29:40Z"
+        },
+        {
+          "id": "/government/publications/a-study-of-cybersecurity-literature-on-open-source-software-and-ai",
+          "title": "A study of cybersecurity literature on open-source software and AI",
+          "url": "https://www.gov.uk/government/publications/a-study-of-cybersecurity-literature-on-open-source-software-and-ai",
+          "date": "2026-09-07T14:59:37Z"
+        }
+      ],
+      "failures": 0
+    }
+  },
+  "lastQuarter": "2026-Q4"
+}
