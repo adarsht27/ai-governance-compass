@@ -61,3 +61,11 @@ test('quarter and staleness', () => {
   assert.equal(quarterKey('2027-04-01'), '2027-Q2')
   assert.equal(staleFacts([{ lastChecked: '2026-12-21' }, { lastChecked: '2026-01-01' }], '2026-12-21').length, 1)
 })
+
+import { httpsOnly } from '../scripts/watch/lib.js'
+import { readFileSync } from 'node:fs'
+test('news links must be https addresses', () => {
+  assert.deepEqual(httpsOnly([{ url: 'https://a.org/x' }, { url: 'javascript:alert(1)' }, { url: 'http://a.org' }, { url: '' }]), [{ url: 'https://a.org/x' }])
+  const news = JSON.parse(readFileSync('src/data/news.json', 'utf8'))
+  for (const item of [...news.EU, ...news.UK]) assert.match(item.url, /^https:\/\//, item.title)
+})

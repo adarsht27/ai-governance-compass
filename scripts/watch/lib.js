@@ -10,6 +10,8 @@ const text = s => decode(s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(
 const esc = s => s.replace(/[<>\[\]]/g, c => ({ '<': '&lt;', '>': '&gt;', '[': '\\[', ']': '\\]' })[c]).replace(/@(?=\w)/g, '@\u200b')
 const safeUrl = u => /^https:\/\/[^\s)<>]+$/.test(u ?? '') ? u : ''
 
+export const httpsOnly = items => items.filter(i => safeUrl(i.url))
+
 export function extractBlocks(html) {
   const main = html.match(/<main[\s\S]*<\/main>/i)?.[0] ?? ''
   const body = main.replace(/<(script|style|nav)[\s\S]*?<\/\1>/gi, '')

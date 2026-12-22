@@ -1,6 +1,9 @@
 import { CHANGELOG } from '../data/changelog.js'
+import news from '../data/news.json'
 import { formatDate } from '../lib/dates.js'
 import styles from './Updates.module.css'
+
+const day = date => { const t = Date.parse(date); return t ? formatDate(new Date(t).toISOString().slice(0, 10)) : '' }
 
 const SOURCES = [
   ['European Commission AI Act page', 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai'],
@@ -15,8 +18,11 @@ export default function Updates() {
       <div className={styles.pageHeader}>
         <p className="section-label">News & updates</p>
         <h1 className={styles.heading}>What changed</h1>
-        <p className={styles.subhead}>Changes to the legal content of this site, newest first.</p>
+        <p className={styles.subhead}>Changes to the legal content of this site, and the latest news from official sources.</p>
       </div>
+
+      <h2 className={styles.sectionHeading}>Changes to this site</h2>
+      <p className={styles.note}>Written by the author after checking the source.</p>
 
       <div className={styles.curatedList}>
         {CHANGELOG.map(u => (
@@ -29,6 +35,28 @@ export default function Updates() {
           </div>
         ))}
       </div>
+
+      {(news.EU.length > 0 || news.UK.length > 0) && (
+        <>
+          <h2 className={styles.sectionHeading}>Latest news from official sources</h2>
+          <p className={styles.note}>Collected automatically each week{news.fetchedAt && `, last on ${formatDate(news.fetchedAt.slice(0, 10))}`}. Headlines only: not checked or summarised by the author.</p>
+          <div className={styles.feedGrid}>
+            {[['EU', 'European Commission'], ['UK', 'UK government']].map(([region, label]) => news[region].length > 0 && (
+              <div key={region} className={styles.feedCard}>
+                <div className={styles.feedHeader}><span className={styles.feedLabel}>{label}</span></div>
+                <ul className={styles.feedList}>
+                  {news[region].map(item => (
+                    <li key={item.id} className={styles.feedItem}>
+                      <a href={item.url} target="_blank" rel="noopener" className={styles.feedTitle}>{item.title}</a>
+                      {day(item.date) && <span className={styles.feedDate}>{day(item.date)}</span>}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
 
       <div className={styles.officialLinks}>
         <p className="section-label" style={{ marginBottom: '0.5rem' }}>Official sources</p>

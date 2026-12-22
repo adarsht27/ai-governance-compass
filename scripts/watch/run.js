@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { WATCHED, NEWS, MANUAL, USER_AGENT } from './sources.js'
-import { parseItems, check, planIssues, buildNews, quarterKey, staleFacts } from './lib.js'
+import { parseItems, httpsOnly, check, planIssues, buildNews, quarterKey, staleFacts } from './lib.js'
 import { ALL_FACTS } from '../../src/data/all.js'
 import { todayISO } from '../../src/lib/dates.js'
 
@@ -51,7 +51,7 @@ for (const [region, feed] of Object.entries(NEWS)) {
   const res = await get(feed)
   try {
     const items = res?.status === 200 ? parseItems(feed, res.body) : []
-    fetchedNews[region] = feed.onlyAI ? items.filter(i => /\b(AI|artificial intelligence)\b/i.test(i.title)) : items
+    fetchedNews[region] = httpsOnly(feed.onlyAI ? items.filter(i => /\b(AI|artificial intelligence)\b/i.test(i.title)) : items)
   } catch { fetchedNews[region] = null }
 }
 const news = { fetchedAt: new Date().toISOString(), ...buildNews(fetchedNews, read(FILES.news, { EU: [], UK: [] })) }

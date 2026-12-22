@@ -24,7 +24,7 @@ export const WATCHED = [
 
 export const NEWS = {
   EU: { kind: 'feed', url: 'https://digital-strategy.ec.europa.eu/en/rss.xml', onlyAI: true },
-  UK: { kind: 'feed', url: 'https://www.gov.uk/search/news-and-communications.atom?keywords=%22artificial+intelligence%22&order=updated-newest' },
+  UK: { kind: 'feed', url: 'https://www.gov.uk/search/news-and-communications.atom?keywords=%22artificial+intelligence%22&order=updated-newest', onlyAI: true },
 }
 
 // Their sites refuse scripts, so these can only be checked by hand.
