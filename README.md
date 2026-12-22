@@ -119,8 +119,7 @@ Contributions are accepted only after agreeing the terms in an issue.
 
 ## License
 
-See [LICENSE](LICENSE). New versions are not open source: code is all rights reserved and written content is CC BY-NC 4.0. Earlier versions remain MIT and CC BY 4.0.
-
+See [LICENSE](LICENSE). New versions are not open source: code is all rights reserved and written content is CC BY-NC 4.0.
 ---
 
 ## Author
