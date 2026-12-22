@@ -14,7 +14,7 @@ const read = (f, fallback) => existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')
 async function get(source) {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const r = await fetch(source.url, { headers: { 'User-Agent': USER_AGENT, ...source.headers }, signal: AbortSignal.timeout(60000), redirect: 'follow' })
+      const r = await fetch(source.url, { headers: { 'User-Agent': USER_AGENT, ...source.headers }, signal: AbortSignal.timeout(20000), redirect: 'follow' })
       return { status: r.status, body: await r.text() }
     } catch { /* try once more, then report as unreadable */ }
   }
@@ -28,8 +28,14 @@ const today = todayISO()
 const reports = []
 const failing = []
 
-for (const source of WATCHED) {
-  const result = check(source, state.sources[source.id], await get(source))
+// All sources are fetched at once, so one slow site cannot use up the job's time.
+const [responses, newsResponses] = await Promise.all([
+  Promise.all(WATCHED.map(get)),
+  Promise.all(Object.values(NEWS).map(get)),
+])
+
+for (const [i, source] of WATCHED.entries()) {
+  const result = check(source, state.sources[source.id], responses[i])
   state.sources[source.id] = result.state
   if (result.state.failures) failing.push(source.label)
   if (result.report) reports.push(result.report)
@@ -41,21 +47,22 @@ if (state.lastQuarter && state.lastQuarter !== quarter) {
   const stale = staleFacts(ALL_FACTS, today)
   reports.push({
     title: `Quarterly check: ${quarter}`,
-    body: `Pages the weekly check cannot read:\n${MANUAL.map(([n, u]) => `- ${n}: ${u}`).join('\n')}\n\nFacts not checked for six months (${stale.length}):\n${stale.slice(0, 40).map(f => `- ${f.label ?? f.title ?? f.q ?? f.id ?? f.role ?? f.name ?? f.dimension ?? 'entry'} (checked ${f.lastChecked})`).join('\n')}\n\nTo act: follow docs/MAINTAINING.md.`,
+    body: `${failing.length ? `Sources failing right now: ${failing.join(', ')}\n\n` : ''}Pages the weekly check cannot read:\n${MANUAL.map(([n, u]) => `- ${n}: ${u}`).join('\n')}\n\nFacts not checked for six months (${stale.length}):\n${stale.slice(0, 40).map(f => `- ${f.label ?? f.title ?? f.q ?? f.id ?? f.role ?? f.name ?? f.dimension ?? 'entry'} (checked ${f.lastChecked})`).join('\n')}\n\nTo act: follow docs/MAINTAINING.md.`,
   })
 }
 state.lastQuarter = quarter
 
 const fetchedNews = {}
-for (const [region, feed] of Object.entries(NEWS)) {
-  const res = await get(feed)
+for (const [i, [region, feed]] of Object.entries(NEWS).entries()) {
+  const res = newsResponses[i]
   try {
     const items = res?.status === 200 ? parseItems(feed, res.body) : []
     fetchedNews[region] = httpsOnly(feed.onlyAI ? items.filter(i => /\b(AI|artificial intelligence)\b/i.test(i.title)) : items)
   } catch { fetchedNews[region] = null }
 }
-const news = { fetchedAt: new Date().toISOString(), ...buildNews(fetchedNews, read(FILES.news, { EU: [], UK: [] })) }
-console.log(`news: ${news.EU.length} EU, ${news.UK.length} UK`)
+const news = buildNews(fetchedNews, read(FILES.news, { EU: [], UK: [], fetchedAt: {} }), new Date().toISOString())
+for (const region of Object.keys(NEWS)) if (!fetchedNews[region]?.length) failing.push(`${region} news`)
+console.log(`news: ${news.EU.length} EU, ${news.UK.length} UK${failing.some(f => f.endsWith('news')) ? ' (a feed failed; old headlines kept)' : ''}`)
 
 if (DRY) {
   console.log(`dry run: ${reports.length} issue(s) would be written, nothing saved`)

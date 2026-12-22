@@ -13,10 +13,11 @@ SELECT DISTINCT ?celex ?date WHERE {
 export const WATCHED = [
   { id: 'eu-amendments', label: 'EU amendments and corrigenda', kind: 'sparql', headers: { Accept: 'text/csv' },
     url: `https://publications.europa.eu/webapi/rdf/sparql?query=${encodeURIComponent(SPARQL)}` },
-  { id: 'ec-ai-act', label: 'Commission AI Act page', kind: 'page', url: 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai' },
+  // Below the 'Latest News' heading the Commission page only lists news and links, so it is not read.
+  { id: 'ec-ai-act', label: 'Commission AI Act page', kind: 'page', until: 'Latest News', url: 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai' },
   { id: 'service-desk', label: 'AI Act Service Desk', kind: 'page', url: 'https://ai-act-service-desk.ec.europa.eu/en' },
-  { id: 'duaa', label: 'Data (Use and Access) Act changes', kind: 'feed', url: 'https://www.legislation.gov.uk/changes/affected/ukpga/2025/18/data.feed' },
-  { id: 'osa', label: 'Online Safety Act changes', kind: 'feed', url: 'https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed' },
+  { id: 'duaa', label: 'Data (Use and Access) Act changes', kind: 'feed', url: 'https://www.legislation.gov.uk/changes/affected/ukpga/2025/18/data.feed?results-count=500' },
+  { id: 'osa', label: 'Online Safety Act changes', kind: 'feed', url: 'https://www.legislation.gov.uk/changes/affected/ukpga/2023/50/data.feed?results-count=500' },
   { id: 'uk-ai-law', label: 'New UK AI legislation', kind: 'feed', url: 'https://www.legislation.gov.uk/all/data.feed?title=artificial+intelligence&sort=published' },
   { id: 'govuk-ai', label: 'GOV.UK AI regulation', kind: 'govuk',
     url: 'https://www.gov.uk/api/search.json?q=%22AI+regulation%22&order=-public_timestamp&count=20&fields=title,link,public_timestamp' },

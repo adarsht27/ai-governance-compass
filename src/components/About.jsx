@@ -19,7 +19,7 @@ const HOW_IT_WORKS = [
   {
     step: '04',
     title: 'Static deployment and a weekly check',
-    desc: 'Built to static pages and deployed to GitHub Pages by GitHub Actions, at no cost. Every week a job reads official EU and UK sources and opens an issue when one changes. Nothing on the site changes until the author has checked the source and approved the edit.'
+    desc: 'Built to static pages and deployed to GitHub Pages by GitHub Actions, at no cost. Every week a job reads official EU and UK sources and opens an issue when one changes. Nothing in the legal content changes until the author has checked the source and approved the edit.'
   },
 ]
 

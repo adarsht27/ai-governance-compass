@@ -21,26 +21,30 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
-    env: { GH_TOKEN: '${{ github.token }}' }
     steps:
+      # The write token is not left in the checkout, so install scripts and the build cannot use it.
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
 
       - name: Check official sources
         if: github.event_name != 'push'
+        env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           node scripts/watch/run.js
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scripts/watch/state.json src/data/news.json src/data/watch-status.json
           git commit -m "chore: weekly source check"
-          git push
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase "$remote" main   # a push made meanwhile must not lose the results
+          git push "$remote" HEAD:main
           # GitHub switches scheduled runs off after 60 days without activity; this keeps them on.
           gh workflow enable watch.yml
 
       - run: node --test
-      - run: npm ci && npm run build
+      - run: npm ci --ignore-scripts && npm run build
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
       - id: deploy

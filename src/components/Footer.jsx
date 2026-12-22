@@ -31,8 +31,8 @@ export default function Footer() {
       </div>
       <div className={styles.disclaimer}>
         For educational and research purposes only. This tool synthesises publicly available regulatory guidance and does not constitute legal advice.
-        Always consult the source regulation and qualified legal counsel for compliance decisions. Facts last verified by the author {formatDate(latestChecked(ALL_FACTS))}.
-        {status.lastRun && ` Official sources were checked automatically on ${formatDate(status.lastRun.slice(0, 10))}${status.failing.length ? `, but some could not be read (${status.failing.join(', ')})` : ''}.`}
+        Always consult the source regulation and qualified legal counsel for compliance decisions. Latest fact checked by the author {formatDate(latestChecked(ALL_FACTS))}.
+        {status.lastRun && ` Watched official sources were checked automatically on ${formatDate(status.lastRun.slice(0, 10))}${status.failing.length ? `, but some could not be read (${status.failing.join(', ')})` : ''}.`}
         {SITE.goatcounter && ' Visits are counted without cookies, using GoatCounter.'}
       </div>
     </footer>

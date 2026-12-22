@@ -39,11 +39,14 @@ export default function Updates() {
       {(news.EU.length > 0 || news.UK.length > 0) && (
         <>
           <h2 className={styles.sectionHeading}>Latest news from official sources</h2>
-          <p className={styles.note}>Collected automatically each week{news.fetchedAt && `, last on ${formatDate(news.fetchedAt.slice(0, 10))}`}. Headlines only: not checked or summarised by the author.</p>
+          <p className={styles.note}>Collected automatically each week. Headlines only: not checked or summarised by the author.</p>
           <div className={styles.feedGrid}>
             {[['EU', 'European Commission'], ['UK', 'UK government']].map(([region, label]) => news[region].length > 0 && (
               <div key={region} className={styles.feedCard}>
-                <div className={styles.feedHeader}><span className={styles.feedLabel}>{label}</span></div>
+                <div className={styles.feedHeader}>
+                  <span className={styles.feedLabel}>{label}</span>
+                  {news.fetchedAt?.[region] && <span className={styles.feedDate}>as of {formatDate(news.fetchedAt[region].slice(0, 10))}</span>}
+                </div>
                 <ul className={styles.feedList}>
                   {news[region].map(item => (
                     <li key={item.id} className={styles.feedItem}>

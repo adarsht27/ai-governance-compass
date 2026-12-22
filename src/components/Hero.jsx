@@ -23,7 +23,7 @@ export default function Hero({ onNavigate }) {
       <div className={styles.eyebrow}>
         <span className="badge badge-eu">Regulation (EU) 2024/1689</span>
         <span className="badge badge-uk">UK AI principles</span>
-        <span className="badge badge-warn">Facts last verified {formatDate(latestChecked(ALL_FACTS))}</span>
+        <span className="badge badge-warn">Latest fact check {formatDate(latestChecked(ALL_FACTS))}</span>
       </div>
 
       <h1 className={styles.heading}>
