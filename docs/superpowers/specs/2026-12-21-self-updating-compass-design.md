@@ -11,7 +11,7 @@ The tool is a public piece of work that carries its author's name. It should bui
 1. Every legal statement and assessment result is correct and traceable to a source.
 2. News and deadline statuses stay current with no work from the maintainer.
 3. A change in a watched official source produces a note on GitHub within a week.
-4. Acting on a note is short: open the repo in Claude Code, say "handle the open update note", review, approve.
+4. Acting on a note is short: open the maintenance notes, edit the data, review, approve.
 5. Running it costs nothing.
 
 ## Not in scope
@@ -36,7 +36,7 @@ Payments, accounts, a backend, AI in the scheduled job, a visual redesign, and s
 
 | Approach | Trade-off | Decision |
 |---|---|---|
-| 1. Job watches and reminds; maintainer edits, with Claude Code's help | Nothing wrong can publish itself; edits take a session | **Chosen** |
+| 1. Job watches and reminds; maintainer edits, with an assistant if wanted | Nothing wrong can publish itself; edits take a session | **Chosen** |
 | 2. Job also drafts edits with a free AI model | Less work; free limits can change and drafts can be wrong | Not now. Can be added on top of 1 |
 | 3. AI edits publish without review | No work; one wrong deadline damages trust | Rejected |
 

@@ -399,7 +399,7 @@ test('anything else is home', () => {
   - `buildNews({EU, UK}, previous): {EU: Item[], UK: Item[]}`
   - `quarterKey(iso): string`, `staleFacts(entries, today): entry[]` (older than 183 days)
 
-**Rules:** Failure = null response, status other than 200, no items, or a page with fewer than 5 blocks; failure keeps `items` and adds 1 to `failures`; at exactly 2 it reports `Watch failing: <label>`. No `prev` = baseline, no report. Change reports are titled `Update: <label>`: pages report added and removed blocks; other kinds report new ids only and keep the union of old and new (newest 500). Reports list at most 15 of each, include the source link and end with: `To act: open the repo in Claude Code and say "handle the open update note".` All external text is escaped so `@` cannot mention anyone.
+**Rules:** Failure = null response, status other than 200, no items, or a page with fewer than 5 blocks; failure keeps `items` and adds 1 to `failures`; at exactly 2 it reports `Watch failing: <label>`. No `prev` = baseline, no report. Change reports are titled `Update: <label>`: pages report added and removed blocks; other kinds report new ids only and keep the union of old and new (newest 500). Reports list at most 15 of each, include the source link and end with: `To act: follow docs/MAINTAINING.md.` All external text is escaped so `@` cannot mention anyone.
 
 - [ ] **Step 1: Write the failing tests**
 
